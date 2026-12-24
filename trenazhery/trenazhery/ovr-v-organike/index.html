@@ -1,0 +1,801 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Redox Reactions in Organic Chemistry: Free Practice Quiz, A-Level / AP Chemistry 2027 — REACTIFFF</title>
+<meta content='Practice in the online trainer "Redox Reactions in Organic Chemistry" for preparation for A-Level / AP Chemistry and IGCSE Chemistry 2027. Memorize properties and reactions with free verification.' name="description"/>
+<link href="https://reactifff.com/trenazhery/ovr-v-organike" rel="canonical"/>
+<meta content="article" property="og:type"/>
+<meta content="REACTIFFF — A-Level / AP Chemistry" property="og:site_name"/>
+<meta content='Redox Reactions in Organic Chemistry: Free Practice Quiz, A-Level / AP Chemistry 2027 — REACTIFFF' property="og:title"/>
+<meta content='Practice in the online trainer "Redox Reactions in Organic Chemistry" for preparation for A-Level / AP Chemistry and IGCSE Chemistry 2027. Memorize properties and reactions with free verification.' property="og:description"/>
+<meta content="https://reactifff.com/trenazhery/ovr-v-organike" property="og:url"/>
+<meta content="en_US" property="og:locale"/>
+<link href="/assets/css/style.css?v=5" rel="stylesheet"/>
+<link href="/assets/css/test-unify.css?v=2" rel="stylesheet"/>
+<style>
+:root{
+  --ink-900:#ffffff;
+  --ink-800:#ffffff;
+  --ink-700:#f2f2f2;
+  --paper:#000000;
+  --paper-dim:#3a3a3a;
+  --iodine:#000000;
+  --iodine-dim:#000000;
+  --correct:#2f8f4e;
+  --correct-glow:rgba(47,143,78,.30);
+  --wrong:#c0392b;
+  --wrong-glow:rgba(192,57,43,.30);
+  --line:rgba(0,0,0,.18);
+}
+*{box-sizing:border-box; font-family:'Times New Roman', Times, serif;}
+html,body{margin:0;padding:0;}
+body{
+  background:#ffffff;
+  color:var(--paper);
+  font-family:'Times New Roman', Times, serif;
+  min-height:100vh;
+  display:flex;
+  flex-direction:column;
+  align-items:center;
+  padding:32px 16px 64px;
+}
+
+.wrap{ width:100%; max-width:840px; position:relative; z-index:1; }
+
+.link-corner{
+  width:100%;
+  text-align:right;
+  margin-bottom:6px;
+}
+.link-corner a{
+  font-style:italic;
+  font-size:17px;
+  color:#000000;
+  text-decoration:none;
+  border-bottom:1px solid rgba(0,0,0,.35);
+}
+.link-corner a:hover{ border-bottom-color:#000000; }
+
+
+header.top{
+  display:flex; align-items:baseline; justify-content:space-between;
+  margin-bottom:22px; gap:12px; flex-wrap:wrap;
+}
+h1{
+  font-family:'Times New Roman', Times, serif;
+  font-weight:600;
+  font-size:clamp(30px,5vw,42px);
+  margin:2px 0 0;
+  letter-spacing:-.01em;
+}
+.score-pill{
+  font-family:'Times New Roman', Times, serif;
+  font-size:16px;
+  background:rgba(64,224,208,.105);
+  border:1px solid var(--line);
+  border-radius:100px;
+  padding:8px 16px;
+  display:flex; align-items:center; gap:8px;
+  white-space:nowrap;
+}
+.score-pill b{color:var(--correct); font-weight:600;}
+
+
+.progress-rail{
+  height:6px; width:100%;
+  background:rgba(0,0,0,.08);
+  border-radius:4px; overflow:hidden;
+  margin-bottom:28px;
+  border:1px solid var(--line);
+}
+.progress-fill{
+  height:100%;
+  background:linear-gradient(90deg,var(--iodine-dim),var(--iodine));
+  width:2%;
+  transition:width .4s cubic-bezier(.4,0,.2,1);
+}
+
+
+.card{
+  background:rgba(64,224,208,.105);
+  border:1px solid var(--line);
+  border-radius:18px;
+  padding:32px 28px 26px;
+  position:relative;
+  overflow:hidden;
+}
+.card::before{
+  content:"";
+  position:absolute; top:0; left:0; right:0; height:3px;
+  background:linear-gradient(90deg,var(--iodine),transparent 70%);
+}
+.qmeta{
+  display:flex; align-items:center; gap:12px; margin-bottom:14px;
+}
+.qnum{
+  font-family:'Times New Roman', Times, serif;
+  font-size:20.8px; color:var(--iodine);
+  background:rgba(64,224,208,.105);
+  border:1px solid rgba(0,0,0,.35);
+  border-radius:8px;
+  padding:4px 10px;
+}
+.qtopic{
+  font-family:'Times New Roman', Times, serif;
+  font-size:18.2px; letter-spacing:.06em; text-transform:uppercase;
+  color:var(--paper); opacity:.55;
+}
+.hint{
+  font-family:'Times New Roman', Times, serif;
+  font-size:9.8px;
+  color:var(--paper-dim);
+  margin:0 0 20px;
+  opacity:.75;
+}
+#quizCard .hint{font-size:calc(2 * (9.8px))}
+.arrow-wrap{ display:inline-block; position:relative; text-align:center; vertical-align:middle; margin:0 8px; }
+.arrow-wrap .arrow-label{ position:absolute; left:50%; top:-16px; transform:translateX(-50%); font-size:12px; white-space:nowrap; }
+.arrow-wrap .arrow-symbol{ font-size:1em; }
+
+
+.match-wrap{ display:flex; gap:22px; flex-wrap:wrap; align-items:flex-start; }
+.match-col{ flex:1 1 260px; min-width:240px; }
+.col-label{
+  font-family:'Times New Roman', Times, serif;
+  font-size:13px; letter-spacing:.08em; text-transform:uppercase;
+  color:var(--paper-dim); opacity:.75; margin-bottom:10px;
+}
+.rxn-list{ display:flex; flex-direction:column; gap:10px; }
+.rxn-row{
+  display:flex; align-items:center; gap:12px;
+  background:rgba(64,224,208,.105);
+  border:1px solid var(--line);
+  border-radius:12px;
+  padding:14px 14px;
+  cursor:pointer;
+  transition:border-color .18s, background .18s;
+}
+.rxn-row:hover:not(.locked){ border-color:rgba(0,0,0,.5); background:rgba(64,224,208,.14); }
+.rxn-row .rxn-num{
+  font-weight:600; font-size:19.2px; color:var(--iodine);
+  width:28.8px; height:28.8px; flex:0 0 28.8px;
+  border:1px solid rgba(0,0,0,.4); border-radius:50%;
+  display:flex; align-items:center; justify-content:center;
+}
+.rxn-row .rxn-eq{ flex:1 1 auto; font-size:21.6px; line-height:1.4; }
+.rxn-row .rxn-answer{
+  flex:0 0 auto; min-width:31.2px; height:31.2px; padding:0 6px;
+  border:1px solid rgba(0,0,0,.4); border-radius:8px;
+  display:flex; align-items:center; justify-content:center;
+  font-weight:600; font-size:18px; color:var(--paper-dim);
+}
+.rxn-row.active{ border-color:var(--iodine); background:rgba(64,224,208,.14); box-shadow:0 0 0 1px rgba(0,0,0,.15); }
+.rxn-row.assigned .rxn-answer{ color:var(--iodine); border-color:var(--iodine); background:rgba(64,224,208,.105); }
+.rxn-row.locked{ cursor:default; }
+.rxn-row.reveal-correct{ border-color:var(--correct); background:rgba(79,174,111,.10); }
+.rxn-row.reveal-correct .rxn-answer{ background:var(--correct); color:#fff; border-color:var(--correct); }
+.rxn-row.reveal-wrong{ border-color:var(--wrong); background:rgba(226,96,79,.08); }
+.rxn-row.reveal-wrong .rxn-answer{ background:var(--wrong); color:#fff; border-color:var(--wrong); }
+.rxn-row .rxn-correct-note{ font-size:13px; color:var(--correct); margin-left:6px; white-space:nowrap; }
+
+.opt-list{ display:flex; flex-direction:column; gap:10px; }
+.opt{
+  display:flex; align-items:center; gap:14px;
+  background:rgba(64,224,208,.105);
+  border:1px solid var(--line);
+  border-radius:12px;
+  padding:12px 14px;
+  cursor:pointer;
+  font-size:20.4px; line-height:1.4;
+  transition:border-color .18s, background .18s, opacity .18s;
+}
+.opt:hover:not(.locked){ border-color:rgba(0,0,0,.5); background:rgba(64,224,208,.14); }
+.opt .letter{
+  font-weight:600; font-size:18px; color:var(--iodine);
+  width:28.8px; height:28.8px; flex:0 0 28.8px;
+  border:1px solid rgba(0,0,0,.4); border-radius:50%;
+  display:flex; align-items:center; justify-content:center;
+}
+.opt.used-somewhere{ opacity:.55; }
+.opt.locked{ cursor:default; }
+.opt.reveal-good{ border-color:var(--correct); background:rgba(79,174,111,.10); opacity:1; }
+.opt.reveal-good .letter{ background:var(--correct); color:#fff; border-color:var(--correct); }
+.opt.reveal-unused{ opacity:.4; }
+
+
+.rxn-row{ flex-wrap:wrap; cursor:default; }
+.rxn-row .rxn-opts{ flex:0 0 100%; display:flex; flex-direction:column; gap:8px; margin-top:4px; }
+.opt.chosen{ border-color:var(--iodine); background:rgba(64,224,208,.105); }
+.opt.reveal-bad{ border-color:var(--wrong); background:rgba(226,96,79,.08); opacity:1; }
+.opt.reveal-bad .letter{ background:var(--wrong); color:#fff; border-color:var(--wrong); }
+
+
+.controls{
+  display:flex; align-items:center; justify-content:space-between;
+  gap:12px; margin-top:26px;
+}
+.btn{
+  font-family:'Times New Roman', Times, serif;
+  font-size:16px; letter-spacing:.03em;
+  border-radius:10px; padding:12px 20px;
+  border:1px solid var(--line);
+  background:rgba(64,224,208,.105);
+  color:var(--paper);
+  cursor:pointer;
+  transition:all .18s;
+}
+.btn:hover:not(:disabled){ border-color:rgba(0,0,0,.4); background:rgba(64,224,208,.14); }
+.btn:disabled{ opacity:.3; cursor:not-allowed; }
+.btn.primary{
+  background:var(--iodine); border-color:var(--iodine); color:var(--ink-900); font-weight:600;
+}
+.btn.primary:hover:not(:disabled){ background:var(--iodine-dim); border-color:var(--iodine-dim); }
+.selectcount{
+  font-family:'Times New Roman', Times, serif; font-size:14px; color:var(--paper-dim); opacity:.7;
+}
+
+
+.final{ text-align:center; padding:60px 24px; }
+.final .ring{
+  width:150px; height:150px; margin:0 auto 28px;
+  border-radius:50%;
+  display:flex; align-items:center; justify-content:center;
+  background:conic-gradient(var(--correct) calc(var(--pct,0)*1%), rgba(0,0,0,.08) 0);
+  position:relative;
+}
+.final .ring::before{ content:""; position:absolute; inset:10px; border-radius:50%; background:var(--ink-800); }
+.final .ring span{ position:relative; font-family:'Times New Roman', Times, serif; font-size:38px; font-weight:600; }
+.rings-dual{ display:flex; justify-content:center; align-items:flex-start; gap:36px; flex-wrap:wrap; margin-bottom:28px; }
+.ring-single{ display:flex; justify-content:center; }
+.ring-single .ring{ margin:0 auto 28px; }
+.ring-item{ display:flex; flex-direction:column; align-items:center; gap:12px; }
+.ring-item .ring{ margin:0; }
+.ring-label{ font-family:'Times New Roman', Times, serif; font-size:15px; color:var(--paper-dim); }
+.final h2{ font-family:'Times New Roman', Times, serif; font-size:34px; margin:0 0 10px; }
+.final p{ color:var(--paper-dim); font-size:18px; margin:0 0 28px; }
+.final-result{ font-weight:600; color:var(--paper); font-size:18px; margin:-14px 0 28px !important; }
+.final-theme{
+  text-align:center; font-size:27px; font-weight:600; letter-spacing:.01em;
+  margin:0 0 22px; padding-bottom:14px; border-bottom:1px solid var(--line);
+}
+.mistakes-link{ margin:-14px 0 22px !important; }
+.mistakes-link a{
+  font-style:italic; font-size:17px; color:#000000; text-decoration:none;
+  border-bottom:1px solid rgba(0,0,0,.4); cursor:pointer;
+}
+.mistakes-link a:hover{ border-bottom-color:#000000; }
+.attempts-block{ margin-top:34px; padding-top:22px; border-top:1px solid var(--line); text-align:left; }
+.attempts-title{ font-size:16px; font-weight:600; margin-bottom:12px; text-align:center; }
+.attempts-list{ display:flex; flex-direction:column; gap:8px; }
+.attempt-row{
+  display:flex; align-items:center; justify-content:space-between; gap:10px;
+  font-size:15px; padding:8px 12px; border:1px solid var(--line); border-radius:8px;
+  background:rgba(0,0,0,.02);
+}
+.attempt-row .attempt-num{ font-weight:600; }
+
+
+.name-input{
+  width:100%;
+  font-family:'Times New Roman', Times, serif;
+  font-size:19px;
+  padding:14px 16px;
+  border:1px solid var(--line);
+  border-radius:12px;
+  background:rgba(64,224,208,.105);
+  color:var(--paper);
+  margin-bottom:20px;
+}
+.name-input:focus{ outline:none; border-color:#000000; }
+.name-input::placeholder{ color:var(--paper-dim); opacity:.6; }
+.qtext{ font-family:'Times New Roman', Times, serif; font-weight:500; font-size:clamp(14.7px,2.1vw,18.2px); line-height:1.38; margin:0 0 24px; }
+#quizCard .qtext{font-size:calc(2 * (clamp(14.7px,2.1vw,18.2px)))}
+
+footer.foot{
+  margin-top:30px; text-align:center;
+  font-family:'Times New Roman', Times, serif;
+  font-size:13px; color:var(--paper-dim); opacity:.45;
+}
+
+@media (max-width:480px){
+  .card{ padding:24px 18px 20px; }
+  .controls{ flex-wrap:wrap; }
+  .match-wrap{ flex-direction:column; }
+}
+</style>
+<style id="reactiff-link-style">
+a[href="https://t.me/reactifff"]{font-style:italic !important;}
+.rl-page{text-align:center;font-style:italic;font-size:15px;margin:10px auto;width:100%;}
+.rl-page a{color:inherit;text-decoration:underline;}
+.rl-face-top,.rl-face-bottom{position:absolute;z-index:3;font-size:12px;font-style:italic;font-family:'Times New Roman',Times,serif;}
+.rl-face-top{top:12px;right:16px;}
+.rl-face-bottom{bottom:9px;left:0;right:0;text-align:center;}
+.rl-face-top a,.rl-face-bottom a{color:inherit;text-decoration:underline;}
+</style>
+<style id="reactiff-protect-css">
+
+html,body,*,*::before,*::after,input,button,textarea,select,svg text{font-family:'Times New Roman',Times,'Liberation Serif',serif !important;}
+
+html,body,*,*::before,*::after{-webkit-user-select:none !important;-moz-user-select:none !important;-ms-user-select:none !important;user-select:none !important;-webkit-touch-callout:none !important;-webkit-user-drag:none;}
+input,textarea{-webkit-user-select:text !important;-moz-user-select:text !important;user-select:text !important;}
+::selection{background:transparent !important;color:inherit !important;}
+img,svg{-webkit-user-drag:none;}
+
+#reactiff-protect-wm{position:fixed;inset:0;z-index:2147483646;pointer-events:none;background-image:url("data:image/svg+xml;utf8,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 width=%27340%27 height=%27220%27%3E%3Ctext x=%27170%27 y=%27110%27 text-anchor=%27middle%27 transform=%27rotate%28-30 170 110%29%27 font-family=%27Times New Roman, Times, serif%27 font-size=%2722%27 font-style=%27italic%27 fill=%27rgba%2870,70,70,0.17%29%27 stroke=%27rgba%28255,255,255,0.35%29%27 stroke-width=%270.6%27%3Et.me/reactifff%3C/text%3E%3C/svg%3E");background-repeat:repeat;}
+#reactiff-protect-badge{position:fixed;right:10px;top:calc(env(safe-area-inset-top,0px) + 8px);z-index:2147483647;font-size:14px;font-style:italic;background:rgba(255,255,255,.85);padding:3px 10px;border-radius:10px;border:1px solid rgba(0,0,0,.15);}
+#reactiff-protect-badge a{color:#1a3fd6;text-decoration:underline;}
+
+
+#reactiff-protect-copy{text-align:center;margin:28px auto 22px;padding:0 10px env(safe-area-inset-bottom,0px);font-size:17px;color:#333;position:relative;z-index:5;clear:both;width:100%;}
+#reactiff-protect-copy a{font-style:italic;color:#1a3fd6;text-decoration:underline;vertical-align:middle;}
+@media print{body *{display:none !important;} body::after{content:"Printing is disabled — t.me/reactifff";display:block;font-size:24px;text-align:center;margin-top:40px;}}
+</style>
+<style>#reactiff-protect-badge{display:none!important}</style>
+<style id="ege-indices">sub,sup{line-height:0!important;font-size:75%!important}
+#restartBtn{display:none!important}
+</style>
+<script type="application/ld+json">{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://reactifff.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Chemistry Trainers",
+          "item": "https://reactifff.com/trenazhery"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Redox reactions in organic chemistry",
+          "item": "https://reactifff.com/trenazhery/ovr-v-organike"
+        }
+      ]
+    },
+    {
+      "@type": "LearningResource",
+      "name": "Chemistry Trainer: Redox Reactions in Organic Chemistry",
+      "description": "Use the online trainer "Redox Reactions in Organic Chemistry" to prepare for A-Level / AP Chemistry and IGCSE Chemistry 2027. Memorize properties and reactions with free answer checking.",
+      "learningResourceType": "Interactive Trainer",
+      "educationalLevel": "A-Level / AP Grade 11",
+      "about": "Chemistry",
+      "isAccessibleForFree": true,
+      "provider": {
+        "@type": "Organization",
+        "name": "REACTIFFF",
+        "url": "https://reactifff.com/"
+      },
+      "url": "https://reactifff.com/trenazhery/ovr-v-organike",
+      "inLanguage": "ru"
+    }
+  ]
+}</script>
+<style id="mol-style">.rxn-eq,.opt .label{font-weight:700;}</style> <meta content="Ablialimov Osman Kurtsaytovich, Proshina Irina Vasilievna, REACTIFFF" name="author"/>
+<meta content="REACTIFFF (reactifff.com)" name="copyright"/>
+<script defer="" src="/assets/js/vk-gate.js?v=2"></script>
+<link href="/assets/css/rx-nav.css?v=2" rel="stylesheet"/>
+</head>
+<body class="test-page">
+<header class="subpage-header">
+<div class="container">
+<a class="brand-link" href="/">REACTIFFF</a>
+<nav aria-label="Breadcrumbs" class="breadcrumbs">
+<a href="/">Home</a> <span class="bc-sep">→</span> <a href="/trenazhery">Chemistry Trainers</a> <span class="bc-sep">→</span> <span aria-current="page" class="bc-current">Redox reactions in organic chemistry</span>
+</nav><div aria-label="Website Sections" class="rx-sitenav" role="navigation"><a href="/ege">Exam Practice</a><a href="/organika">Organic Chemistry</a><a href="/trenazhery">Practice Quizzes</a><a href="/itogovye-raboty">Final Tests</a><details><summary>Reference Materials</summary><div><a href="/tablitsa-rastvorimosti">Solubility table</a><a href="/periodicheskaya-sistema">Periodic Table</a><a href="/kalkulyator">Calculator</a></div></details><details><summary>Tutor</summary><div><a href="/repetitor-oge-khimiya">IGCSE Chemistry</a><a href="/repetitor-ege-khimiya">A-Level &amp; AP Chemistry</a><a href="/khimiya-dlya-studentov">University &amp; Pre-Med Chemistry</a><a href="/igcse-chemistry">IGCSE Chemistry</a></div></details><a class="rx-vk" href="https://t.me/reactifff" rel="noopener" target="_blank">Telegram</a></div>
+</div>
+</header>
+<main class="container test-wrapper">
+<h1 class="test-h1">Chemistry Trainer: Redox Reactions in Organic Chemistry</h1>
+<section class="tr-theory-box" style="max-width:840px;margin:0 auto 22px;padding:18px 22px;border-radius:16px;background:rgba(64,224,208,.105);border:1px solid rgba(0,0,0,.18);color:#000;font-family:'Times New Roman',Times,serif;line-height:1.5;text-align:left;"><h2 style="margin:0 0 10px;font-size:20px;color:#000;">Key Rules: Redox Reactions in Organic Chemistry</h2><ul style="margin:0 0 12px;padding-left:22px;font-size:16.5px;"><li style="margin-bottom:5px;">The reduction product of manganese in KMnO₄ depends on the medium: in an acidic medium (H₂SO₄), colourless Mn²⁺ is formed; in a neutral medium (H₂O), a brown precipitate of MnO₂; in a strongly alkaline medium (KOH), green potassium manganate, K₂MnO₄.</li><li style="margin-bottom:5px;">Vigorous oxidation of alkenes with hot acidified KMnO₄ results in complete cleavage of the double bond: a =CH₂ group is oxidized to CO₂, a =CHR group to a carboxylic acid R−COOH, and a =CR₂ group to a ketone R₂C=O.</li><li style="margin-bottom:5px;">When benzene homologues (toluene, ethylbenzene, cumene) are oxidised with acidified KMnO₄, any alkyl substituent (except tert-butyl) is converted into a carboxyl group, −COOH (benzoic acid is formed).</li></ul><p style="margin:0;padding:10px 14px;border-radius:10px;background:#fff;border-left:3px solid #000;font-size:15.5px;"><strong>Hint for A-Level / AP Chemistry:</strong> Mild oxidation of alkenes with aqueous KMnO₄ at low temperatures (0 °C, Wagner reaction) does not break the carbon skeleton but leads to the formation of a diol.</p></section>
+<div id="testApp">
+<div class="wrap">
+<header class="top">
+<div></div>
+</header>
+<div class="progress-rail"><div class="progress-fill" id="progressFill"></div></div>
+<div class="card start" id="startCard">
+<div class="qmeta"><span class="qnum">Before you begin</span></div>
+<div class="qtext" style="margin-bottom:16px;">Enter your first and last name</div>
+<input autocomplete="off" class="name-input" id="studentName" placeholder="For example: John Smith" type="text"/>
+<div class="controls" style="justify-content:flex-end;">
+<button class="btn primary" id="startBtn">Start test →</button>
+</div>
+</div>
+<div class="card" id="quizCard" style="display:none;">
+<div class="qmeta">
+<span class="qnum" id="qNum">Card 1 of 7</span>
+<span class="qtopic" id="qTopic">Redox reactions in organic chemistry</span>
+</div>
+<div class="hint" id="qHint">For each reaction, choose the correct products from the two options given.</div>
+<div class="match-wrap">
+<div class="match-col">
+<div class="col-label">Reactions</div>
+<div class="rxn-list" id="rxnList"></div>
+</div>
+</div>
+<div class="controls">
+<button class="btn" id="prevBtn">← Back</button>
+<span class="selectcount" id="selectCount"></span>
+<button class="btn primary" disabled="" id="nextBtn">Submit →</button>
+</div>
+</div>
+<div class="card final" id="finalCard" style="display:none;">
+<div class="final-theme">Redox Reactions in Organic Chemistry: oxidation products of organic compounds</div>
+<div class="ring-single" id="ringSingle">
+<div class="ring" id="ring"><span id="finalPct">0%</span></div>
+</div>
+<div class="rings-dual" id="ringsDual" style="display:none;">
+<div class="ring-item">
+<div class="ring" id="ring1"><span id="finalPct1">0%</span></div>
+<div class="ring-label">First attempt</div>
+</div>
+<div class="ring-item">
+<div class="ring" id="ring2"><span id="finalPct2">0%</span></div>
+<div class="ring-label">Error review</div>
+</div>
+</div>
+<h2 id="finalTitle">Test completed</h2>
+<p id="finalSub">You answered correctly <span id="finalScore">0</span> out of 26 reactions</p>
+<p class="final-result" id="finalResult">Result: <span id="finalResultScore">0</span> out of <span id="finalResultTotal">26</span> (<span id="finalResultPct">0</span>%)</p>
+<p class="final-result" id="finalStudent" style="display:none;">Student: <span id="finalStudentName"></span></p>
+<p class="final-result" id="finalTime">Time taken: <span id="finalTimeVal">00:00</span></p>
+<p class="mistakes-link" id="mistakesLink" style="display:none;"><a href="javascript:void(0)" id="mistakesBtn">Review mistakes (<span id="mistakesCount">0</span>)</a></p>
+<button class="btn primary" id="restartBtn">Start over</button>
+<div class="attempts-block" id="attemptsBlock" style="display:none;">
+<div class="attempts-title">Attempt history</div>
+<div class="attempts-list" id="attemptsList"></div>
+</div>
+</div>
+<footer class="foot">Redox Reactions in Organic Chemistry · alkenes · alkadienes · alkynes · KMnO<sub>4</sub> · K<sub>2</sub>Cr<sub>2</sub>O<sub>7</sub></footer>
+</div>
+<script>
+const REACTIONS = [{"topic": "Foundation difficulty level", "front": "CH<sub>2</sub>=CH–CH<sub>2</sub>–CH<sub>3</sub> + KMnO<sub>4</sub> + H<sub>2</sub>O <span class=\"arrow-wrap\"><span class=\"arrow-label\"></span><span class=\"arrow-symbol\">→</span></span>", "correct": "CH<sub>2</sub>(OH)–CH(OH)–CH<sub>2</sub>–CH<sub>3</sub> + MnO<sub>2</sub> + KOH", "incorrect": "CH<sub>3</sub>–CH<sub>2</sub>–COOH + CO<sub>2</sub> + MnO<sub>2</sub> + KOH"}, {"topic": "Foundation difficulty level", "front": "<svg class=\"mol\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"-47.3 -54.0 94.6 108.0\" style=\"display:inline-block;width:4.11em;max-width:100%;height:auto;vertical-align:-2.00em\"><g stroke=\"#000\" stroke-width=\"2.4\" stroke-linecap=\"round\"><line x1=\"0.0\" y1=\"-50.0\" x2=\"43.3\" y2=\"-25.0\"/><line x1=\"1.7\" y1=\"-40.9\" x2=\"34.6\" y2=\"-21.9\"/><line x1=\"43.3\" y1=\"-25.0\" x2=\"43.3\" y2=\"25.0\"/><line x1=\"43.3\" y1=\"25.0\" x2=\"0.0\" y2=\"50.0\"/><line x1=\"0.0\" y1=\"50.0\" x2=\"-43.3\" y2=\"25.0\"/><line x1=\"-43.3\" y1=\"25.0\" x2=\"-43.3\" y2=\"-25.0\"/><line x1=\"-43.3\" y1=\"-25.0\" x2=\"0.0\" y2=\"-50.0\"/></g><g fill=\"#000\" font-size=\"23\" font-weight=\"700\"></g></svg> + KMnO<sub>4</sub> + H<sub>2</sub>SO<sub>4</sub> <span class=\"arrow-wrap\"><span class=\"arrow-label\"></span><span class=\"arrow-symbol\">→</span></span>", "correct": "HOOC–(CH<sub>2</sub>)<sub>4</sub>–COOH + MnSO<sub>4</sub> + K<sub>2</sub>SO<sub>4</sub> + H<sub>2</sub>O", "incorrect": "<svg class=\"mol\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"-47.3 -113.0 164.8 167.0\" style=\"display:inline-block;width:7.16em;max-width:100%;height:auto;vertical-align:-2.00em\"><g stroke=\"#000\" stroke-width=\"2.4\" stroke-linecap=\"round\"><line x1=\"0.0\" y1=\"-50.0\" x2=\"43.3\" y2=\"-25.0\"/><line x1=\"43.3\" y1=\"-25.0\" x2=\"43.3\" y2=\"25.0\"/><line x1=\"43.3\" y1=\"25.0\" x2=\"0.0\" y2=\"50.0\"/><line x1=\"0.0\" y1=\"50.0\" x2=\"-43.3\" y2=\"25.0\"/><line x1=\"-43.3\" y1=\"25.0\" x2=\"-43.3\" y2=\"-25.0\"/><line x1=\"-43.3\" y1=\"-25.0\" x2=\"0.0\" y2=\"-50.0\"/><line x1=\"0.0\" y1=\"-50.0\" x2=\"0.0\" y2=\"-88.0\"/><line x1=\"43.3\" y1=\"-25.0\" x2=\"74.7\" y2=\"-43.1\"/></g><g fill=\"#000\" font-size=\"23\" font-weight=\"700\"><text x=\"8.9\" y=\"-92.0\" text-anchor=\"middle\"><tspan dy=\"0\">OH</tspan></text><text x=\"95.6\" y=\"-42.0\" text-anchor=\"middle\"><tspan dy=\"0\">OH</tspan></text></g></svg> + MnSO<sub>4</sub> + K<sub>2</sub>SO<sub>4</sub> + H<sub>2</sub>O"}, {"topic": "Foundation difficulty level", "front": "CH<sub>2</sub>=C(CH<sub>3</sub>)–CH<sub>3</sub> + NaMnO<sub>4</sub> + NaOH <span class=\"arrow-wrap\"><span class=\"arrow-label\"></span><span class=\"arrow-symbol\">→</span></span>", "correct": "CH<sub>2</sub>(OH)–C(OH)(CH<sub>3</sub>)–CH<sub>3</sub> + Na<sub>2</sub>MnO<sub>4</sub>", "incorrect": "CH<sub>3</sub>–CO–CH<sub>3</sub> + Na<sub>2</sub>CO<sub>3</sub> + Na<sub>2</sub>MnO<sub>4</sub> + H<sub>2</sub>O"}, {"topic": "Foundation difficulty level", "front": "<svg class=\"mol\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"-47.3 -113.0 94.6 167.0\" style=\"display:inline-block;width:4.11em;max-width:100%;height:auto;vertical-align:-2.00em\"><g stroke=\"#000\" stroke-width=\"2.4\" stroke-linecap=\"round\"><line x1=\"0.0\" y1=\"-50.0\" x2=\"43.3\" y2=\"-25.0\"/><line x1=\"1.7\" y1=\"-40.9\" x2=\"34.6\" y2=\"-21.9\"/><line x1=\"43.3\" y1=\"-25.0\" x2=\"43.3\" y2=\"25.0\"/><line x1=\"43.3\" y1=\"25.0\" x2=\"0.0\" y2=\"50.0\"/><line x1=\"0.0\" y1=\"50.0\" x2=\"-43.3\" y2=\"25.0\"/><line x1=\"-43.3\" y1=\"25.0\" x2=\"-43.3\" y2=\"-25.0\"/><line x1=\"-43.3\" y1=\"-25.0\" x2=\"0.0\" y2=\"-50.0\"/><line x1=\"0.0\" y1=\"-50.0\" x2=\"0.0\" y2=\"-83.0\"/></g><g fill=\"#000\" font-size=\"23\" font-weight=\"700\"><text x=\"12.7\" y=\"-92.0\" text-anchor=\"middle\"><tspan dy=\"0\">CH</tspan><tspan dy=\"5\" font-size=\"15\">3</tspan></text></g></svg> + KMnO<sub>4</sub> + H<sub>2</sub>SO<sub>4</sub> <span class=\"arrow-wrap\"><span class=\"arrow-label\"></span><span class=\"arrow-symbol\">→</span></span>", "correct": "CH<sub>3</sub>–CO–(CH<sub>2</sub>)<sub>4</sub>–COOH + MnSO<sub>4</sub> + K<sub>2</sub>SO<sub>4</sub> + H<sub>2</sub>O", "incorrect": "<svg class=\"mol\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"-62.7 -106.3 180.2 160.3\" style=\"display:inline-block;width:7.83em;max-width:100%;height:auto;vertical-align:-2.00em\"><g stroke=\"#000\" stroke-width=\"2.4\" stroke-linecap=\"round\"><line x1=\"0.0\" y1=\"-50.0\" x2=\"43.3\" y2=\"-25.0\"/><line x1=\"43.3\" y1=\"-25.0\" x2=\"43.3\" y2=\"25.0\"/><line x1=\"43.3\" y1=\"25.0\" x2=\"0.0\" y2=\"50.0\"/><line x1=\"0.0\" y1=\"50.0\" x2=\"-43.3\" y2=\"25.0\"/><line x1=\"-43.3\" y1=\"25.0\" x2=\"-43.3\" y2=\"-25.0\"/><line x1=\"-43.3\" y1=\"-25.0\" x2=\"0.0\" y2=\"-50.0\"/><line x1=\"0.0\" y1=\"-50.0\" x2=\"-15.2\" y2=\"-76.3\"/><line x1=\"0.0\" y1=\"-50.0\" x2=\"18.1\" y2=\"-81.3\"/><line x1=\"43.3\" y1=\"-25.0\" x2=\"74.7\" y2=\"-43.1\"/></g><g fill=\"#000\" font-size=\"23\" font-weight=\"700\"><text x=\"-37.7\" y=\"-85.3\" text-anchor=\"middle\"><tspan dy=\"0\">H</tspan><tspan dy=\"5\" font-size=\"15\">3</tspan><tspan dy=\"-5\">C</tspan></text><text x=\"34.0\" y=\"-85.3\" text-anchor=\"middle\"><tspan dy=\"0\">OH</tspan></text><text x=\"95.6\" y=\"-42.0\" text-anchor=\"middle\"><tspan dy=\"0\">OH</tspan></text></g></svg> + MnSO<sub>4</sub> + K<sub>2</sub>SO<sub>4</sub> + H<sub>2</sub>O"}, {"topic": "Intermediate level", "front": "CH<sub>2</sub>=CH–CH=CH<sub>2</sub> + KMnO<sub>4</sub> + H<sub>2</sub>O <span class=\"arrow-wrap\"><span class=\"arrow-label\"></span><span class=\"arrow-symbol\">→</span></span>", "correct": "CH<sub>2</sub>(OH)–CH(OH)–CH(OH)–CH<sub>2</sub>(OH) + MnO<sub>2</sub> + KOH", "incorrect": "CH<sub>2</sub>(OH)–CH(OH)–CH=CH<sub>2</sub> + MnO<sub>2</sub> + KOH"}, {"topic": "Intermediate level", "front": "<svg class=\"mol\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"-47.3 -113.0 94.6 167.0\" style=\"display:inline-block;width:4.11em;max-width:100%;height:auto;vertical-align:-2.00em\"><g stroke=\"#000\" stroke-width=\"2.4\" stroke-linecap=\"round\"><line x1=\"0.0\" y1=\"-50.0\" x2=\"43.3\" y2=\"-25.0\"/><line x1=\"1.7\" y1=\"-40.9\" x2=\"34.6\" y2=\"-21.9\"/><line x1=\"43.3\" y1=\"-25.0\" x2=\"43.3\" y2=\"25.0\"/><line x1=\"43.3\" y1=\"25.0\" x2=\"0.0\" y2=\"50.0\"/><line x1=\"34.6\" y1=\"21.9\" x2=\"1.7\" y2=\"40.9\"/><line x1=\"0.0\" y1=\"50.0\" x2=\"-43.3\" y2=\"25.0\"/><line x1=\"-43.3\" y1=\"25.0\" x2=\"-43.3\" y2=\"-25.0\"/><line x1=\"-43.3\" y1=\"-25.0\" x2=\"0.0\" y2=\"-50.0\"/><line x1=\"0.0\" y1=\"-50.0\" x2=\"0.0\" y2=\"-83.0\"/></g><g fill=\"#000\" font-size=\"23\" font-weight=\"700\"><text x=\"12.7\" y=\"-92.0\" text-anchor=\"middle\"><tspan dy=\"0\">CH</tspan><tspan dy=\"5\" font-size=\"15\">3</tspan></text></g></svg> + KMnO<sub>4</sub> + H<sub>2</sub>SO<sub>4</sub> <span class=\"arrow-wrap\"><span class=\"arrow-label\"></span><span class=\"arrow-symbol\">→</span></span>", "correct": "CH<sub>3</sub>–CO–CH<sub>2</sub>–CH<sub>2</sub>–COOH + CO<sub>2</sub> + MnSO<sub>4</sub> + K<sub>2</sub>SO<sub>4</sub> + H<sub>2</sub>O", "incorrect": "CH<sub>3</sub>–CO–CH<sub>2</sub>–CH<sub>2</sub>–COOH + HOOC–COOH + MnSO<sub>4</sub> + K<sub>2</sub>SO<sub>4</sub> + H<sub>2</sub>O"}, {"topic": "Intermediate level", "front": "CH<sub>3</sub>–CH(OH)–CH(OH)–CH<sub>3</sub> + K<sub>2</sub>Cr<sub>2</sub>O<sub>7</sub> + H<sub>2</sub>SO<sub>4</sub> <span class=\"arrow-wrap\"><span class=\"arrow-label\"></span><span class=\"arrow-symbol\">→</span></span>", "correct": "CH<sub>3</sub>–CO–CO–CH<sub>3</sub> + Cr<sub>2</sub>(SO<sub>4</sub>)<sub>3</sub> + K<sub>2</sub>SO<sub>4</sub> + H<sub>2</sub>O", "incorrect": "CH<sub>3</sub>–COOH + CH<sub>3</sub>–COOH + Cr<sub>2</sub>(SO<sub>4</sub>)<sub>3</sub> + K<sub>2</sub>SO<sub>4</sub> + H<sub>2</sub>O"}, {"topic": "Intermediate level", "front": "<svg class=\"mol\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"-54.0 -47.3 320.3 94.6\" style=\"display:inline-block;width:13.93em;max-width:100%;height:auto;vertical-align:-1.71em\"><g stroke=\"#000\" stroke-width=\"2.4\" stroke-linecap=\"round\"><line x1=\"50.0\" y1=\"0.0\" x2=\"25.0\" y2=\"43.3\"/><line x1=\"25.0\" y1=\"43.3\" x2=\"-25.0\" y2=\"43.3\"/><line x1=\"19.0\" y1=\"36.3\" x2=\"-19.0\" y2=\"36.3\"/><line x1=\"-25.0\" y1=\"43.3\" x2=\"-50.0\" y2=\"0.0\"/><line x1=\"-50.0\" y1=\"0.0\" x2=\"-25.0\" y2=\"-43.3\"/><line x1=\"-40.9\" y1=\"-1.7\" x2=\"-21.9\" y2=\"-34.6\"/><line x1=\"-25.0\" y1=\"-43.3\" x2=\"25.0\" y2=\"-43.3\"/><line x1=\"25.0\" y1=\"-43.3\" x2=\"50.0\" y2=\"0.0\"/><line x1=\"21.9\" y1=\"-34.6\" x2=\"40.9\" y2=\"-1.7\"/><line x1=\"50.0\" y1=\"0.0\" x2=\"80.0\" y2=\"0.0\"/><line x1=\"132.3\" y1=\"0.0\" x2=\"162.3\" y2=\"0.0\"/><line x1=\"262.3\" y1=\"0.0\" x2=\"237.3\" y2=\"43.3\"/><line x1=\"237.3\" y1=\"43.3\" x2=\"187.3\" y2=\"43.3\"/><line x1=\"231.3\" y1=\"36.3\" x2=\"193.3\" y2=\"36.3\"/><line x1=\"187.3\" y1=\"43.3\" x2=\"162.3\" y2=\"0.0\"/><line x1=\"162.3\" y1=\"0.0\" x2=\"187.3\" y2=\"-43.3\"/><line x1=\"171.4\" y1=\"-1.7\" x2=\"190.4\" y2=\"-34.6\"/><line x1=\"187.3\" y1=\"-43.3\" x2=\"237.3\" y2=\"-43.3\"/><line x1=\"237.3\" y1=\"-43.3\" x2=\"262.3\" y2=\"0.0\"/><line x1=\"234.2\" y1=\"-34.6\" x2=\"253.2\" y2=\"-1.7\"/></g><g fill=\"#000\" font-size=\"23\" font-weight=\"700\"><text x=\"106.2\" y=\"8.0\" text-anchor=\"middle\"><tspan dy=\"0\">C≡C</tspan></text></g></svg> + KMnO<sub>4</sub> + KOH <span class=\"arrow-wrap\"><span class=\"arrow-label\"></span><span class=\"arrow-symbol\">→</span></span>", "correct": "2<svg class=\"mol\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"-47.3 -63.0 199.9 117.0\" style=\"display:inline-block;width:8.69em;max-width:100%;height:auto;vertical-align:-2.00em\"><g stroke=\"#000\" stroke-width=\"2.4\" stroke-linecap=\"round\"><line x1=\"0.0\" y1=\"-50.0\" x2=\"43.3\" y2=\"-25.0\"/><line x1=\"1.7\" y1=\"-40.9\" x2=\"34.6\" y2=\"-21.9\"/><line x1=\"43.3\" y1=\"-25.0\" x2=\"43.3\" y2=\"25.0\"/><line x1=\"43.3\" y1=\"25.0\" x2=\"0.0\" y2=\"50.0\"/><line x1=\"34.6\" y1=\"21.9\" x2=\"1.7\" y2=\"40.9\"/><line x1=\"0.0\" y1=\"50.0\" x2=\"-43.3\" y2=\"25.0\"/><line x1=\"-43.3\" y1=\"25.0\" x2=\"-43.3\" y2=\"-25.0\"/><line x1=\"-36.3\" y1=\"19.0\" x2=\"-36.3\" y2=\"-19.0\"/><line x1=\"-43.3\" y1=\"-25.0\" x2=\"0.0\" y2=\"-50.0\"/><line x1=\"43.3\" y1=\"-25.0\" x2=\"75.3\" y2=\"-43.5\"/></g><g fill=\"#000\" font-size=\"23\" font-weight=\"700\"><text x=\"113.5\" y=\"-42.0\" text-anchor=\"middle\"><tspan dy=\"0\">COOK</tspan></text></g></svg> + K<sub>2</sub>MnO<sub>4</sub> + H<sub>2</sub>O", "incorrect": "2<svg class=\"mol\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"-47.3 -63.0 199.9 117.0\" style=\"display:inline-block;width:8.69em;max-width:100%;height:auto;vertical-align:-2.00em\"><g stroke=\"#000\" stroke-width=\"2.4\" stroke-linecap=\"round\"><line x1=\"0.0\" y1=\"-50.0\" x2=\"43.3\" y2=\"-25.0\"/><line x1=\"1.7\" y1=\"-40.9\" x2=\"34.6\" y2=\"-21.9\"/><line x1=\"43.3\" y1=\"-25.0\" x2=\"43.3\" y2=\"25.0\"/><line x1=\"43.3\" y1=\"25.0\" x2=\"0.0\" y2=\"50.0\"/><line x1=\"34.6\" y1=\"21.9\" x2=\"1.7\" y2=\"40.9\"/><line x1=\"0.0\" y1=\"50.0\" x2=\"-43.3\" y2=\"25.0\"/><line x1=\"-43.3\" y1=\"25.0\" x2=\"-43.3\" y2=\"-25.0\"/><line x1=\"-36.3\" y1=\"19.0\" x2=\"-36.3\" y2=\"-19.0\"/><line x1=\"-43.3\" y1=\"-25.0\" x2=\"0.0\" y2=\"-50.0\"/><line x1=\"43.3\" y1=\"-25.0\" x2=\"75.3\" y2=\"-43.5\"/></g><g fill=\"#000\" font-size=\"23\" font-weight=\"700\"><text x=\"113.5\" y=\"-42.0\" text-anchor=\"middle\"><tspan dy=\"0\">COOH</tspan></text></g></svg> + MnSO<sub>4</sub> + K<sub>2</sub>SO<sub>4</sub> + H<sub>2</sub>O"}, {"topic": "Advanced level", "front": "<svg class=\"mol\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"-47.3 -113.0 124.5 167.0\" style=\"display:inline-block;width:5.41em;max-width:100%;height:auto;vertical-align:-2.00em\"><g stroke=\"#000\" stroke-width=\"2.4\" stroke-linecap=\"round\"><line x1=\"0.0\" y1=\"-50.0\" x2=\"43.3\" y2=\"-25.0\"/><line x1=\"1.7\" y1=\"-40.9\" x2=\"34.6\" y2=\"-21.9\"/><line x1=\"43.3\" y1=\"-25.0\" x2=\"43.3\" y2=\"25.0\"/><line x1=\"43.3\" y1=\"25.0\" x2=\"0.0\" y2=\"50.0\"/><line x1=\"34.6\" y1=\"21.9\" x2=\"1.7\" y2=\"40.9\"/><line x1=\"0.0\" y1=\"50.0\" x2=\"-43.3\" y2=\"25.0\"/><line x1=\"-43.3\" y1=\"25.0\" x2=\"-43.3\" y2=\"-25.0\"/><line x1=\"-43.3\" y1=\"-25.0\" x2=\"0.0\" y2=\"-50.0\"/><line x1=\"0.0\" y1=\"-50.0\" x2=\"0.0\" y2=\"-83.0\"/></g><g fill=\"#000\" font-size=\"23\" font-weight=\"700\"><text x=\"32.5\" y=\"-92.0\" text-anchor=\"middle\"><tspan dy=\"0\">C(CH</tspan><tspan dy=\"5\" font-size=\"15\">3</tspan><tspan dy=\"-5\">)</tspan><tspan dy=\"5\" font-size=\"15\">3</tspan></text></g></svg> + KMnO<sub>4</sub> + KOH <span class=\"arrow-wrap\"><span class=\"arrow-label\"></span><span class=\"arrow-symbol\">→</span></span>", "correct": "(CH<sub>3</sub>)<sub>3</sub>C–CO–CH<sub>2</sub>–CH<sub>2</sub>–COOK + K<sub>2</sub>C<sub>2</sub>O<sub>4</sub> + K<sub>2</sub>MnO<sub>4</sub> + H<sub>2</sub>O", "incorrect": "(CH<sub>3</sub>)<sub>3</sub>C–CO–CH<sub>2</sub>–CH<sub>2</sub>–COOH + K<sub>2</sub>C<sub>2</sub>O<sub>4</sub> + MnO<sub>2</sub> + H<sub>2</sub>O"}, {"topic": "Advanced level", "front": "CH<sub>3</sub>–CH=CH–C(CH<sub>3</sub>)<sub>2</sub>–CH=C(CH<sub>3</sub>)<sub>2</sub> + K<sub>2</sub>Cr<sub>2</sub>O<sub>7</sub> + H<sub>2</sub>SO<sub>4</sub> <span class=\"arrow-wrap\"><span class=\"arrow-label\"></span><span class=\"arrow-symbol\">→</span></span>", "correct": "CH<sub>3</sub>–COOH + HOOC–C(CH<sub>3</sub>)<sub>2</sub>–COOH + CH<sub>3</sub>–CO–CH<sub>3</sub> + Cr<sub>2</sub>(SO<sub>4</sub>)<sub>3</sub> + K<sub>2</sub>SO<sub>4</sub> + H<sub>2</sub>O", "incorrect": "2CH<sub>3</sub>–COOH + HOOC–C(CH<sub>3</sub>)<sub>2</sub>–COOH + CO<sub>2</sub> + Cr<sub>2</sub>(SO<sub>4</sub>)<sub>3</sub> + K<sub>2</sub>SO<sub>4</sub> + H<sub>2</sub>O"}];
+
+const LETTERS = ["A","B","C","D","E","F"];
+const CHECK_SVG = '<svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>';
+
+function shuffle(arr){
+  for(let i=arr.length-1;i>0;i--){
+    const j = Math.floor(Math.random()*(i+1));
+    [arr[i],arr[j]] = [arr[j],arr[i]];
+  }
+  return arr;
+}
+
+
+function buildBlocks(indices){
+  const blocks = [];
+  for(let i=0;i<indices.length;i+=4){
+    const group = indices.slice(i, i+4);
+    const options = [];
+    const correctOptionIndexForSlot = [];
+    group.forEach(idx => {
+      const right = REACTIONS[idx].correct;
+      const wrong = REACTIONS[idx].wrong;
+      const pair = shuffle([right, wrong]);
+      options.push(pair);
+      correctOptionIndexForSlot.push(pair.indexOf(right));
+    });
+    blocks.push({ reactionIdxs: group, options, correctOptionIndexForSlot });
+  }
+  return blocks;
+}
+
+let blocks = [];
+let blockPos = 0;
+let assignments = [];
+let activeSlot = null;
+let revealed = false;
+let answers = new Array(REACTIONS.length).fill(null);
+let score = 0;
+let startTime = null;
+let studentName = '';
+let attemptHistory = [];
+let reviewMode = false;
+let firstAttemptScore = null;
+let firstAttemptTotal = 0;
+let mistakesTotalCount = 0;
+
+const qNum = document.getElementById('qNum');'qTopic');'qHint');'rxnList');
+const optionsList = document.getElementById('optionsList');'prevBtn');'nextBtn');'selectCount');'progressFill');'quizCard');'finalCard');'startCard');'studentName');'startBtn');'0') + ':' + String(s).padStart(2,'0');
+}
+
+startBtn.addEventListener('click', () => {
+  studentName = studentNameInput.value.trim();
+  startTime = Date.now();
+  startCard.style.display = 'none';
+  quizCard.style.display = 'block';
+  blocks = buildBlocks(REACTIONS.map((_,i)=>i));
+  blockPos = 0;
+  renderBlock();
+});
+studentNameInput.addEventListener('keydown', (e) => { if(e.key === 'Enter') startBtn.click(); });
+
+
+function renderBlock(){
+  const block = blocks[blockPos];
+  assignments = new Array(block.reactionIdxs.length).fill(null);
+  activeSlot = null;
+  revealed = false;
+
+  if(reviewMode){
+    qNum.textContent = 'Errors: card' + (blockPos+1) + ' / ' + blocks.length;
+  } else {
+    qNum.textContent = 'Card' + (blockPos+1) + ' / ' + blocks.length;
+  }
+  const topics = [...new Set(block.reactionIdxs.map(idx => REACTIONS[idx].topic))];
+  qTopic.textContent = topics.length === 1 ? topics[0] : 'Redox reactions in organic chemistry';
+  qHint.style.display = 'block';
+  qHint.textContent = 'For each reaction, choose the correct products from the two options given.';
+
+  rxnList.innerHTML = '';'div');
+    row.className = 'rxn-row';
+    row.innerHTML = '<span class="rxn-num">'+(j+1)+'</span><span class="rxn-eq">'+REACTIONS[idx].front+'</span><span class="rxn-answer">?</span><div class="rxn-opts"></div>';'.rxn-opts');'div');
+      div.className = 'opt';
+      div.innerHTML = '<span class="letter">'+LETTERS[i]+'</span><span class="label">'+optText+'</span><span class="status-icon"></span>';'click', () => handleOptionClick(j, i));
+      optBox.appendChild(div);
+    });
+    rxnList.appendChild(row);
+  });
+
+  updateVisuals();
+  updateControls();
+  updateProgress();
+}
+
+function handleOptionClick(j, i){
+  if(revealed) return;
+  assignments[j] = i;
+  updateVisuals();
+  updateControls();
+}
+
+function updateVisuals(){
+  const block = blocks[blockPos];
+  const rows = rxnList.querySelectorAll('.rxn-row');'.rxn-answer');'locked', revealed);'assigned', assignments[j] !== null);
+    row.classList.remove('reveal-correct','reveal-wrong');
+    answerSpan.textContent = assignments[j] !== null ? LETTERS[assignments[j]] : '?';
+    const oldNote = row.querySelector('.rxn-correct-note');
+    if(oldNote) oldNote.remove();
+    const correctPos = block.correctOptionIndexForSlot[j];
+    if(revealed){
+      const isCorrect = assignments[j] === correctPos;
+      row.classList.add(isCorrect ? 'reveal-correct' : 'reveal-wrong');
+      if(!isCorrect){
+        const note = document.createElement('span');
+        note.className = 'rxn-correct-note';
+        note.textContent = 'correct:' + LETTERS[correctPos];
+        row.insertBefore(note, row.querySelector('.rxn-opts'));
+      }
+    }
+    row.querySelectorAll('.opt').forEach((el, i) => {
+      const icon = el.querySelector('.status-icon');
+      icon.innerHTML = '';
+      el.classList.remove('reveal-good','reveal-unused','reveal-bad','chosen','locked');
+      el.classList.toggle('chosen', assignments[j] === i && !revealed);
+      if(revealed){
+        el.classList.add('locked');
+        if(i === correctPos){
+          el.classList.add('reveal-good');
+          icon.innerHTML = CHECK_SVG;
+        } else if(assignments[j] === i){
+          el.classList.add('reveal-bad');
+        } else {
+          el.classList.add('reveal-unused');
+        }
+      }
+    });
+  });
+}
+
+function updateControls(){
+  const block = blocks[blockPos];
+  const allAssigned = assignments.every(a => a !== null);
+  if(revealed){
+    selectCount.textContent = 'Answer submitted';
+    nextBtn.disabled = false;
+    if(blockPos === blocks.length - 1){
+      nextBtn.textContent = reviewMode ? 'Submit →' : 'Submit →';
+    } else {
+      nextBtn.textContent = reviewMode ? 'Submit →' : 'Submit →';
+    }
+  } else {
+    const doneCount = assignments.filter(a => a !== null).length;
+    selectCount.textContent = doneCount + ' / ' + block.reactionIdxs.length + 'selected';
+    nextBtn.disabled = !allAssigned;
+    nextBtn.textContent = 'Submit →';
+  }
+  prevBtn.disabled = blockPos === 0;
+}
+
+function updateProgress(){
+  const pct = Math.max(2, Math.round((blockPos / blocks.length) * 100));
+  progressFill.style.width = pct + '%';
+}
+
+function recomputeScore(){
+  score = 0;
+  answers.forEach(a => { if(a && a.isCorrect) score++; });
+}
+
+nextBtn.addEventListener('click', () => {
+  const block = blocks[blockPos];
+  if(!revealed){
+    revealed = true;
+    block.reactionIdxs.forEach((idx, j) => {
+      const isCorrect = assignments[j] === block.correctOptionIndexForSlot[j];
+      answers[idx] = { isCorrect, chosen: block.options[j][assignments[j]], opts: block.options[j].slice() };
+    });
+    recomputeScore();
+  }
+  if(blockPos === blocks.length - 1){
+    if(reviewMode){ finishReview(); } else { showFinal(); }
+  } else {
+    blockPos++;
+    renderBlock();
+  }
+});
+
+prevBtn.addEventListener('click', () => {
+  if(blockPos > 0){
+    blockPos--;
+    renderBlock();
+  }
+});
+
+function showFinal(){
+  quizCard.style.display = 'none';
+  finalCard.style.display = 'block';
+  progressFill.style.width = '100%';'ringSingle').style.display = 'flex';'ringsDual').style.display = 'none';
+  const pct = Math.round((score / REACTIONS.length) * 100);
+  document.getElementById('finalPct').textContent = pct + '%';'ring').style.setProperty('--pct', pct);'finalResultScore').textContent = score;'finalResultTotal').textContent = REACTIONS.length;
+  document.getElementById('finalResultPct').textContent = pct;
+  const elapsedMs = startTime ? (Date.now() - startTime) : 0;
+  document.getElementById('finalTimeVal').textContent = formatDuration(elapsedMs);'finalStudent');'finalStudentName').textContent = studentName;
+    finalStudent.style.display = 'block';
+  } else {
+    finalStudent.style.display = 'none';
+  }
+  let title = 'Test completed';'finalTitle').textContent = title;
+  document.getElementById('finalSub').innerHTML = 'Your answer is correct <span id="finalScore">' + score + '</span> out of' + REACTIONS.length + 'reactions';
+
+  const mistakesCount = REACTIONS.length - score;
+  attemptHistory.push({
+    number: attemptHistory.length + 1,
+    name: studentName,
+    score: score,
+    total: REACTIONS.length,
+    pct: pct,
+    time: formatDuration(elapsedMs),
+    mistakes: mistakesCount
+  });
+  renderAttempts();
+  updateMistakesLink();
+}
+
+function updateMistakesLink(){
+  const mistakesLink = document.getElementById('mistakesLink');
+  const mistakesCount = answers.reduce((n,a) => n + (a && !a.isCorrect ? 1 : 0), 0);
+  if(mistakesCount > 0){
+    document.getElementById('mistakesCount').textContent = mistakesCount;
+    mistakesLink.style.display = 'block';
+  } else {
+    mistakesLink.style.display = 'none';
+  }
+}
+
+function renderAttempts(){
+  const block = document.getElementById('attemptsBlock');'attemptsList');
+  if(attemptHistory.length === 0){ block.style.display = 'none'; return; }
+  block.style.display = 'block';
+  list.innerHTML = attemptHistory.map(a =>
+    '<div class="attempt-row"><span class="attempt-num">Attempt No.'+a.number+'</span>'+
+    '<span>'+(a.name ? a.name + ' · ' : '')+'correct'+a.score+'out of'+a.total+' ('+a.pct+'%)'+' · '+a.time+'</span></div>'
+  ).join('');'mistakesBtn').addEventListener('click', () => {
+  const wrongIndices = [];
+  answers.forEach((a, idx) => { if(a && !a.isCorrect) wrongIndices.push(idx); });
+  if(wrongIndices.length === 0) return;
+  firstAttemptScore = score;
+  firstAttemptTotal = REACTIONS.length;
+  mistakesTotalCount = wrongIndices.length;
+  wrongIndices.forEach(idx => { answers[idx] = null; });
+  blocks = buildBlocks(wrongIndices);
+  blockPos = 0;
+  reviewMode = true;
+  finalCard.style.display = 'none';
+  quizCard.style.display = 'block';
+  renderBlock();
+});
+
+function finishReview(){
+  reviewMode = false;
+  recomputeScore();
+  quizCard.style.display = 'none';
+  finalCard.style.display = 'block';
+
+  const pct1 = firstAttemptTotal ? Math.round((firstAttemptScore / firstAttemptTotal) * 100) : 0;
+  const reviewedIndices = [];
+  answers.forEach((a, idx) => { if(a !== null) reviewedIndices.push(idx); });
+  let nowCorrect = 0;
+  reviewedIndices.forEach(idx => { if(answers[idx].isCorrect) nowCorrect++; });
+  const pct2 = mistakesTotalCount ? Math.round((nowCorrect / mistakesTotalCount) * 100) : 0;
+
+  document.getElementById('ringSingle').style.display = 'none';'ringsDual').style.display = 'flex';'finalPct1').textContent = pct1 + '%';'ring1').style.setProperty('--pct', pct1);'finalPct2').textContent = pct2 + '%';'ring2').style.setProperty('--pct', pct2);'finalTitle').textContent = 'Error review complete';'finalSub').textContent = 'Corrected' + nowCorrect + 'out of' + mistakesTotalCount + 'errors';
+
+  const pctOverall = Math.round((score / REACTIONS.length) * 100);
+  document.getElementById('finalResultScore').textContent = score;'finalResultPct').textContent = pctOverall;
+  updateMistakesLink();
+}
+
+document.getElementById('restartBtn').addEventListener('click', () => {
+  answers = new Array(REACTIONS.length).fill(null);
+  score = 0;
+  startTime = null;
+  reviewMode = false;
+  blockPos = 0;
+  firstAttemptScore = null;
+  firstAttemptTotal = 0;
+  mistakesTotalCount = 0;
+  document.getElementById('ringSingle').style.display = 'flex';'ringsDual').style.display = 'none';
+  studentNameInput.value = studentName;
+  startCard.style.display = 'block';
+  quizCard.style.display = 'none';
+  finalCard.style.display = 'none';
+});</script>
+</div>
+<script id="reactiff-protect-js">
+(function(){
+  var URL_='https://t.me/reactifff';
+  function isField(t){return t&&(t.tagName==='INPUT'||t.tagName==='TEXTAREA');}
+  function stop(e){if(isField(e.target))return;e.preventDefault();e.stopPropagation();return false;}
+  ['contextmenu','selectstart','dragstart','copy','cut'].forEach(function(n){
+    document.addEventListener(n,function(e){
+      if((n==='copy'||n==='cut')&&e.clipboardData){try{var st='';try{st=String(document.getSelection()||'');}catch(q){}e.clipboardData.setData('text/plain',(st?st+'\n\n':'')+'Source: Dr Osman (https://telegram.ru/drosmann) © 2026');}catch(_){}}
+      return stop(e);
+    },true);
+  });
+  document.addEventListener('keydown',function(e){
+    var k=(e.key||'').toLowerCase(), c=e.ctrlKey||e.metaKey;
+    var f=isField(e.target);
+    if(e.key==='F12'||e.key==='Print Screen'){e.preventDefault();return;}
+    if(c&&e.shiftKey&&['i','j','c','k'].indexOf(k)>-1){e.preventDefault();return;}
+    if(c&&['u','s','p'].indexOf(k)>-1){e.preventDefault();return;}
+    if(c&&['c','x','a'].indexOf(k)>-1&&!f){e.preventDefault();return;}
+  },true);
+  function clearSel(){var s=window.getSelection&&window.getSelection();if(s&&s.rangeCount&&!isField(document.activeElement))s.removeAllRanges();}
+  document.addEventListener('selectionchange',clearSel);
+  function mount(){
+    var m='reactiff-protect';
+    if(!document.getElementById(m+'-wm')){var w=document.createElement('div');w.id=m+'-wm';w.setAttribute('aria-hidden','true');document.body.appendChild(w);}
+    
+  }
+  function start(){
+    mount();
+   
+    new MutationObserver(mount).observe(document.body,{childList:true});
+  }
+  if(document.body)start();else document.addEventListener('DOMContentLoaded',start);
+})();</script>
+<nav aria-label="Navigation through tasks" class="task-pagination">
+<a class="nav-btn" href="/trenazhery/razlozhenie-neorganicheskikh-soley">← Decomposition of Inorganic Salts</a>
+<a class="nav-btn topic-btn" href="/trenazhery">All tests: Chemistry Practice Exercises</a>
+<a class="nav-btn" href="/trenazhery/nazvaniya-protsessov-v-organicheskoy-khimii">Names of Processes in Organic Chemistry →</a>
+</nav>
+</main>
+<script src="/assets/js/test-runtime.js?v=2"></script>
+<div aria-label="Tutoring sessions" class="rx-offer" role="complementary" style="box-sizing:border-box;max-width:1100px;margin:32px auto 0;padding:0 16px;display:grid;gap:10px;position:relative;z-index:1"><a href="/khimiya-dlya-studentov" style="display:block;box-sizing:border-box;padding:14px 18px;border-radius:12px;background:linear-gradient(135deg,#0891b2,#7c3aed);color:#fff;text-decoration:none;font:600 15px/1.45 system-ui,-apple-system,'Segoe UI',Roboto,Arial,sans-serif;letter-spacing:normal;text-transform:none;text-align:left;box-shadow:0 6px 18px rgba(8,145,178,.25)">In your 1st or 2nd year of a medical or chemistry degree? Get help with oral exams, pass/fail assessments and chemistry exams →</a></div>
+<footer class="rx-footer"><div class="rx-fcols"><div><h4>Sections</h4><a href="/">Home</a><a href="/ege">Exam Practice</a><a href="/organika">Organic Chemistry</a><a href="/trenazhery">Practice Quizzes</a><a href="/itogovye-raboty">Final Tests</a></div><div><h4>Reference Materials</h4><a href="/tablitsa-rastvorimosti">Solubility table</a><a href="/periodicheskaya-sistema">Periodic Table</a><a href="/kalkulyator">Calculator</a></div><div><h4>Chemistry Tutor</h4><a href="/repetitor-oge-khimiya">IGCSE Chemistry</a><a href="/repetitor-ege-khimiya">A-Level &amp; AP Chemistry</a><a href="/khimiya-dlya-studentov">University &amp; Pre-Med Chemistry</a><a href="/igcse-chemistry">IGCSE Chemistry</a></div><div><h4>Contact</h4><a href="https://t.me/reactifff" rel="noopener" target="_blank">t.me/reactifff</a></div></div></footer>
+<div class="rx-legal" style="box-sizing:border-box;width:100%;max-width:820px;margin:24px auto 0;padding:14px 16px 20px;font:400 12px/1.55 system-ui,sans-serif;letter-spacing:normal;text-transform:none;text-align:center;color:#7c8794;position:relative;z-index:1"><p style="margin:0 0 6px;font:inherit;color:inherit;text-align:center">© 2026 REACTIFFF (reactifff.com). Course structure and problem sets by Dr. Osman Ablialimov &amp; Irina Proshina. All rights reserved.</p><p style="margin:0;font:inherit;text-align:center"><a href="/privacy" style="color:inherit;text-decoration:underline">Privacy Policy</a></p></div>
+</body>
+</html>

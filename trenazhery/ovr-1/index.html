@@ -1,0 +1,984 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Chemistry Trainer: Redox Reactions in Inorganic Chemistry (Part 1)</title>
+<meta content='Online Trainer "Redox Reactions in Inorganic Chemistry (Part 1)" for preparation for A-Level / AP Chemistry 2027: products of redox reactions with halogens, oxygen, compounds of Fe(III), Mn, Cr, and H₂SO₄ (conc.). Free, with verification.' name="description"/>
+<link href="https://reactifff.com/trenazhery/ovr-1" rel="canonical"/>
+<meta content="article" property="og:type"/>
+<meta content="REACTIFFF — A-Level / AP Chemistry" property="og:site_name"/>
+<meta content="Chemistry Trainer: Redox Reactions in Inorganic Chemistry (Part 1)" property="og:title"/>
+<meta content='Online Trainer "Redox Reactions in Inorganic Chemistry (Part 1)" for preparation for A-Level / AP Chemistry 2027: products of redox reactions with halogens, oxygen, compounds of Fe(III), Mn, Cr, and H₂SO₄ (conc.). Free, with verification.' property="og:description"/>
+<meta content="https://reactifff.com/trenazhery/ovr-1" property="og:url"/>
+<meta content="en_US" property="og:locale"/>
+<link href="/assets/css/style.css?v=5" rel="stylesheet"/>
+<link href="/assets/css/test-unify.css?v=2" rel="stylesheet"/>
+<style>
+:root{
+  --ink-900:#ffffff;
+  --ink-800:#ffffff;
+  --ink-700:#f2f2f2;
+  --paper:#000000;
+  --paper-dim:#3a3a3a;
+  --iodine:#000000;
+  --iodine-dim:#000000;
+  --correct:#2f8f4e;
+  --correct-glow:rgba(47,143,78,.30);
+  --wrong:#c0392b;
+  --wrong-glow:rgba(192,57,43,.30);
+  --line:rgba(0,0,0,.18);
+}
+*{box-sizing:border-box; font-family:'Times New Roman', Times, serif;}
+html,body{margin:0;padding:0;}
+body{
+  background:#ffffff;
+  color:var(--paper);
+  font-family:'Times New Roman', Times, serif;
+  min-height:100vh;
+  display:flex;
+  flex-direction:column;
+  align-items:center;
+  padding:32px 16px 64px;
+}
+
+.wrap{ width:100%; max-width:840px; position:relative; z-index:1; }
+
+.link-corner{
+  width:100%;
+  text-align:right;
+  margin-bottom:6px;
+}
+.link-corner a{
+  font-style:italic;
+  font-size:17px;
+  color:#000000;
+  text-decoration:none;
+  border-bottom:1px solid rgba(0,0,0,.35);
+}
+.link-corner a:hover{ border-bottom-color:#000000; }
+
+
+header.top{
+  display:flex; align-items:baseline; justify-content:space-between;
+  margin-bottom:22px; gap:12px; flex-wrap:wrap;
+}
+h1{
+  font-family:'Times New Roman', Times, serif;
+  font-weight:600;
+  font-size:clamp(30px,5vw,42px);
+  margin:2px 0 0;
+  letter-spacing:-.01em;
+}
+.score-pill{
+  font-family:'Times New Roman', Times, serif;
+  font-size:16px;
+  background:rgba(64,224,208,.105);
+  border:1px solid var(--line);
+  border-radius:100px;
+  padding:8px 16px;
+  display:flex; align-items:center; gap:8px;
+  white-space:nowrap;
+}
+.score-pill b{color:var(--correct); font-weight:600;}
+
+
+.progress-rail{
+  height:6px; width:100%;
+  background:rgba(0,0,0,.08);
+  border-radius:4px; overflow:hidden;
+  margin-bottom:28px;
+  border:1px solid var(--line);
+}
+.progress-fill{
+  height:100%;
+  background:linear-gradient(90deg,var(--iodine-dim),var(--iodine));
+  width:2%;
+  transition:width .4s cubic-bezier(.4,0,.2,1);
+}
+
+
+.card{
+  background:rgba(64,224,208,.105);
+  border:1px solid var(--line);
+  border-radius:18px;
+  padding:32px 28px 26px;
+  position:relative;
+  overflow:hidden;
+}
+.card::before{
+  content:"";
+  position:absolute; top:0; left:0; right:0; height:3px;
+  background:linear-gradient(90deg,var(--iodine),transparent 70%);
+}
+.qmeta{
+  display:flex; align-items:center; gap:12px; margin-bottom:14px;
+}
+.qnum{
+  font-family:'Times New Roman', Times, serif;
+  font-size:20.8px; color:var(--iodine);
+  background:rgba(64,224,208,.105);
+  border:1px solid rgba(0,0,0,.35);
+  border-radius:8px;
+  padding:4px 10px;
+}
+.qtopic{
+  font-family:'Times New Roman', Times, serif;
+  font-size:18.2px; letter-spacing:.06em; text-transform:uppercase;
+  color:var(--paper); opacity:.55;
+}
+.hint{
+  font-family:'Times New Roman', Times, serif;
+  font-size:9.8px;
+  color:var(--paper-dim);
+  margin:0 0 20px;
+  opacity:.75;
+}
+#quizCard .hint{font-size:calc(2 * (9.8px))}
+.arrow-wrap{ display:inline-block; position:relative; text-align:center; vertical-align:middle; margin:0 8px; }
+.arrow-wrap .arrow-label{ position:absolute; left:50%; top:-16px; transform:translateX(-50%); font-size:12px; white-space:nowrap; }
+.arrow-wrap .arrow-symbol{ font-size:1em; }
+  .arrow-wrap.long{ vertical-align:baseline; }
+  .arrow-wrap.long .arrow-label{ position:static; display:block; transform:none; line-height:1.2; }
+
+
+.match-wrap{ display:flex; gap:22px; flex-wrap:wrap; align-items:flex-start; }
+.match-col{ flex:1 1 260px; min-width:240px; }
+.col-label{
+  font-family:'Times New Roman', Times, serif;
+  font-size:13px; letter-spacing:.08em; text-transform:uppercase;
+  color:var(--paper-dim); opacity:.75; margin-bottom:10px;
+}
+.rxn-list{ display:flex; flex-direction:column; gap:10px; }
+.rxn-row{
+  display:flex; align-items:center; gap:12px;
+  background:rgba(64,224,208,.105);
+  border:1px solid var(--line);
+  border-radius:12px;
+  padding:14px 14px;
+  cursor:pointer;
+  transition:border-color .18s, background .18s;
+}
+.rxn-row:hover:not(.locked){ border-color:rgba(0,0,0,.5); background:rgba(64,224,208,.14); }
+.rxn-row .rxn-num{
+  font-weight:600; font-size:19.2px; color:var(--iodine);
+  width:28.8px; height:28.8px; flex:0 0 28.8px;
+  border:1px solid rgba(0,0,0,.4); border-radius:50%;
+  display:flex; align-items:center; justify-content:center;
+}
+.rxn-row .rxn-eq{ flex:1 1 auto; font-size:21.6px; line-height:1.4; }
+.rxn-row .rxn-answer{
+  flex:0 0 auto; min-width:31.2px; height:31.2px; padding:0 6px;
+  border:1px solid rgba(0,0,0,.4); border-radius:8px;
+  display:flex; align-items:center; justify-content:center;
+  font-weight:600; font-size:18px; color:var(--paper-dim);
+}
+.rxn-row.active{ border-color:var(--iodine); background:rgba(64,224,208,.14); box-shadow:0 0 0 1px rgba(0,0,0,.15); }
+.rxn-row.assigned .rxn-answer{ color:var(--iodine); border-color:var(--iodine); background:rgba(64,224,208,.105); }
+.rxn-row.locked{ cursor:default; }
+.rxn-row.reveal-correct{ border-color:var(--correct); background:rgba(79,174,111,.10); }
+.rxn-row.reveal-correct .rxn-answer{ background:var(--correct); color:#fff; border-color:var(--correct); }
+.rxn-row.reveal-wrong{ border-color:var(--wrong); background:rgba(226,96,79,.08); }
+.rxn-row.reveal-wrong .rxn-answer{ background:var(--wrong); color:#fff; border-color:var(--wrong); }
+.rxn-row .rxn-correct-note{ font-size:13px; color:var(--correct); margin-left:6px; white-space:nowrap; }
+
+.opt-list{ display:flex; flex-direction:column; gap:10px; }
+.opt{
+  display:flex; align-items:center; gap:14px;
+  background:rgba(64,224,208,.105);
+  border:1px solid var(--line);
+  border-radius:12px;
+  padding:12px 14px;
+  cursor:pointer;
+  font-size:20.4px; line-height:1.4;
+  transition:border-color .18s, background .18s, opacity .18s;
+}
+.opt:hover:not(.locked){ border-color:rgba(0,0,0,.5); background:rgba(64,224,208,.14); }
+.opt .letter{
+  font-weight:600; font-size:18px; color:var(--iodine);
+  width:28.8px; height:28.8px; flex:0 0 28.8px;
+  border:1px solid rgba(0,0,0,.4); border-radius:50%;
+  display:flex; align-items:center; justify-content:center;
+}
+.opt.used-somewhere{ opacity:.55; }
+.opt.locked{ cursor:default; }
+.opt.reveal-good{ border-color:var(--correct); background:rgba(79,174,111,.10); opacity:1; }
+.opt.reveal-good .letter{ background:var(--correct); color:#fff; border-color:var(--correct); }
+.opt.reveal-unused{ opacity:.4; }
+
+
+.rxn-row{ flex-wrap:wrap; cursor:default; }
+.rxn-row .rxn-opts{ flex:0 0 100%; display:flex; flex-direction:column; gap:8px; margin-top:4px; }
+.opt.chosen{ border-color:var(--iodine); background:rgba(64,224,208,.105); }
+.opt.reveal-bad{ border-color:var(--wrong); background:rgba(226,96,79,.08); opacity:1; }
+.opt.reveal-bad .letter{ background:var(--wrong); color:#fff; border-color:var(--wrong); }
+
+
+.controls{
+  display:flex; align-items:center; justify-content:space-between;
+  gap:12px; margin-top:26px;
+}
+.btn{
+  font-family:'Times New Roman', Times, serif;
+  font-size:16px; letter-spacing:.03em;
+  border-radius:10px; padding:12px 20px;
+  border:1px solid var(--line);
+  background:rgba(64,224,208,.105);
+  color:var(--paper);
+  cursor:pointer;
+  transition:all .18s;
+}
+.btn:hover:not(:disabled){ border-color:rgba(0,0,0,.4); background:rgba(64,224,208,.14); }
+.btn:disabled{ opacity:.3; cursor:not-allowed; }
+.btn.primary{
+  background:var(--iodine); border-color:var(--iodine); color:var(--ink-900); font-weight:600;
+}
+.btn.primary:hover:not(:disabled){ background:var(--iodine-dim); border-color:var(--iodine-dim); }
+.selectcount{
+  font-family:'Times New Roman', Times, serif; font-size:14px; color:var(--paper-dim); opacity:.7;
+}
+
+
+.final{ text-align:center; padding:60px 24px; }
+.final .ring{
+  width:150px; height:150px; margin:0 auto 28px;
+  border-radius:50%;
+  display:flex; align-items:center; justify-content:center;
+  background:conic-gradient(var(--correct) calc(var(--pct,0)*1%), rgba(0,0,0,.08) 0);
+  position:relative;
+}
+.final .ring::before{ content:""; position:absolute; inset:10px; border-radius:50%; background:var(--ink-800); }
+.final .ring span{ position:relative; font-family:'Times New Roman', Times, serif; font-size:38px; font-weight:600; }
+.rings-dual{ display:flex; justify-content:center; align-items:flex-start; gap:36px; flex-wrap:wrap; margin-bottom:28px; }
+.ring-single{ display:flex; justify-content:center; }
+.ring-single .ring{ margin:0 auto 28px; }
+.ring-item{ display:flex; flex-direction:column; align-items:center; gap:12px; }
+.ring-item .ring{ margin:0; }
+.ring-label{ font-family:'Times New Roman', Times, serif; font-size:15px; color:var(--paper-dim); }
+.final h2{ font-family:'Times New Roman', Times, serif; font-size:34px; margin:0 0 10px; }
+.final p{ color:var(--paper-dim); font-size:18px; margin:0 0 28px; }
+.final-result{ font-weight:600; color:var(--paper); font-size:18px; margin:-14px 0 28px !important; }
+.final-theme{
+  text-align:center; font-size:27px; font-weight:600; letter-spacing:.01em;
+  margin:0 0 22px; padding-bottom:14px; border-bottom:1px solid var(--line);
+}
+.mistakes-link{ margin:-14px 0 22px !important; }
+.mistakes-link a{
+  font-style:italic; font-size:17px; color:#000000; text-decoration:none;
+  border-bottom:1px solid rgba(0,0,0,.4); cursor:pointer;
+}
+.mistakes-link a:hover{ border-bottom-color:#000000; }
+.attempts-block{ margin-top:34px; padding-top:22px; border-top:1px solid var(--line); text-align:left; }
+.attempts-title{ font-size:16px; font-weight:600; margin-bottom:12px; text-align:center; }
+.attempts-list{ display:flex; flex-direction:column; gap:8px; }
+.attempt-row{
+  display:flex; align-items:center; justify-content:space-between; gap:10px;
+  font-size:15px; padding:8px 12px; border:1px solid var(--line); border-radius:8px;
+  background:rgba(0,0,0,.02);
+}
+.attempt-row .attempt-num{ font-weight:600; }
+
+
+.name-input{
+  width:100%;
+  font-family:'Times New Roman', Times, serif;
+  font-size:19px;
+  padding:14px 16px;
+  border:1px solid var(--line);
+  border-radius:12px;
+  background:rgba(64,224,208,.105);
+  color:var(--paper);
+  margin-bottom:20px;
+}
+.name-input:focus{ outline:none; border-color:#000000; }
+.name-input::placeholder{ color:var(--paper-dim); opacity:.6; }
+.qtext{ font-family:'Times New Roman', Times, serif; font-weight:500; font-size:clamp(14.7px,2.1vw,18.2px); line-height:1.38; margin:0 0 24px; }
+#quizCard .qtext{font-size:calc(2 * (clamp(14.7px,2.1vw,18.2px)))}
+
+footer.foot{
+  margin-top:30px; text-align:center;
+  font-family:'Times New Roman', Times, serif;
+  font-size:13px; color:var(--paper-dim); opacity:.45;
+}
+
+@media (max-width:480px){
+  .card{ padding:24px 18px 20px; }
+  .controls{ flex-wrap:wrap; }
+  .match-wrap{ flex-direction:column; }
+}
+</style>
+<style id="reactiff-link-style">
+a[href="https://t.me/reactifff"]{font-style:italic !important;}
+.rl-page{text-align:center;font-style:italic;font-size:15px;margin:10px auto;width:100%;}
+.rl-page a{color:inherit;text-decoration:underline;}
+.rl-face-top,.rl-face-bottom{position:absolute;z-index:3;font-size:12px;font-style:italic;font-family:'Times New Roman',Times,serif;}
+.rl-face-top{top:12px;right:16px;}
+.rl-face-bottom{bottom:9px;left:0;right:0;text-align:center;}
+.rl-face-top a,.rl-face-bottom a{color:inherit;text-decoration:underline;}
+</style>
+<style id="reactiff-protect-css">
+
+html,body,*,*::before,*::after,input,button,textarea,select,svg text{font-family:'Times New Roman',Times,'Liberation Serif',serif !important;}
+
+html,body,*,*::before,*::after{-webkit-user-select:none !important;-moz-user-select:none !important;-ms-user-select:none !important;user-select:none !important;-webkit-touch-callout:none !important;-webkit-user-drag:none;}
+input,textarea{-webkit-user-select:text !important;-moz-user-select:text !important;user-select:text !important;}
+::selection{background:transparent !important;color:inherit !important;}
+img,svg{-webkit-user-drag:none;}
+
+#reactiff-protect-wm{position:fixed;inset:0;z-index:2147483646;pointer-events:none;background-image:url("data:image/svg+xml;utf8,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 width=%27340%27 height=%27220%27%3E%3Ctext x=%27170%27 y=%27110%27 text-anchor=%27middle%27 transform=%27rotate%28-30 170 110%29%27 font-family=%27Times New Roman, Times, serif%27 font-size=%2722%27 font-style=%27italic%27 fill=%27rgba%2870,70,70,0.17%29%27 stroke=%27rgba%28255,255,255,0.35%29%27 stroke-width=%270.6%27%3Et.me/reactifff%3C/text%3E%3C/svg%3E");background-repeat:repeat;}
+#reactiff-protect-badge{position:fixed;right:10px;top:calc(env(safe-area-inset-top,0px) + 8px);z-index:2147483647;font-size:14px;font-style:italic;background:rgba(255,255,255,.85);padding:3px 10px;border-radius:10px;border:1px solid rgba(0,0,0,.15);}
+#reactiff-protect-badge a{color:#1a3fd6;text-decoration:underline;}
+
+
+#reactiff-protect-copy{text-align:center;margin:28px auto 22px;padding:0 10px env(safe-area-inset-bottom,0px);font-size:17px;color:#333;position:relative;z-index:5;clear:both;width:100%;}
+#reactiff-protect-copy a{font-style:italic;color:#1a3fd6;text-decoration:underline;vertical-align:middle;}
+@media print{body *{display:none !important;} body::after{content:"Printing is disabled — t.me/reactifff";display:block;font-size:24px;text-align:center;margin-top:40px;}}
+</style>
+<style>#reactiff-protect-badge{display:none!important}</style>
+<style id="ege-indices">sub,sup{line-height:0!important;font-size:75%!important}
+#restartBtn{display:none!important}
+</style>
+<script type="application/ld+json">{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://reactifff.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Chemistry Trainers",
+          "item": "https://reactifff.com/trenazhery"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Redox reactions in inorganic chemistry (Part 1)",
+          "item": "https://reactifff.com/trenazhery/ovr-1"
+        }
+      ]
+    },
+    {
+      "@type": "LearningResource",
+      "name": "Chemistry Trainer: Redox Reactions in Inorganic Chemistry (Part 1)",
+      "description": "Online \"Redox Reactions in Inorganic Chemistry (Part 1)\" practice tool for A-Level / AP Chemistry 2027 exam preparation: products of redox reactions involving halogens, oxygen, Fe(III), Mn and Cr compounds, and H₂SO₄ (conc.). Free, with answer checking.",
+      "learningResourceType": "Interactive Trainer",
+      "educationalLevel": "A-Level / AP Grade 11",
+      "about": "Chemistry",
+      "isAccessibleForFree": true,
+      "provider": {
+        "@type": "Organization",
+        "name": "REACTIFFF",
+        "url": "https://reactifff.com/"
+      },
+      "url": "https://reactifff.com/trenazhery/ovr-1",
+      "inLanguage": "ru"
+    }
+  ]
+}</script>
+<meta content="Ablialimov Osman Kurtsaytovich, Proshina Irina Vasilievna, REACTIFFF" name="author"/>
+<meta content="REACTIFFF (reactifff.com)" name="copyright"/>
+<script defer="" src="/assets/js/vk-gate.js?v=2"></script>
+<link href="/assets/css/rx-nav.css?v=2" rel="stylesheet"/>
+</head>
+<body class="test-page">
+<header class="subpage-header">
+<div class="container">
+<a class="brand-link" href="/">REACTIFFF</a>
+<nav aria-label="Breadcrumbs" class="breadcrumbs">
+<a href="/">Home</a> <span class="bc-sep">→</span> <a href="/trenazhery">Chemistry Trainers</a> <span class="bc-sep">→</span> <span aria-current="page" class="bc-current">Redox reactions in inorganic chemistry (Part 1)</span>
+</nav><div aria-label="Website Sections" class="rx-sitenav" role="navigation"><a href="/ege">Exam Practice</a><a href="/organika">Organic Chemistry</a><a href="/trenazhery">Practice Quizzes</a><a href="/itogovye-raboty">Final Tests</a><details><summary>Reference Materials</summary><div><a href="/tablitsa-rastvorimosti">Solubility table</a><a href="/periodicheskaya-sistema">Periodic Table</a><a href="/kalkulyator">Calculator</a></div></details><details><summary>Tutor</summary><div><a href="/repetitor-oge-khimiya">IGCSE Chemistry</a><a href="/repetitor-ege-khimiya">A-Level &amp; AP Chemistry</a><a href="/khimiya-dlya-studentov">University &amp; Pre-Med Chemistry</a><a href="/igcse-chemistry">IGCSE Chemistry</a></div></details><a class="rx-vk" href="https://t.me/reactifff" rel="noopener" target="_blank">Telegram</a></div>
+</div>
+</header>
+<main class="container test-wrapper">
+<div style="max-width:860px;margin:14px auto 18px;padding:14px 18px;border-radius:12px;background:#e6f4f1;border-left:4px solid #0d9488;color:#0f172a;font-size:0.95rem;line-height:1.5;"><strong>Quick Summary (Chemistry Trainer: Redox Reactions in Inorganic Chemistry (Part 1)):</strong> Review the key formulas, oxidation states, and characteristic reaction patterns for this topic before starting the flashcards. Pay special attention to exceptions, precipitates, and gas evolution.</div>
+<h1 class="test-h1">Chemistry Trainer: Redox Reactions in Inorganic Chemistry (Part 1)</h1>
+<section class="tr-theory-box" style="max-width:840px;margin:0 auto 22px;padding:18px 22px;border-radius:16px;background:rgba(64,224,208,.105);border:1px solid rgba(0,0,0,.18);color:#000;font-family:'Times New Roman',Times,serif;line-height:1.5;text-align:left;"><h2 style="margin:0 0 10px;font-size:20px;color:#000;">Quick Guide: Redox Reactions in Inorganic Chemistry (Part 1)</h2><ul style="margin:0 0 12px;padding-left:22px;font-size:16.5px;"><li style="margin-bottom:5px;">Typical oxidizing agents in A-Level / AP Chemistry: KMnO₄, K₂Cr₂O₇, K₂CrO₄, HNO₃, H₂SO₄ (conc.), H₂O₂, halogens (Cl₂, Br₂, I₂), KClO₃, Fe³⁺ and Cu²⁺.</li><li style="margin-bottom:5px;">Typical reducing agents: metals, H₂, C, CO, NH₃, PH₃, H₂S and sulfides, SO₂ and sulfites, HNO₂ and nitrites, HI and iodides, HBr and bromides, HCl (conc.), Fe²⁺ and Cr³⁺ salts.</li><li style="margin-bottom:5px;">Reduction products of KMnO₄: in acidic solution → Mn²⁺; in neutral solution → MnO₂↓; in alkaline solution → MnO₄²⁻. In acidic solution, potassium dichromate(VI), K₂Cr₂O₇, is always reduced to Cr³⁺.</li></ul><p style="margin:0;padding:10px 14px;border-radius:10px;background:#fff;border-left:3px solid #000;font-size:15.5px;"><strong>Hint for A-Level / AP Chemistry:</strong> Hydrogen peroxide H₂O₂ exhibits duality: with strong oxidizers (KMnO₄, K₂Cr₂O₇, Cl₂) it acts as a reducer and releases free oxygen O₂.</p></section>
+<div id="testApp">
+<div class="wrap">
+<header class="top">
+<div></div>
+</header>
+<div class="progress-rail"><div class="progress-fill" id="progressFill"></div></div>
+<div class="card start" id="startCard">
+<div class="qmeta"><span class="qnum">Before you begin</span></div>
+<div class="qtext" style="margin-bottom:16px;">Enter your first and last name</div>
+<input autocomplete="off" class="name-input" id="studentName" placeholder="For example: John Smith" type="text"/>
+<div class="controls" style="justify-content:flex-end;">
+<button class="btn primary" id="startBtn">Start test →</button>
+</div>
+</div>
+<div class="card" id="quizCard" style="display:none;">
+<div class="qmeta">
+<span class="qnum" id="qNum">Card 1 of 9</span>
+<span class="qtopic" id="qTopic">Redox reactions in inorganic chemistry</span>
+</div>
+<div class="hint" id="qHint">For each reaction, select the correct products from the four options given.</div>
+<div class="match-wrap">
+<div class="match-col">
+<div class="col-label">Reactions</div>
+<div class="rxn-list" id="rxnList"></div>
+</div>
+</div>
+<div class="controls">
+<button class="btn" id="prevBtn">← Back</button>
+<span class="selectcount" id="selectCount"></span>
+<button class="btn primary" disabled="" id="nextBtn">Submit →</button>
+</div>
+</div>
+<div class="card final" id="finalCard" style="display:none;">
+<div class="final-theme">Redox Reactions in Inorganic Chemistry (Part 1) — products of redox reactions</div>
+<div class="ring-single" id="ringSingle">
+<div class="ring" id="ring"><span id="finalPct">0%</span></div>
+</div>
+<div class="rings-dual" id="ringsDual" style="display:none;">
+<div class="ring-item">
+<div class="ring" id="ring1"><span id="finalPct1">0%</span></div>
+<div class="ring-label">First attempt</div>
+</div>
+<div class="ring-item">
+<div class="ring" id="ring2"><span id="finalPct2">0%</span></div>
+<div class="ring-label">Error review</div>
+</div>
+</div>
+<h2 id="finalTitle">Test completed</h2>
+<p id="finalSub">You answered correctly <span id="finalScore">0</span> out of 11 tasks</p>
+<p class="final-result" id="finalResult">Result: <span id="finalResultScore">0</span> out of <span id="finalResultTotal">11</span> (<span id="finalResultPct">0</span>%)</p>
+<p class="final-result" id="finalStudent" style="display:none;">Student: <span id="finalStudentName"></span></p>
+<p class="final-result" id="finalTime">Time taken: <span id="finalTimeVal">00:00</span></p>
+<p class="mistakes-link" id="mistakesLink" style="display:none;"><a href="javascript:void(0)" id="mistakesBtn">Review mistakes (<span id="mistakesCount">0</span>)</a></p>
+<button class="btn primary" id="restartBtn">Start over</button>
+<div class="attempts-block" id="attemptsBlock" style="display:none;">
+<div class="attempts-title">Attempt history</div>
+<div class="attempts-list" id="attemptsList"></div>
+</div>
+</div>
+<footer class="foot">Redox · halogens · oxygen and ozone · Ag⁺, Cu²⁺, Fe³⁺ · KMnO₄ and manganates · chromates and dichromates · H₂SO₄ (conc.)</footer>
+</div>
+<script>
+const REACTIONS = [
+   {"topic": "Types of redox reactions", "front": "H<sub>2</sub> + O<sub>2</sub> <span class=\"arrow-wrap\"><span class=\"arrow-label\"></span><span class=\"arrow-symbol\">→</span></span>", "correct": "H<sub>2</sub>O", "incorrect": "H<sub>2</sub>O<sub>2</sub>", "extra": ["H<sub>2</sub>O + O<sub>3</sub>", "H<sub>2</sub>O + H<sub>2</sub>O<sub>2</sub>"]},
+   {"topic": "Types of redox reactions", "front": "Cl<sub>2</sub> + H<sub>2</sub>S <span class=\"arrow-wrap\"><span class=\"arrow-label\"></span><span class=\"arrow-symbol\">→</span></span>", "correct": "S + HCl", "incorrect": "SO<sub>2</sub> + HCl", "extra": ["H<sub>2</sub>SO<sub>4</sub> + HCl", "S + HClO"]},
+   {"topic": "Types of redox reactions", "front": "NH<sub>4</sub>NO<sub>2</sub> <span class=\"arrow-wrap\"><span class=\"arrow-label\">t°</span><span class=\"arrow-symbol\">→</span></span>", "correct": "N<sub>2</sub> + H<sub>2</sub>O", "incorrect": "N<sub>2</sub>O + H<sub>2</sub>O", "extra": ["NH<sub>3</sub> + HNO<sub>2</sub>", "NO + H<sub>2</sub>O"]},
+   {"topic": "Types of redox reactions", "front": "KClO<sub>3</sub> <span class=\"arrow-wrap\"><span class=\"arrow-label\">t°, MnO<sub>2</sub></span><span class=\"arrow-symbol\">→</span></span>", "correct": "KCl + O<sub>2</sub>", "incorrect": "KClO<sub>4</sub> + KCl", "extra": ["KClO + O<sub>2</sub>", "K<sub>2</sub>O + Cl<sub>2</sub> + O<sub>2</sub>"]},
+   {"topic": "Types of redox reactions: comproportionation and disproportionation", "front": "SO<sub>2</sub> + H<sub>2</sub>S <span class=\"arrow-wrap\"><span class=\"arrow-label\"></span><span class=\"arrow-symbol\">→</span></span>", "correct": "S + H<sub>2</sub>O", "incorrect": "S + H<sub>2</sub>SO<sub>4</sub>", "extra": ["H<sub>2</sub>SO<sub>3</sub> + S", "SO<sub>3</sub> + H<sub>2</sub>"]},
+   {"topic": "Types of redox reactions: comproportionation and disproportionation", "front": "Cl<sub>2</sub> + H<sub>2</sub>O <span class=\"arrow-wrap\"><span class=\"arrow-label\"></span><span class=\"arrow-symbol\">⇄</span></span>", "correct": "HCl + HClO", "incorrect": "HCl + O<sub>2</sub>", "extra": ["HCl + HClO<sub>3</sub>", "HClO + H<sub>2</sub>"]},
+   {"topic": "Types of redox reactions: comproportionation and disproportionation", "front": "I<sub>2</sub> + KOH <span class=\"arrow-wrap\"><span class=\"arrow-label\">t°</span><span class=\"arrow-symbol\">→</span></span>", "correct": "KI + KIO<sub>3</sub> + H<sub>2</sub>O", "incorrect": "KI + KIO + H<sub>2</sub>O", "extra": ["KI + KIO<sub>4</sub> + H<sub>2</sub>O", "KIO<sub>3</sub> + H<sub>2</sub>"]},
+   {"topic": "Types of redox reactions: comproportionation and disproportionation", "front": "CuO + Cu <span class=\"arrow-wrap\"><span class=\"arrow-label\">t°</span><span class=\"arrow-symbol\">→</span></span>", "correct": "Cu<sub>2</sub>O", "incorrect": "CuO<sub>2</sub>", "extra": ["Cu + O<sub>2</sub>", "Cu<sub>2</sub>O + O<sub>2</sub>"]},
+   {"topic": "Types of redox reactions: comproportionation and disproportionation", "front": "Fe<sub>2</sub>O<sub>3</sub> + Fe <span class=\"arrow-wrap\"><span class=\"arrow-label\">t°</span><span class=\"arrow-symbol\">→</span></span>", "correct": "FeO", "incorrect": "FeO<sub>2</sub>", "extra": ["Fe + O<sub>2</sub>", "Fe<sub>2</sub>O"]},
+   {"topic": "Types of redox reactions: comproportionation and disproportionation", "front": "CO<sub>2</sub> + C <span class=\"arrow-wrap\"><span class=\"arrow-label\">t°</span><span class=\"arrow-symbol\">→</span></span>", "correct": "CO", "incorrect": "CO + O<sub>2</sub>", "extra": ["C + O<sub>2</sub>", "CO<sub>3</sub>"]},
+   {"topic": "Halogens as oxidizing agents (I₂ → Br₂ → Cl₂ → F₂)", "front": "Cr(OH)<sub>3</sub> + Br<sub>2</sub> + KOH <span class=\"arrow-wrap\"><span class=\"arrow-label\"></span><span class=\"arrow-symbol\">→</span></span>", "correct": "K<sub>2</sub>CrO<sub>4</sub> + KBr + H<sub>2</sub>O", "incorrect": "K<sub>2</sub>Cr<sub>2</sub>O<sub>7</sub> + KBr + H<sub>2</sub>O", "extra": ["K<sub>2</sub>CrO<sub>4</sub> + KBrO<sub>3</sub> + H<sub>2</sub>O", "KCrO<sub>2</sub> + KBr + H<sub>2</sub>O"]},
+   {"topic": "Halogens as oxidizing agents (I₂ → Br₂ → Cl₂ → F₂)", "front": "Cl<sub>2</sub> + NH<sub>3</sub> (excess) <span class=\"arrow-wrap\"><span class=\"arrow-label\"></span><span class=\"arrow-symbol\">→</span></span>", "correct": "N<sub>2</sub> + NH<sub>4</sub>Cl", "incorrect": "NO + NH<sub>4</sub>Cl", "extra": ["N<sub>2</sub>H<sub>4</sub> + HCl", "HNO<sub>3</sub> + NH<sub>4</sub>Cl"]},
+   {"topic": "Halogens as oxidizing agents (I₂ → Br₂ → Cl₂ → F₂)", "front": "Cl<sub>2</sub> + FeCl<sub>2</sub> <span class=\"arrow-wrap\"><span class=\"arrow-label\"></span><span class=\"arrow-symbol\">→</span></span>", "correct": "FeCl<sub>3</sub>", "incorrect": "FeCl", "extra": ["FeCl<sub>3</sub> + Fe", "FeCl<sub>4</sub>"]},
+   {"topic": "Halogens as oxidizing agents (I₂ → Br₂ → Cl₂ → F₂)", "front": "I<sub>2</sub> + Cl<sub>2</sub> + H<sub>2</sub>O <span class=\"arrow-wrap\"><span class=\"arrow-label\"></span><span class=\"arrow-symbol\">→</span></span>", "correct": "HIO<sub>3</sub> + HCl", "incorrect": "HI + HClO", "extra": ["HIO + HCl", "HIO<sub>4</sub> + HCl"]},
+   {"topic": "Halogens as oxidizing agents (I₂ → Br₂ → Cl₂ → F₂)", "front": "Na<sub>2</sub>SO<sub>3</sub> + Cl<sub>2</sub> + H<sub>2</sub>O <span class=\"arrow-wrap\"><span class=\"arrow-label\"></span><span class=\"arrow-symbol\">→</span></span>", "correct": "Na<sub>2</sub>SO<sub>4</sub> + HCl", "incorrect": "Na<sub>2</sub>SO<sub>4</sub> + HClO", "extra": ["Na<sub>2</sub>S + HClO<sub>3</sub>", "Na<sub>2</sub>S<sub>2</sub>O<sub>3</sub> + HCl"]},
+   {"topic": "Halogens as oxidizing agents (I₂ → Br₂ → Cl₂ → F₂)", "front": "KNO<sub>2</sub> + Br<sub>2</sub> + KOH <span class=\"arrow-wrap\"><span class=\"arrow-label\"></span><span class=\"arrow-symbol\">→</span></span>", "correct": "KNO<sub>3</sub> + KBr + H<sub>2</sub>O", "incorrect": "KNO<sub>3</sub> + KBrO + H<sub>2</sub>O", "extra": ["NO<sub>2</sub> + KBr + H<sub>2</sub>O", "N<sub>2</sub> + KBrO<sub>3</sub> + H<sub>2</sub>O"]},
+   {"topic": "Halogens as oxidizing agents (I₂ → Br₂ → Cl₂ → F₂)", "front": "Fe + F<sub>2</sub> <span class=\"arrow-wrap\"><span class=\"arrow-label\">t°</span><span class=\"arrow-symbol\">→</span></span>", "correct": "FeF<sub>3</sub>", "incorrect": "FeF<sub>2</sub>", "extra": ["FeF<sub>4</sub>", "FeF<sub>6</sub>"]},
+   {"topic": "Halogens as oxidizing agents (I₂ → Br₂ → Cl₂ → F₂)", "front": "Fe + Cl<sub>2</sub> <span class=\"arrow-wrap\"><span class=\"arrow-label\">t°</span><span class=\"arrow-symbol\">→</span></span>", "correct": "FeCl<sub>3</sub>", "incorrect": "FeCl<sub>2</sub>", "extra": ["FeCl<sub>2</sub> + FeCl<sub>3</sub>", "FeCl<sub>4</sub>"]},
+   {"topic": "Halogens as oxidizing agents (I₂ → Br₂ → Cl₂ → F₂)", "front": "Fe + Br<sub>2</sub> <span class=\"arrow-wrap\"><span class=\"arrow-label\">t°</span><span class=\"arrow-symbol\">→</span></span>", "correct": "FeBr<sub>3</sub>", "incorrect": "FeBr<sub>2</sub>", "extra": ["FeBr", "FeBr<sub>4</sub>"]},
+   {"topic": "Halogens as oxidizing agents (I₂ → Br₂ → Cl₂ → F₂)", "front": "Fe + I<sub>2</sub> <span class=\"arrow-wrap\"><span class=\"arrow-label\">t°</span><span class=\"arrow-symbol\">→</span></span>", "correct": "FeI<sub>2</sub>", "incorrect": "FeI<sub>3</sub>", "extra": ["FeI", "FeI<sub>2</sub> + FeI<sub>3</sub>"]},
+   {"topic": "Halogens as oxidizing agents (I₂ → Br₂ → Cl₂ → F₂)", "front": "Fe + S <span class=\"arrow-wrap\"><span class=\"arrow-label\">t°</span><span class=\"arrow-symbol\">→</span></span>", "correct": "FeS", "incorrect": "Fe<sub>2</sub>S<sub>3</sub>", "extra": ["FeS<sub>2</sub>", "Fe<sub>2</sub>S"]},
+   {"topic": "Non-metals as oxidising agents: oxygen (O₂) and ozone (O₃)", "front": "HCl + O<sub>2</sub> <span class=\"arrow-wrap\"><span class=\"arrow-label\">t°, cat.</span><span class=\"arrow-symbol\">→</span></span>", "correct": "Cl<sub>2</sub> + H<sub>2</sub>O", "incorrect": "HClO", "extra": ["Cl<sub>2</sub>O + H<sub>2</sub>O", "ClO<sub>2</sub> + H<sub>2</sub>"]},
+   {"topic": "Non-metals as oxidising agents: oxygen (O₂) and ozone (O₃)", "front": "Cu + O<sub>2</sub> + HCl <span class=\"arrow-wrap\"><span class=\"arrow-label\"></span><span class=\"arrow-symbol\">→</span></span>", "correct": "CuCl<sub>2</sub> + H<sub>2</sub>O", "incorrect": "CuCl + H<sub>2</sub>O", "extra": ["CuCl<sub>2</sub> + H<sub>2</sub>", "Cu<sub>2</sub>O + Cl<sub>2</sub> + H<sub>2</sub>O"]},
+   {"topic": "Non-metals as oxidising agents: oxygen (O₂) and ozone (O₃)", "front": "KI + O<sub>3</sub> + H<sub>2</sub>O <span class=\"arrow-wrap\"><span class=\"arrow-label\"></span><span class=\"arrow-symbol\">→</span></span>", "correct": "I<sub>2</sub> + O<sub>2</sub> + KOH", "incorrect": "I<sub>2</sub> + KOH", "extra": ["KIO<sub>3</sub> + H<sub>2</sub>O<sub>2</sub>", "I<sub>2</sub> + H<sub>2</sub>O<sub>2</sub> + K<sub>2</sub>O"]},
+   {"topic": "Non-metals as oxidising agents: oxygen (O₂) and ozone (O₃)", "front": "Fe(OH)<sub>2</sub> + O<sub>2</sub> + H<sub>2</sub>O <span class=\"arrow-wrap\"><span class=\"arrow-label\"></span><span class=\"arrow-symbol\">→</span></span>", "correct": "Fe(OH)<sub>3</sub>", "incorrect": "Fe<sub>3</sub>O<sub>4</sub> + H<sub>2</sub>O", "extra": ["Fe(OH)<sub>3</sub> + H<sub>2</sub>", "FeO + H<sub>2</sub>O<sub>2</sub>"]},
+   {"topic": "Non-metals as oxidising agents: oxygen (O₂) and ozone (O₃)", "front": "NO<sub>2</sub> + O<sub>2</sub> + H<sub>2</sub>O <span class=\"arrow-wrap\"><span class=\"arrow-label\"></span><span class=\"arrow-symbol\">→</span></span>", "correct": "HNO<sub>3</sub>", "incorrect": "HNO<sub>2</sub>", "extra": ["HNO<sub>2</sub> + HNO<sub>3</sub>", "N<sub>2</sub>O<sub>5</sub> + H<sub>2</sub>"]},
+   {"topic": "Weak oxidizing agents: Ag⁺, Cu²⁺, Fe³⁺", "front": "AgNO<sub>3</sub> + PH<sub>3</sub> + H<sub>2</sub>O <span class=\"arrow-wrap\"><span class=\"arrow-label\"></span><span class=\"arrow-symbol\">→</span></span>", "correct": "Ag + H<sub>3</sub>PO<sub>4</sub> + HNO<sub>3</sub>", "incorrect": "Ag<sub>3</sub>P + HNO<sub>3</sub>", "extra": ["Ag + H<sub>3</sub>PO<sub>3</sub> + HNO<sub>3</sub>", "Ag + P<sub>2</sub>O<sub>5</sub> + NO"]},
+   {"topic": "Weak oxidizing agents: Ag⁺, Cu²⁺, Fe³⁺", "front": "Ag<sub>2</sub>O + H<sub>2</sub>O<sub>2</sub> <span class=\"arrow-wrap\"><span class=\"arrow-label\"></span><span class=\"arrow-symbol\">→</span></span>", "correct": "Ag + O<sub>2</sub> + H<sub>2</sub>O", "incorrect": "Ag + H<sub>2</sub>O", "extra": ["Ag<sub>2</sub>O<sub>2</sub> + H<sub>2</sub>O", "AgOH + O<sub>2</sub>"]},
+   {"topic": "Weak oxidizing agents: Ag⁺, Cu²⁺, Fe³⁺", "front": "CuCl<sub>2</sub> + Fe <span class=\"arrow-wrap\"><span class=\"arrow-label\"></span><span class=\"arrow-symbol\">→</span></span>", "correct": "FeCl<sub>2</sub> + Cu", "incorrect": "FeCl<sub>3</sub> + Cu", "extra": ["FeCl<sub>3</sub> + CuCl", "FeCl<sub>2</sub> + CuCl"]},
+   {"topic": "Weak oxidizing agents: Ag⁺, Cu²⁺, Fe³⁺", "front": "CuCl<sub>2</sub> + KI <span class=\"arrow-wrap\"><span class=\"arrow-label\"></span><span class=\"arrow-symbol\">→</span></span>", "correct": "CuI + I<sub>2</sub> + KCl", "incorrect": "CuI<sub>2</sub> + KCl", "extra": ["Cu + I<sub>2</sub> + KCl", "CuCl + I<sub>2</sub> + KCl"]},
+   {"topic": "Weak oxidizing agents: Ag⁺, Cu²⁺, Fe³⁺", "front": "CuO + NH<sub>3</sub> <span class=\"arrow-wrap\"><span class=\"arrow-label\">t°</span><span class=\"arrow-symbol\">→</span></span>", "correct": "Cu + N<sub>2</sub> + H<sub>2</sub>O", "incorrect": "Cu + NO + H<sub>2</sub>O", "extra": ["Cu<sub>2</sub>O + NO<sub>2</sub> + H<sub>2</sub>O", "Cu<sub>3</sub>N + H<sub>2</sub>O"]},
+   {"topic": "Fe(III) compounds, alkaline solutions and non-oxidizing acids", "front": "Si + NaOH + H<sub>2</sub>O <span class=\"arrow-wrap\"><span class=\"arrow-label\">t°</span><span class=\"arrow-symbol\">→</span></span>", "correct": "Na<sub>2</sub>SiO<sub>3</sub> + H<sub>2</sub>", "incorrect": "Na<sub>2</sub>SiO<sub>3</sub> + H<sub>2</sub>O", "extra": ["SiH<sub>4</sub> + Na<sub>2</sub>O", "SiO<sub>2</sub> + NaH"]},
+   {"topic": "Fe(III) compounds, alkaline solutions and non-oxidizing acids", "front": "Fe<sub>2</sub>(SO<sub>4</sub>)<sub>3</sub> + KI <span class=\"arrow-wrap\"><span class=\"arrow-label\"></span><span class=\"arrow-symbol\">→</span></span>", "correct": "FeSO<sub>4</sub> + I<sub>2</sub> + K<sub>2</sub>SO<sub>4</sub>", "incorrect": "FeI<sub>3</sub> + K<sub>2</sub>SO<sub>4</sub>", "extra": ["Fe + I<sub>2</sub> + K<sub>2</sub>SO<sub>4</sub>", "FeSO<sub>4</sub> + KIO<sub>3</sub> + K<sub>2</sub>SO<sub>4</sub>"]},
+   {"topic": "Fe(III) compounds, alkaline solutions and non-oxidizing acids", "front": "FeCl<sub>3</sub> + H<sub>2</sub>S <span class=\"arrow-wrap\"><span class=\"arrow-label\"></span><span class=\"arrow-symbol\">→</span></span>", "correct": "FeCl<sub>2</sub> + S + HCl", "incorrect": "Fe<sub>2</sub>S<sub>3</sub> + HCl", "extra": ["FeCl<sub>2</sub> + SO<sub>2</sub> + HCl", "Fe + S + HCl"]},
+   {"topic": "Fe(III) compounds, alkaline solutions and non-oxidizing acids", "front": "FeCl<sub>3</sub> + SO<sub>2</sub> + H<sub>2</sub>O <span class=\"arrow-wrap\"><span class=\"arrow-label\"></span><span class=\"arrow-symbol\">→</span></span>", "correct": "FeCl<sub>2</sub> + H<sub>2</sub>SO<sub>4</sub> + HCl", "incorrect": "Fe<sub>2</sub>(SO<sub>3</sub>)<sub>3</sub> + HCl", "extra": ["FeCl<sub>2</sub> + H<sub>2</sub>SO<sub>3</sub> + HCl", "Fe + H<sub>2</sub>SO<sub>4</sub> + HCl"]},
+   {"topic": "Fe(III) compounds, alkaline solutions and non-oxidizing acids", "front": "Fe<sub>2</sub>(SO<sub>4</sub>)<sub>3</sub> + Cu <span class=\"arrow-wrap\"><span class=\"arrow-label\"></span><span class=\"arrow-symbol\">→</span></span>", "correct": "FeSO<sub>4</sub> + CuSO<sub>4</sub>", "incorrect": "Fe + CuSO<sub>4</sub>", "extra": ["FeSO<sub>4</sub> + Cu<sub>2</sub>SO<sub>4</sub>", "FeSO<sub>4</sub> + CuO + SO<sub>2</sub>"]},
+   {"topic": "Fe(III) compounds, alkaline solutions and non-oxidizing acids", "front": "Zn + NaOH + H<sub>2</sub>O <span class=\"arrow-wrap\"><span class=\"arrow-label\"></span><span class=\"arrow-symbol\">→</span></span>", "correct": "Na<sub>2</sub>[Zn(OH)<sub>4</sub>] + H<sub>2</sub>", "incorrect": "Na<sub>2</sub>ZnO<sub>2</sub> + H<sub>2</sub>O", "extra": ["Zn(OH)<sub>2</sub> + Na + H<sub>2</sub>", "Na<sub>2</sub>[Zn(OH)<sub>4</sub>] + O<sub>2</sub>"]},
+   {"topic": "Fe(III) compounds, alkaline solutions and non-oxidizing acids", "front": "Mg + H<sub>2</sub>SO<sub>4</sub>(dil.) <span class=\"arrow-wrap\"><span class=\"arrow-label\"></span><span class=\"arrow-symbol\">→</span></span>", "correct": "MgSO<sub>4</sub> + H<sub>2</sub>", "incorrect": "MgSO<sub>4</sub> + SO<sub>2</sub> + H<sub>2</sub>O", "extra": ["MgSO<sub>4</sub> + H<sub>2</sub>S + H<sub>2</sub>O", "MgS + H<sub>2</sub>O"]},
+   {"topic": "Manganese compounds: KMnO₄ in different reaction media", "front": "KMnO<sub>4</sub> + K<sub>2</sub>SO<sub>3</sub> + H<sub>2</sub>SO<sub>4</sub> <span class=\"arrow-wrap\"><span class=\"arrow-label\"></span><span class=\"arrow-symbol\">→</span></span>", "correct": "MnSO<sub>4</sub> + K<sub>2</sub>SO<sub>4</sub> + H<sub>2</sub>O", "incorrect": "MnO<sub>2</sub> + K<sub>2</sub>SO<sub>4</sub> + KOH", "extra": ["K<sub>2</sub>MnO<sub>4</sub> + K<sub>2</sub>SO<sub>4</sub> + H<sub>2</sub>O", "MnSO<sub>4</sub> + S + K<sub>2</sub>SO<sub>4</sub> + H<sub>2</sub>O"]},
+   {"topic": "Manganese compounds: KMnO₄ in different reaction media", "front": "KMnO<sub>4</sub> + NaNO<sub>2</sub> + H<sub>2</sub>O <span class=\"arrow-wrap\"><span class=\"arrow-label\"></span><span class=\"arrow-symbol\">→</span></span>", "correct": "MnO<sub>2</sub> + NaNO<sub>3</sub> + KOH", "incorrect": "Mn(OH)<sub>2</sub> + NaNO<sub>3</sub> + KOH", "extra": ["K<sub>2</sub>MnO<sub>4</sub> + NaNO<sub>3</sub> + H<sub>2</sub>O", "MnO<sub>2</sub> + N<sub>2</sub> + KOH + NaOH"]},
+   {"topic": "Manganese compounds: KMnO₄ in different reaction media", "front": "KMnO<sub>4</sub> + SO<sub>2</sub> + H<sub>2</sub>O <span class=\"arrow-wrap\"><span class=\"arrow-label\"></span><span class=\"arrow-symbol\">→</span></span>", "correct": "MnSO<sub>4</sub> + K<sub>2</sub>SO<sub>4</sub> + H<sub>2</sub>SO<sub>4</sub>", "incorrect": "MnO<sub>2</sub> + K<sub>2</sub>SO<sub>4</sub> + H<sub>2</sub>SO<sub>4</sub>", "extra": ["K<sub>2</sub>MnO<sub>4</sub> + H<sub>2</sub>SO<sub>4</sub>", "MnSO<sub>4</sub> + K<sub>2</sub>SO<sub>3</sub> + H<sub>2</sub>SO<sub>4</sub>"]},
+   {"topic": "Manganese compounds: KMnO₄ in different reaction media", "front": "KMnO<sub>4</sub> + Na<sub>2</sub>SO<sub>3</sub> + KOH <span class=\"arrow-wrap\"><span class=\"arrow-label\"></span><span class=\"arrow-symbol\">→</span></span>", "correct": "K<sub>2</sub>MnO<sub>4</sub> + Na<sub>2</sub>SO<sub>4</sub> + H<sub>2</sub>O", "incorrect": "MnO<sub>2</sub> + Na<sub>2</sub>SO<sub>4</sub> + KOH", "extra": ["MnSO<sub>4</sub> + Na<sub>2</sub>SO<sub>4</sub> + H<sub>2</sub>O", "K<sub>2</sub>MnO<sub>4</sub> + Na<sub>2</sub>S + H<sub>2</sub>O"]},
+   {"topic": "Manganese compounds: KMnO₄ in different reaction media", "front": "NaMnO<sub>4</sub> + Ca<sub>3</sub>P<sub>2</sub> + NaOH <span class=\"arrow-wrap\"><span class=\"arrow-label\"></span><span class=\"arrow-symbol\">→</span></span>", "correct": "Na<sub>2</sub>MnO<sub>4</sub> + Na<sub>3</sub>PO<sub>4</sub> + Ca(OH)<sub>2</sub> + H<sub>2</sub>O", "incorrect": "MnO<sub>2</sub> + Na<sub>3</sub>PO<sub>4</sub> + Ca(OH)<sub>2</sub> + H<sub>2</sub>O", "extra": ["Na<sub>2</sub>MnO<sub>4</sub> + PH<sub>3</sub> + Ca(OH)<sub>2</sub>", "Na<sub>2</sub>MnO<sub>4</sub> + Na<sub>3</sub>PO<sub>3</sub> + Ca(OH)<sub>2</sub> + H<sub>2</sub>O"]},
+   {"topic": "Manganese compounds: KMnO₄ in different reaction media", "front": "KMnO<sub>4</sub> + PH<sub>3</sub> <span class=\"arrow-wrap\"><span class=\"arrow-label\"></span><span class=\"arrow-symbol\">→</span></span>", "correct": "MnO<sub>2</sub> + K<sub>3</sub>PO<sub>4</sub> + K<sub>2</sub>HPO<sub>4</sub> + H<sub>2</sub>O", "incorrect": "K<sub>2</sub>MnO<sub>4</sub> + H<sub>3</sub>PO<sub>4</sub>", "extra": ["MnO + K<sub>3</sub>PO<sub>3</sub> + H<sub>2</sub>O", "MnO<sub>2</sub> + P<sub>2</sub>O<sub>5</sub> + KOH"]},
+   {"topic": "Manganese compounds: manganates and manganese(IV) oxide", "front": "K<sub>2</sub>MnO<sub>4</sub> + K<sub>2</sub>S + H<sub>2</sub>SO<sub>4</sub> <span class=\"arrow-wrap\"><span class=\"arrow-label\"></span><span class=\"arrow-symbol\">→</span></span>", "correct": "MnSO<sub>4</sub> + S + K<sub>2</sub>SO<sub>4</sub> + H<sub>2</sub>O", "incorrect": "MnO<sub>2</sub> + S + K<sub>2</sub>SO<sub>4</sub> + H<sub>2</sub>O", "extra": ["MnSO<sub>4</sub> + SO<sub>2</sub> + K<sub>2</sub>SO<sub>4</sub> + H<sub>2</sub>O", "MnS + K<sub>2</sub>SO<sub>4</sub> + H<sub>2</sub>O"]},
+   {"topic": "Manganese compounds: manganates and manganese(IV) oxide", "front": "Na<sub>2</sub>MnO<sub>4</sub> + Na<sub>2</sub>SO<sub>3</sub> + H<sub>2</sub>O <span class=\"arrow-wrap\"><span class=\"arrow-label\"></span><span class=\"arrow-symbol\">→</span></span>", "correct": "MnO<sub>2</sub> + Na<sub>2</sub>SO<sub>4</sub> + NaOH", "incorrect": "MnSO<sub>4</sub> + NaOH", "extra": ["NaMnO<sub>4</sub> + Na<sub>2</sub>S + NaOH", "Mn(OH)<sub>2</sub> + Na<sub>2</sub>SO<sub>4</sub> + NaOH"]},
+   {"topic": "Manganese compounds: manganates and manganese(IV) oxide", "front": "MnO<sub>2</sub> + KNO<sub>2</sub> + H<sub>2</sub>SO<sub>4</sub> <span class=\"arrow-wrap\"><span class=\"arrow-label\"></span><span class=\"arrow-symbol\">→</span></span>", "correct": "MnSO<sub>4</sub> + KNO<sub>3</sub> + H<sub>2</sub>O", "incorrect": "Mn<sub>2</sub>(SO<sub>4</sub>)<sub>3</sub> + KNO<sub>3</sub> + H<sub>2</sub>O", "extra": ["MnSO<sub>4</sub> + NO + K<sub>2</sub>SO<sub>4</sub> + H<sub>2</sub>O", "KMnO<sub>4</sub> + NO + H<sub>2</sub>O"]},
+   {"topic": "Manganese compounds: manganates and manganese(IV) oxide", "front": "MnO<sub>2</sub> + Fe(NO<sub>3</sub>)<sub>2</sub> + HNO<sub>3</sub> <span class=\"arrow-wrap\"><span class=\"arrow-label\"></span><span class=\"arrow-symbol\">→</span></span>", "correct": "Mn(NO<sub>3</sub>)<sub>2</sub> + Fe(NO<sub>3</sub>)<sub>3</sub> + H<sub>2</sub>O", "incorrect": "Mn(NO<sub>3</sub>)<sub>3</sub> + Fe(NO<sub>3</sub>)<sub>3</sub> + H<sub>2</sub>O", "extra": ["HMnO<sub>4</sub> + Fe(NO<sub>3</sub>)<sub>2</sub> + H<sub>2</sub>O", "Mn(NO<sub>3</sub>)<sub>2</sub> + Fe<sub>2</sub>O<sub>3</sub> + NO"]},
+   {"topic": "Chromium(VI) compounds: chromates and dichromates", "front": "K<sub>2</sub>Cr<sub>2</sub>O<sub>7</sub> + HCl (conc.) <span class=\"arrow-wrap\"><span class=\"arrow-label\"></span><span class=\"arrow-symbol\">→</span></span>", "correct": "CrCl<sub>3</sub> + Cl<sub>2</sub> + KCl + H<sub>2</sub>O", "incorrect": "CrCl<sub>2</sub> + Cl<sub>2</sub> + KCl + H<sub>2</sub>O", "extra": ["CrO<sub>3</sub> + KCl + H<sub>2</sub>O", "CrCl<sub>3</sub> + HClO + KCl + H<sub>2</sub>O"]},
+   {"topic": "Chromium(VI) compounds: chromates and dichromates", "front": "K<sub>2</sub>Cr<sub>2</sub>O<sub>7</sub> + HBr <span class=\"arrow-wrap\"><span class=\"arrow-label\"></span><span class=\"arrow-symbol\">→</span></span>", "correct": "CrBr<sub>3</sub> + Br<sub>2</sub> + KBr + H<sub>2</sub>O", "incorrect": "CrBr<sub>2</sub> + Br<sub>2</sub> + KBr + H<sub>2</sub>O", "extra": ["K<sub>2</sub>CrO<sub>4</sub> + Br<sub>2</sub> + H<sub>2</sub>O", "CrBr<sub>3</sub> + HBrO<sub>3</sub> + KBr + H<sub>2</sub>O"]},
+   {"topic": "Chromium(VI) compounds: chromates and dichromates", "front": "K<sub>2</sub>Cr<sub>2</sub>O<sub>7</sub> + HI <span class=\"arrow-wrap\"><span class=\"arrow-label\"></span><span class=\"arrow-symbol\">→</span></span>", "correct": "CrI<sub>3</sub> + I<sub>2</sub> + KI + H<sub>2</sub>O", "incorrect": "CrI<sub>2</sub> + I<sub>2</sub> + KI + H<sub>2</sub>O", "extra": ["Cr(OH)<sub>3</sub> + I<sub>2</sub> + KI", "CrI<sub>3</sub> + HIO<sub>3</sub> + KI + H<sub>2</sub>O"]},
+   {"topic": "Chromium(VI) compounds: chromates and dichromates", "front": "K<sub>2</sub>CrO<sub>4</sub> + K<sub>2</sub>SO<sub>3</sub> + H<sub>2</sub>O + KOH <span class=\"arrow-wrap\"><span class=\"arrow-label\"></span><span class=\"arrow-symbol\">→</span></span>", "correct": "K<sub>3</sub>[Cr(OH)<sub>6</sub>] + K<sub>2</sub>SO<sub>4</sub>", "incorrect": "Cr<sub>2</sub>(SO<sub>4</sub>)<sub>3</sub> + KOH", "extra": ["K<sub>2</sub>Cr<sub>2</sub>O<sub>7</sub> + K<sub>2</sub>SO<sub>4</sub> + H<sub>2</sub>O", "Cr(OH)<sub>2</sub> + K<sub>2</sub>SO<sub>4</sub> + KOH"]},
+   {"topic": "Chromium(VI) compounds: chromates and dichromates", "front": "K<sub>2</sub>Cr<sub>2</sub>O<sub>7</sub> + H<sub>2</sub>S + H<sub>2</sub>O <span class=\"arrow-wrap\"><span class=\"arrow-label\"></span><span class=\"arrow-symbol\">→</span></span>", "correct": "Cr(OH)<sub>3</sub> + S + KOH", "incorrect": "Cr<sub>2</sub>(SO<sub>4</sub>)<sub>3</sub> + KOH + H<sub>2</sub>O", "extra": ["Cr(OH)<sub>3</sub> + K<sub>2</sub>SO<sub>4</sub> + H<sub>2</sub>O", "CrS + S + KOH"]},
+   {"topic": "Chromium(VI) compounds: chromates and dichromates", "front": "K<sub>2</sub>CrO<sub>4</sub> + K<sub>2</sub>S + H<sub>2</sub>O <span class=\"arrow-wrap\"><span class=\"arrow-label\"></span><span class=\"arrow-symbol\">→</span></span>", "correct": "Cr(OH)<sub>3</sub> + S + KOH", "incorrect": "Cr(OH)<sub>3</sub> + K<sub>2</sub>SO<sub>4</sub> + KOH", "extra": ["Cr<sub>2</sub>S<sub>3</sub> + KOH", "K<sub>2</sub>Cr<sub>2</sub>O<sub>7</sub> + S + KOH"]},
+   {"topic": "Reactions of H₂SO₄ (conc.) with metals", "front": "Ca + H<sub>2</sub>SO<sub>4</sub> (conc.) <span class=\"arrow-wrap\"><span class=\"arrow-label\"></span><span class=\"arrow-symbol\">→</span></span>", "correct": "CaSO<sub>4</sub> + H<sub>2</sub>S + H<sub>2</sub>O", "incorrect": "CaSO<sub>4</sub> + SO<sub>2</sub> + H<sub>2</sub>O", "extra": ["CaSO<sub>4</sub> + H<sub>2</sub>", "CaS + H<sub>2</sub>O"]},
+   {"topic": "Reactions of H₂SO₄ (conc.) with metals", "front": "Mg + H<sub>2</sub>SO<sub>4</sub> (conc.) <span class=\"arrow-wrap\"><span class=\"arrow-label\"></span><span class=\"arrow-symbol\">→</span></span>", "correct": "MgSO<sub>4</sub> + H<sub>2</sub>S + H<sub>2</sub>O", "incorrect": "MgSO<sub>4</sub> + H<sub>2</sub>", "extra": ["MgSO<sub>4</sub> + SO<sub>2</sub> + H<sub>2</sub>O", "MgS + SO<sub>3</sub> + H<sub>2</sub>O"]},
+   {"topic": "Reactions of H₂SO₄ (conc.) with metals", "front": "Cu + H<sub>2</sub>SO<sub>4</sub> (conc.) <span class=\"arrow-wrap\"><span class=\"arrow-label\">t°</span><span class=\"arrow-symbol\">→</span></span>", "correct": "CuSO<sub>4</sub> + SO<sub>2</sub> + H<sub>2</sub>O", "incorrect": "CuSO<sub>4</sub> + H<sub>2</sub>", "extra": ["CuSO<sub>4</sub> + H<sub>2</sub>S + H<sub>2</sub>O", "CuO + SO<sub>3</sub> + H<sub>2</sub>"]},
+   {"topic": "Reactions of H₂SO₄ (conc.) with metals", "front": "Ag + H<sub>2</sub>SO<sub>4</sub> (conc.) <span class=\"arrow-wrap\"><span class=\"arrow-label\">t°</span><span class=\"arrow-symbol\">→</span></span>", "correct": "Ag<sub>2</sub>SO<sub>4</sub> + SO<sub>2</sub> + H<sub>2</sub>O", "incorrect": "Ag<sub>2</sub>SO<sub>4</sub> + H<sub>2</sub>", "extra": ["AgSO<sub>4</sub> + SO<sub>2</sub> + H<sub>2</sub>O", "Ag<sub>2</sub>S + H<sub>2</sub>O"]},
+   {"topic": "Reactions of H₂SO₄ (conc.) with metals", "front": "Al + H<sub>2</sub>SO<sub>4</sub> (conc.) <span class=\"arrow-wrap\"><span class=\"arrow-label\">t°</span><span class=\"arrow-symbol\">→</span></span>", "correct": "Al<sub>2</sub>(SO<sub>4</sub>)<sub>3</sub> + SO<sub>2</sub> + H<sub>2</sub>O", "incorrect": "Al<sub>2</sub>(SO<sub>4</sub>)<sub>3</sub> + H<sub>2</sub>", "extra": ["Al<sub>2</sub>(SO<sub>4</sub>)<sub>3</sub> + H<sub>2</sub>S + H<sub>2</sub>O", "Al<sub>2</sub>O<sub>3</sub> + SO<sub>2</sub> + H<sub>2</sub>O"]},
+   {"topic": "Reactions of H₂SO₄ (conc.) with metals", "front": "Fe + H<sub>2</sub>SO<sub>4</sub> (conc.) <span class=\"arrow-wrap\"><span class=\"arrow-label\">t°</span><span class=\"arrow-symbol\">→</span></span>", "correct": "Fe<sub>2</sub>(SO<sub>4</sub>)<sub>3</sub> + SO<sub>2</sub> + H<sub>2</sub>O", "incorrect": "FeSO<sub>4</sub> + SO<sub>2</sub> + H<sub>2</sub>O", "extra": ["Fe<sub>2</sub>(SO<sub>4</sub>)<sub>3</sub> + H<sub>2</sub>S + H<sub>2</sub>O", "FeSO<sub>4</sub> + H<sub>2</sub>"]},
+   {"topic": "Reactions of H₂SO₄ (conc.) with nonmetals and compounds", "front": "C + H<sub>2</sub>SO<sub>4</sub> (conc.) <span class=\"arrow-wrap\"><span class=\"arrow-label\">t°</span><span class=\"arrow-symbol\">→</span></span>", "correct": "CO<sub>2</sub> + SO<sub>2</sub> + H<sub>2</sub>O", "incorrect": "CO + SO<sub>2</sub> + H<sub>2</sub>O", "extra": ["CO<sub>2</sub> + H<sub>2</sub>S + H<sub>2</sub>O", "CO<sub>2</sub> + S + H<sub>2</sub>O"]},
+   {"topic": "Reactions of H₂SO₄ (conc.) with nonmetals and compounds", "front": "P + H<sub>2</sub>SO<sub>4</sub> (conc.) <span class=\\\"arrow-wrap\\\"><span class=\\\"arrow-label\\\">t°</span><span class=\\\"arrow-symbol\\\">→</span></span>", "correct": "H<sub>3</sub>PO<sub>4</sub> + SO<sub>2</sub> + H<sub>2</sub>O", "incorrect": "H<sub>3</sub>PO<sub>3</sub> + SO<sub>2</sub> + H<sub>2</sub>O", "extra": ["P<sub>2</sub>O<sub>5</sub> + H<sub>2</sub>S + H<sub>2</sub>O", "H<sub>3</sub>PO<sub>4</sub> + S + H<sub>2</sub>O"]},
+   {"topic": "Reactions of H₂SO₄ (conc.) with nonmetals and compounds", "front": "S + H<sub>2</sub>SO<sub>4</sub> (conc.) <span class=\\\"arrow-wrap\\\"><span class=\\\"arrow-label\\\">t°</span><span class=\\\"arrow-symbol\\\">→</span></span>", "correct": "SO<sub>2</sub> + H<sub>2</sub>O", "incorrect": "H<sub>2</sub>S + H<sub>2</sub>O", "extra": ["SO<sub>3</sub> + H<sub>2</sub>O", "H<sub>2</sub>SO<sub>3</sub> + H<sub>2</sub>"]},
+   {"topic": "Reactions of H₂SO₄ (conc.) with nonmetals and compounds", "front": "CuI + H<sub>2</sub>SO<sub>4</sub> (conc.) <span class=\\\"arrow-wrap\\\"><span class=\\\"arrow-label\\\">t°</span><span class=\\\"arrow-symbol\\\">→</span></span>", "correct": "CuSO<sub>4</sub> + I<sub>2</sub> + SO<sub>2</sub> + H<sub>2</sub>O", "incorrect": "CuSO<sub>4</sub> + HI + SO<sub>2</sub>", "extra": ["CuI<sub>2</sub> + SO<sub>2</sub> + H<sub>2</sub>O", "Cu<sub>2</sub>SO<sub>4</sub> + I<sub>2</sub> + H<sub>2</sub>S + H<sub>2</sub>O"]},
+   {"topic": "Reactions of H₂SO₄ (conc.) with nonmetals and compounds", "front": "PH<sub>3</sub> + H<sub>2</sub>SO<sub>4</sub> (conc.) <span class=\\\"arrow-wrap\\\"><span class=\\\"arrow-label\\\"></span><span class=\\\"arrow-symbol\\\">→</span></span>", "correct": "H<sub>3</sub>PO<sub>4</sub> + SO<sub>2</sub> + H<sub>2</sub>O", "incorrect": "H<sub>3</sub>PO<sub>3</sub> + SO<sub>2</sub> + H<sub>2</sub>O", "extra": ["P + SO<sub>2</sub> + H<sub>2</sub>O", "H<sub>3</sub>PO<sub>4</sub> + H<sub>2</sub>S + H<sub>2</sub>O"]},
+   {"topic": "Reactions of H₂SO₄ (conc.) with nonmetals and compounds", "front": "P<sub>2</sub>O<sub>3</sub> + H<sub>2</sub>SO<sub>4</sub> (conc.) <span class=\\\"arrow-wrap\\\"><span class=\\\"arrow-label\\\"></span><span class=\\\"arrow-symbol\\\">→</span></span>", "correct": "H<sub>3</sub>PO<sub>4</sub> + SO<sub>2</sub>", "incorrect": "H<sub>3</sub>PO<sub>3</sub> + SO<sub>2</sub>", "extra": ["P<sub>2</sub>O<sub>5</sub> + H<sub>2</sub>S", "H<sub>3</sub>PO<sub>4</sub> + S + H<sub>2</sub>"]},
+   {"topic": "Reactions of H₂SO₄ (conc.) with nonmetals and compounds", "front": "H<sub>2</sub>S + H<sub>2</sub>SO<sub>4</sub> (conc.) <span class=\\\"arrow-wrap\\\"><span class=\\\"arrow-label\\\"></span><span class=\\\"arrow-symbol\\\">→</span></span>", "correct": "SO<sub>2</sub> + H<sub>2</sub>O", "incorrect": "SO<sub>3</sub> + H<sub>2</sub>O", "extra": ["H<sub>2</sub>SO<sub>3</sub> + H<sub>2</sub>", "SO<sub>2</sub> + H<sub>2</sub>"]},
+   {"topic": "Sulfur trioxide, SO₃, as an oxidizing agent", "front": "SO<sub>3</sub> + KI <span class=\"arrow-wrap\"><span class=\"arrow-label\"></span><span class=\"arrow-symbol\">→</span></span>", "correct": "I<sub>2</sub> + K<sub>2</sub>SO<sub>3</sub>", "incorrect": "KIO<sub>3</sub> + SO<sub>2</sub>", "extra": ["I<sub>2</sub> + K<sub>2</sub>S + O<sub>2</sub>", "KI + SO<sub>2</sub> + O<sub>2</sub>"]},
+   {"topic": "Sulfur trioxide, SO₃, as an oxidizing agent", "front": "SO<sub>3</sub> + H<sub>2</sub>S <span class=\"arrow-wrap\"><span class=\"arrow-label\"></span><span class=\"arrow-symbol\">→</span></span>", "correct": "S + SO<sub>2</sub> + H<sub>2</sub>O", "incorrect": "H<sub>2</sub>SO<sub>3</sub> + S", "extra": ["H<sub>2</sub>SO<sub>4</sub> + S", "SO<sub>2</sub> + H<sub>2</sub>"]},
+   {"topic": "Reactions of HNO₃ (conc.) with metals and non-metals", "front": "Cu + HNO<sub>3</sub> (conc.) <span class=\\\"arrow-wrap\\\"><span class=\\\"arrow-label\\\"></span><span class=\\\"arrow-symbol\\\">→</span></span>", "correct": "Cu(NO<sub>3</sub>)<sub>2</sub> + NO<sub>2</sub> + H<sub>2</sub>O", "incorrect": "Cu(NO<sub>3</sub>)<sub>2</sub> + NO + H<sub>2</sub>O", "extra": ["Cu(NO<sub>3</sub>)<sub>2</sub> + H<sub>2</sub>", "CuO + NO<sub>2</sub> + H<sub>2</sub>O"]},
+   {"topic": "Reactions of HNO₃ (conc.) with metals and non-metals", "front": "Ag + HNO<sub>3</sub> (conc.) <span class=\\\"arrow-wrap\\\"><span class=\\\"arrow-label\\\"></span><span class=\\\"arrow-symbol\\\">→</span></span>", "correct": "AgNO<sub>3</sub> + NO<sub>2</sub> + H<sub>2</sub>O", "incorrect": "AgNO<sub>3</sub> + NO + H<sub>2</sub>O", "extra": ["AgNO<sub>3</sub> + H<sub>2</sub>", "Ag<sub>2</sub>O + NO<sub>2</sub> + H<sub>2</sub>O"]},
+   {"topic": "Reactions of HNO₃ (conc.) with metals and non-metals", "front": "Fe + HNO<sub>3</sub> (conc.) <span class=\\\"arrow-wrap\\\"><span class=\\\"arrow-label\\\">t°</span><span class=\\\"arrow-symbol\\\">→</span></span>", "correct": "Fe(NO<sub>3</sub>)<sub>3</sub> + NO<sub>2</sub> + H<sub>2</sub>O", "incorrect": "Fe(NO<sub>3</sub>)<sub>2</sub> + NO<sub>2</sub> + H<sub>2</sub>O", "extra": ["Fe(NO<sub>3</sub>)<sub>3</sub> + NO + H<sub>2</sub>O", "Fe(NO<sub>3</sub>)<sub>3</sub> + H<sub>2</sub>"]},
+   {"topic": "Reactions of HNO₃ (conc.) with metals and non-metals", "front": "C + HNO<sub>3</sub> (conc.) <span class=\\\"arrow-wrap\\\"><span class=\\\"arrow-label\\\">t°</span><span class=\\\"arrow-symbol\\\">→</span></span>", "correct": "CO<sub>2</sub> + NO<sub>2</sub> + H<sub>2</sub>O", "incorrect": "CO + NO<sub>2</sub> + H<sub>2</sub>O", "extra": ["CO<sub>2</sub> + NO + H<sub>2</sub>O", "H<sub>2</sub>CO<sub>3</sub> + N<sub>2</sub>"]},
+   {"topic": "Reactions of HNO₃ (conc.) with metals and non-metals", "front": "P + HNO<sub>3</sub> (conc.) <span class=\\\"arrow-wrap\\\"><span class=\\\"arrow-label\\\"></span><span class=\\\"arrow-symbol\\\">→</span></span>", "correct": "H<sub>3</sub>PO<sub>4</sub> + NO<sub>2</sub> + H<sub>2</sub>O", "incorrect": "H<sub>3</sub>PO<sub>3</sub> + NO<sub>2</sub> + H<sub>2</sub>O", "extra": ["H<sub>3</sub>PO<sub>4</sub> + NO + H<sub>2</sub>O", "P<sub>2</sub>O<sub>3</sub> + NO<sub>2</sub> + H<sub>2</sub>O"]},
+   {"topic": "Reactions of HNO₃ (conc.) with metals and non-metals", "front": "S + HNO<sub>3</sub> (conc.) <span class=\\\"arrow-wrap\\\"><span class=\\\"arrow-label\\\"></span><span class=\\\"arrow-symbol\\\">→</span></span>", "correct": "H<sub>2</sub>SO<sub>4</sub> + NO<sub>2</sub> + H<sub>2</sub>O", "incorrect": "SO<sub>2</sub> + NO<sub>2</sub> + H<sub>2</sub>O", "extra": ["H<sub>2</sub>SO<sub>4</sub> + NO + H<sub>2</sub>O", "H<sub>2</sub>SO<sub>3</sub> + NO<sub>2</sub>"]},
+   {"topic": "Reactions of HNO₃ (conc.) with metals and non-metals", "front": "I<sub>2</sub> + HNO<sub>3</sub> (conc.) <span class=\\\"arrow-wrap\\\"><span class=\\\"arrow-label\\\"></span><span class=\\\"arrow-symbol\\\">→</span></span>", "correct": "HIO<sub>3</sub> + NO<sub>2</sub> + H<sub>2</sub>O", "incorrect": "HIO + NO<sub>2</sub> + H<sub>2</sub>O", "extra": ["HI + NO<sub>2</sub> + H<sub>2</sub>O", "HIO<sub>3</sub> + NO + H<sub>2</sub>O"]},
+   {"topic": "Reactions of HNO₃ with compounds acting as reducing agents", "front": "Ag<sub>2</sub>S + HNO<sub>3</sub> (conc.) <span class=\\\"arrow-wrap\\\"><span class=\\\"arrow-label\\\"></span><span class=\\\"arrow-symbol\\\">→</span></span>", "correct": "AgNO<sub>3</sub> + H<sub>2</sub>SO<sub>4</sub> + NO<sub>2</sub> + H<sub>2</sub>O", "incorrect": "AgNO<sub>3</sub> + S + NO<sub>2</sub> + H<sub>2</sub>O", "extra": ["Ag<sub>2</sub>SO<sub>4</sub> + NO + H<sub>2</sub>O", "AgNO<sub>3</sub> + H<sub>2</sub>S"]},
+   {"topic": "Reactions of HNO₃ with compounds acting as reducing agents", "front": "CuS + HNO<sub>3</sub>(dil.) <span class=\\\"arrow-wrap\\\"><span class=\\\"arrow-label\\\"></span><span class=\\\"arrow-symbol\\\">→</span></span>", "correct": "Cu(NO<sub>3</sub>)<sub>2</sub> + S + NO + H<sub>2</sub>O", "incorrect": "Cu(NO<sub>3</sub>)<sub>2</sub> + H<sub>2</sub>SO<sub>4</sub> + NO<sub>2</sub> + H<sub>2</sub>O", "extra": ["Cu(NO<sub>3</sub>)<sub>2</sub> + H<sub>2</sub>S", "CuSO<sub>4</sub> + NO<sub>2</sub> + H<sub>2</sub>O"]},
+   {"topic": "Reactions of HNO₃ with compounds acting as reducing agents", "front": "H<sub>2</sub>S + HNO<sub>3</sub> (conc.) <span class=\\\"arrow-wrap\\\"><span class=\\\"arrow-label\\\"></span><span class=\\\"arrow-symbol\\\">→</span></span>", "correct": "H<sub>2</sub>SO<sub>4</sub> + NO<sub>2</sub> + H<sub>2</sub>O", "incorrect": "S + NO<sub>2</sub> + H<sub>2</sub>O", "extra": ["SO<sub>2</sub> + NO + H<sub>2</sub>O", "H<sub>2</sub>SO<sub>3</sub> + NO<sub>2</sub>"]},
+   {"topic": "Reactions of HNO₃ with compounds acting as reducing agents", "front": "H<sub>2</sub>S + HNO<sub>3</sub>(dil.) <span class=\\\"arrow-wrap\\\"><span class=\\\"arrow-label\\\"></span><span class=\\\"arrow-symbol\\\">→</span></span>", "correct": "S + NO + H<sub>2</sub>O", "incorrect": "H<sub>2</sub>SO<sub>4</sub> + NO<sub>2</sub> + H<sub>2</sub>O", "extra": ["SO<sub>2</sub> + NO + H<sub>2</sub>O", "S + NH<sub>3</sub> + H<sub>2</sub>O"]},
+   {"topic": "Reactions of HNO₃ with compounds acting as reducing agents", "front": "Ca(HS)<sub>2</sub> + HNO<sub>3</sub> (conc.) <span class=\\\"arrow-wrap\\\"><span class=\\\"arrow-label\\\"></span><span class=\\\"arrow-symbol\\\">→</span></span>", "correct": "Ca(NO<sub>3</sub>)<sub>2</sub> + H<sub>2</sub>SO<sub>4</sub> + NO<sub>2</sub> + H<sub>2</sub>O", "incorrect": "Ca(NO<sub>3</sub>)<sub>2</sub> + S + NO<sub>2</sub> + H<sub>2</sub>O", "extra": ["CaSO<sub>4</sub> + NO + H<sub>2</sub>O", "Ca(NO<sub>3</sub>)<sub>2</sub> + H<sub>2</sub>S"]},
+   {"topic": "Reactions of HNO₃ with compounds acting as reducing agents", "front": "Ba(HS)<sub>2</sub> + HNO<sub>3</sub> (conc.) <span class=\\\"arrow-wrap\\\"><span class=\\\"arrow-label\\\"></span><span class=\\\"arrow-symbol\\\">→</span></span>", "correct": "BaSO<sub>4</sub> + H<sub>2</sub>SO<sub>4</sub> + NO<sub>2</sub> + H<sub>2</sub>O", "incorrect": "Ba(NO<sub>3</sub>)<sub>2</sub> + H<sub>2</sub>SO<sub>4</sub> + NO<sub>2</sub> + H<sub>2</sub>O", "extra": ["BaSO<sub>4</sub> + S + NO<sub>2</sub> + H<sub>2</sub>O", "Ba(NO<sub>3</sub>)<sub>2</sub> + H<sub>2</sub>S"]},
+   {"topic": "Reactions of HNO₃ with phosphorus compounds, iron(II) compounds, halides and SO₂", "front": "P<sub>2</sub>O<sub>3</sub> + HNO<sub>3</sub> (conc.) + H<sub>2</sub>O <span class=\\\"arrow-wrap\\\"><span class=\\\"arrow-label\\\"></span><span class=\\\"arrow-symbol\\\">→</span></span>", "correct": "H<sub>3</sub>PO<sub>4</sub> + NO<sub>2</sub>", "incorrect": "H<sub>3</sub>PO<sub>3</sub> + NO<sub>2</sub>", "extra": ["H<sub>3</sub>PO<sub>4</sub> + NO", "P<sub>2</sub>O<sub>5</sub> + NO<sub>2</sub>"]},
+   {"topic": "Reactions of HNO₃ with phosphorus compounds, iron(II) compounds, halides and SO₂", "front": "PH<sub>3</sub> + HNO<sub>3</sub> (conc.) <span class=\\\"arrow-wrap\\\"><span class=\\\"arrow-label\\\"></span><span class=\\\"arrow-symbol\\\">→</span></span>", "correct": "H<sub>3</sub>PO<sub>4</sub> + NO<sub>2</sub> + H<sub>2</sub>O", "incorrect": "H<sub>3</sub>PO<sub>3</sub> + NO<sub>2</sub> + H<sub>2</sub>O", "extra": ["P<sub>2</sub>O<sub>5</sub> + NO + H<sub>2</sub>O", "H<sub>3</sub>PO<sub>4</sub> + N<sub>2</sub> + H<sub>2</sub>O"]},
+   {"topic": "Reactions of HNO₃ with phosphorus compounds, iron(II) compounds, halides and SO₂", "front": "Ca<sub>3</sub>P<sub>2</sub> + HNO<sub>3</sub> (conc.) <span class=\\\"arrow-wrap\\\"><span class=\\\"arrow-label\\\"></span><span class=\\\"arrow-symbol\\\">→</span></span>", "correct": "Ca(NO<sub>3</sub>)<sub>2</sub> + H<sub>3</sub>PO<sub>4</sub> + NO<sub>2</sub> + H<sub>2</sub>O", "incorrect": "Ca(NO<sub>3</sub>)<sub>2</sub> + PH<sub>3</sub>", "extra": ["Ca<sub>3</sub>(PO<sub>4</sub>)<sub>2</sub> + NO + H<sub>2</sub>O", "Ca(NO<sub>3</sub>)<sub>2</sub> + H<sub>3</sub>PO<sub>3</sub> + NO<sub>2</sub> + H<sub>2</sub>O"]},
+   {"topic": "Reactions of HNO₃ with phosphorus compounds, iron(II) compounds, halides and SO₂", "front": "FeBr<sub>2</sub> + HNO<sub>3</sub> (conc.) <span class=\\\"arrow-wrap\\\"><span class=\\\"arrow-label\\\"></span><span class=\\\"arrow-symbol\\\">→</span></span>", "correct": "Fe(NO<sub>3</sub>)<sub>3</sub> + Br<sub>2</sub> + NO<sub>2</sub> + H<sub>2</sub>O", "incorrect": "Fe(NO<sub>3</sub>)<sub>2</sub> + Br<sub>2</sub> + NO<sub>2</sub> + H<sub>2</sub>O", "extra": ["Fe(NO<sub>3</sub>)<sub>3</sub> + HBr + NO", "FeBr<sub>3</sub> + NO<sub>2</sub> + H<sub>2</sub>O"]},
+   {"topic": "Reactions of HNO₃ with phosphorus compounds, iron(II) compounds, halides and SO₂", "front": "KI + HNO<sub>3</sub> (conc.) <span class=\\\"arrow-wrap\\\"><span class=\\\"arrow-label\\\"></span><span class=\\\"arrow-symbol\\\">→</span></span>", "correct": "I<sub>2</sub> + KNO<sub>3</sub> + NO<sub>2</sub> + H<sub>2</sub>O", "incorrect": "KIO<sub>3</sub> + NO<sub>2</sub> + H<sub>2</sub>O", "extra": ["I<sub>2</sub> + KNO<sub>2</sub> + H<sub>2</sub>O", "HI + KNO<sub>3</sub>"]},
+   {"topic": "Reactions of HNO₃ with phosphorus compounds, iron(II) compounds, halides and SO₂", "front": "SO<sub>2</sub> + HNO<sub>3</sub> (conc.) <span class=\\\"arrow-wrap\\\"><span class=\\\"arrow-label\\\"></span><span class=\\\"arrow-symbol\\\">→</span></span>", "correct": "H<sub>2</sub>SO<sub>4</sub> + NO<sub>2</sub>", "incorrect": "H<sub>2</sub>SO<sub>3</sub> + NO<sub>2</sub>", "extra": ["SO<sub>3</sub> + NO", "H<sub>2</sub>SO<sub>4</sub> + NO"]},
+   {"topic": "Reactions of HNO₃ with phosphorus compounds, iron(II) compounds, halides and SO₂", "front": "P + HNO<sub>3</sub>(dil.) + H<sub>2</sub>O <span class=\\\"arrow-wrap\\\"><span class=\\\"arrow-label\\\"></span><span class=\\\"arrow-symbol\\\">→</span></span>", "correct": "H<sub>3</sub>PO<sub>4</sub> + NO", "incorrect": "H<sub>3</sub>PO<sub>4</sub> + NO<sub>2</sub>", "extra": ["H<sub>3</sub>PO<sub>3</sub> + NO", "P<sub>2</sub>O<sub>5</sub> + NH<sub>3</sub>"]},
+   {"topic": "Reactions of HNO₃ with phosphorus compounds, iron(II) compounds, halides and SO₂", "front": "FeCO<sub>3</sub> + HNO<sub>3</sub>(dil.) <span class=\\\"arrow-wrap\\\"><span class=\\\"arrow-label\\\"></span><span class=\\\"arrow-symbol\\\">→</span></span>", "correct": "Fe(NO<sub>3</sub>)<sub>3</sub> + CO<sub>2</sub> + NO + H<sub>2</sub>O", "incorrect": "Fe(NO<sub>3</sub>)<sub>2</sub> + CO<sub>2</sub> + H<sub>2</sub>O", "extra": ["Fe(NO<sub>3</sub>)<sub>3</sub> + CO + NO<sub>2</sub> + H<sub>2</sub>O", "FeCO<sub>3</sub> + NO + H<sub>2</sub>O"]},
+   {"topic": "Reactions of HNO₃ with phosphorus compounds, iron(II) compounds, halides and SO₂", "front": "FeO + HNO<sub>3</sub>(dil.) <span class=\\\"arrow-wrap\\\"><span class=\\\"arrow-label\\\"></span><span class=\\\"arrow-symbol\\\">→</span></span>", "correct": "Fe(NO<sub>3</sub>)<sub>3</sub> + NO + H<sub>2</sub>O", "incorrect": "Fe(NO<sub>3</sub>)<sub>2</sub> + H<sub>2</sub>O", "extra": ["Fe(NO<sub>3</sub>)<sub>3</sub> + H<sub>2</sub>", "Fe(NO<sub>3</sub>)<sub>3</sub> + NO<sub>2</sub> + H<sub>2</sub>O"]},
+   {"topic": "Reactions of HNO₃ with phosphorus compounds, iron(II) compounds, halides and SO₂", "front": "Fe<sub>3</sub>O<sub>4</sub> + HNO<sub>3</sub>(dil.) <span class=\\\"arrow-wrap\\\"><span class=\\\"arrow-label\\\"></span><span class=\\\"arrow-symbol\\\">→</span></span>", "correct": "Fe(NO<sub>3</sub>)<sub>3</sub> + NO + H<sub>2</sub>O", "incorrect": "Fe(NO<sub>3</sub>)<sub>2</sub> + Fe(NO<sub>3</sub>)<sub>3</sub> + H<sub>2</sub>O", "extra": ["Fe(NO<sub>3</sub>)<sub>3</sub> + H<sub>2</sub>", "Fe(NO<sub>3</sub>)<sub>3</sub> + NH<sub>4</sub>NO<sub>3</sub> + H<sub>2</sub>O"]},
+   {"topic": "Reactions of HNO₃ with metals of differing reactivity", "front": "Mg + HNO<sub>3</sub>(very dil.) <span class=\\\"arrow-wrap\\\"><span class=\\\"arrow-label\\\"></span><span class=\\\"arrow-symbol\\\">→</span></span>", "correct": "Mg(NO<sub>3</sub>)<sub>2</sub> + NH<sub>4</sub>NO<sub>3</sub> + H<sub>2</sub>O", "incorrect": "Mg(NO<sub>3</sub>)<sub>2</sub> + H<sub>2</sub>", "extra": ["Mg(NO<sub>3</sub>)<sub>2</sub> + NO<sub>2</sub> + H<sub>2</sub>O", "Mg(NO<sub>3</sub>)<sub>2</sub> + NH<sub>3</sub>"]},
+   {"topic": "Reactions of HNO₃ with metals of differing reactivity", "front": "Ca + HNO<sub>3</sub>(dil.) <span class=\"arrow-wrap\"><span class=\"arrow-label\"></span><span class=\"arrow-symbol\">→</span></span>", "correct": "Ca(NO<sub>3</sub>)<sub>2</sub> + N<sub>2</sub>O + H<sub>2</sub>O", "incorrect": "Ca(NO<sub>3</sub>)<sub>2</sub> + H<sub>2</sub>", "extra": ["Ca(NO<sub>3</sub>)<sub>2</sub> + NO<sub>2</sub> + H<sub>2</sub>O", "CaO + N<sub>2</sub>O<sub>5</sub> + H<sub>2</sub>O"]},
+   {"topic": "Reactions of HNO₃ with metals of differing reactivity", "front": "Zn + HNO<sub>3</sub>(dil.) <span class=\"arrow-wrap\"><span class=\"arrow-label\"></span><span class=\"arrow-symbol\">→</span></span>", "correct": "Zn(NO<sub>3</sub>)<sub>2</sub> + N<sub>2</sub>O + H<sub>2</sub>O", "incorrect": "Zn(NO<sub>3</sub>)<sub>2</sub> + H<sub>2</sub>", "extra": ["Zn(NO<sub>3</sub>)<sub>2</sub> + NO<sub>2</sub> + H<sub>2</sub>O", "ZnO + NO + H<sub>2</sub>O"]},
+   {"topic": "Reactions of HNO₃ with metals of differing reactivity", "front": "Cu + HNO<sub>3</sub>(dil.) <span class=\"arrow-wrap\"><span class=\"arrow-label\"></span><span class=\"arrow-symbol\">→</span></span>", "correct": "Cu(NO<sub>3</sub>)<sub>2</sub> + NO + H<sub>2</sub>O", "incorrect": "Cu(NO<sub>3</sub>)<sub>2</sub> + NO<sub>2</sub> + H<sub>2</sub>O", "extra": ["Cu(NO<sub>3</sub>)<sub>2</sub> + H<sub>2</sub>", "Cu(NO<sub>3</sub>)<sub>2</sub> + N<sub>2</sub>O + H<sub>2</sub>O"]},
+   {"topic": "Reactions of HNO₃ with metals of differing reactivity", "front": "Al + HNO<sub>3</sub> (conc.) <span class=\"arrow-wrap\"><span class=\"arrow-label\">t°</span><span class=\"arrow-symbol\">→</span></span>", "correct": "Al(NO<sub>3</sub>)<sub>3</sub> + NO<sub>2</sub> + H<sub>2</sub>O", "incorrect": "Al(NO<sub>3</sub>)<sub>3</sub> + H<sub>2</sub>", "extra": ["Al(NO<sub>3</sub>)<sub>3</sub> + NH<sub>4</sub>NO<sub>3</sub> + H<sub>2</sub>O", "Al<sub>2</sub>O<sub>3</sub> + NO + H<sub>2</sub>O"]},
+   {"topic": "Nitrates as oxidizing agents in acidic and alkaline solutions and in melts", "front": "Cu + NaNO<sub>3</sub> + H<sub>2</sub>SO<sub>4</sub> <span class=\"arrow-wrap\"><span class=\"arrow-label\"></span><span class=\"arrow-symbol\">→</span></span>", "correct": "CuSO<sub>4</sub> + Na<sub>2</sub>SO<sub>4</sub> + NO + H<sub>2</sub>O", "incorrect": "CuSO<sub>4</sub> + Na<sub>2</sub>SO<sub>4</sub> + H<sub>2</sub>", "extra": ["CuSO<sub>4</sub> + NaNO<sub>2</sub> + H<sub>2</sub>O", "Cu(NO<sub>3</sub>)<sub>2</sub> + Na<sub>2</sub>SO<sub>4</sub> + SO<sub>2</sub> + H<sub>2</sub>O"]},
+   {"topic": "Nitrates as oxidizing agents in acidic and alkaline solutions and in melts", "front": "KI + KNO<sub>3</sub> + H<sub>2</sub>SO<sub>4</sub> <span class=\"arrow-wrap\"><span class=\"arrow-label\"></span><span class=\"arrow-symbol\">→</span></span>", "correct": "I<sub>2</sub> + K<sub>2</sub>SO<sub>4</sub> + NO + H<sub>2</sub>O", "incorrect": "I<sub>2</sub> + K<sub>2</sub>SO<sub>4</sub> + NO<sub>2</sub> + H<sub>2</sub>O", "extra": ["KIO<sub>3</sub> + K<sub>2</sub>SO<sub>4</sub> + NO + H<sub>2</sub>O", "HI + KNO<sub>2</sub> + K<sub>2</sub>SO<sub>4</sub>"]},
+   {"topic": "Nitrates as oxidizing agents in acidic and alkaline solutions and in melts", "front": "Zn + KNO<sub>3</sub> + KOH + H<sub>2</sub>O <span class=\"arrow-wrap\"><span class=\"arrow-label\"></span><span class=\"arrow-symbol\">→</span></span>", "correct": "K<sub>2</sub>[Zn(OH)<sub>4</sub>] + NH<sub>3</sub>", "incorrect": "K<sub>2</sub>[Zn(OH)<sub>4</sub>] + KNO<sub>2</sub>", "extra": ["K<sub>2</sub>[Zn(OH)<sub>4</sub>] + H<sub>2</sub>", "ZnO + N<sub>2</sub> + KOH"]},
+   {"topic": "Nitrates as oxidizing agents in acidic and alkaline solutions and in melts", "front": "Zn + NaNO<sub>3</sub> + NaOH <span class=\"arrow-wrap\"><span class=\"arrow-label\">fusion</span><span class=\"arrow-symbol\">→</span></span>", "correct": "Na<sub>2</sub>ZnO<sub>2</sub> + NH<sub>3</sub> + H<sub>2</sub>O", "incorrect": "Na<sub>2</sub>ZnO<sub>2</sub> + NaNO<sub>2</sub> + H<sub>2</sub>O", "extra": ["Na<sub>2</sub>ZnO<sub>2</sub> + N<sub>2</sub> + H<sub>2</sub>O", "Zn(NO<sub>3</sub>)<sub>2</sub> + NaOH"]},
+   {"topic": "Oxygen-containing chlorine compounds as oxidizing agents (KClO, KClO₃, KClO₄, HClO)", "front": "KClO<sub>3</sub> + HCl (conc.) <span class=\"arrow-wrap\"><span class=\"arrow-label\"></span><span class=\"arrow-symbol\">→</span></span>", "correct": "KCl + Cl<sub>2</sub> + H<sub>2</sub>O", "incorrect": "KCl + HClO + H<sub>2</sub>O", "extra": ["KClO<sub>4</sub> + Cl<sub>2</sub> + H<sub>2</sub>O", "KCl + Cl<sub>2</sub>O + H<sub>2</sub>O"]},
+   {"topic": "Oxygen-containing chlorine compounds as oxidizing agents (KClO, KClO₃, KClO₄, HClO)", "front": "KClO<sub>4</sub> + Al + H<sub>2</sub>SO<sub>4</sub> <span class=\"arrow-wrap\"><span class=\"arrow-label\"></span><span class=\"arrow-symbol\">→</span></span>", "correct": "KCl + Al<sub>2</sub>(SO<sub>4</sub>)<sub>3</sub> + H<sub>2</sub>O", "incorrect": "KClO<sub>3</sub> + Al<sub>2</sub>(SO<sub>4</sub>)<sub>3</sub> + H<sub>2</sub>O", "extra": ["Cl<sub>2</sub> + Al<sub>2</sub>(SO<sub>4</sub>)<sub>3</sub> + K<sub>2</sub>SO<sub>4</sub> + H<sub>2</sub>O", "KCl + Al<sub>2</sub>O<sub>3</sub> + SO<sub>2</sub> + H<sub>2</sub>O"]},
+   {"topic": "Oxygen-containing chlorine compounds as oxidizing agents (KClO, KClO₃, KClO₄, HClO)", "front": "KClO<sub>3</sub> + S + H<sub>2</sub>O <span class=\"arrow-wrap\"><span class=\"arrow-label\"></span><span class=\"arrow-symbol\">→</span></span>", "correct": "KCl + H<sub>2</sub>SO<sub>4</sub>", "incorrect": "KCl + SO<sub>2</sub> + H<sub>2</sub>O", "extra": ["Cl<sub>2</sub> + H<sub>2</sub>SO<sub>4</sub> + K<sub>2</sub>SO<sub>4</sub>", "KClO + H<sub>2</sub>SO<sub>3</sub>"]},
+   {"topic": "Oxygen-containing chlorine compounds as oxidizing agents (KClO, KClO₃, KClO₄, HClO)", "front": "HClO + H<sub>2</sub>O<sub>2</sub> <span class=\"arrow-wrap\"><span class=\"arrow-label\"></span><span class=\"arrow-symbol\">→</span></span>", "correct": "HCl + O<sub>2</sub> + H<sub>2</sub>O", "incorrect": "Cl<sub>2</sub> + O<sub>2</sub> + H<sub>2</sub>O", "extra": ["HCl + H<sub>2</sub>O", "HClO<sub>3</sub> + H<sub>2</sub>O"]},
+   {"topic": "Oxygen-containing chlorine compounds as oxidizing agents (KClO, KClO₃, KClO₄, HClO)", "front": "KClO + PH<sub>3</sub> + KOH <span class=\"arrow-wrap\"><span class=\"arrow-label\"></span><span class=\"arrow-symbol\">→</span></span>", "correct": "KCl + K<sub>3</sub>PO<sub>4</sub> + H<sub>2</sub>O", "incorrect": "Cl<sub>2</sub> + KH<sub>2</sub>PO<sub>4</sub> + H<sub>2</sub>O", "extra": ["KCl + PH<sub>4</sub>Cl", "KCl + K<sub>3</sub>PO<sub>3</sub> + H<sub>2</sub>O"]},
+   {"topic": "Oxygen-containing chlorine compounds as oxidizing agents (KClO, KClO₃, KClO₄, HClO)", "front": "KClO<sub>3</sub> + FeO + HCl <span class=\"arrow-wrap\"><span class=\"arrow-label\"></span><span class=\"arrow-symbol\">→</span></span>", "correct": "KCl + FeCl<sub>3</sub> + H<sub>2</sub>O", "incorrect": "Cl<sub>2</sub> + FeCl<sub>2</sub> + KOH", "extra": ["KCl + FeCl<sub>2</sub> + H<sub>2</sub>O", "KClO + FeCl<sub>3</sub> + H<sub>2</sub>O"]},
+   {"topic": "Oxygen-containing chlorine compounds as oxidizing agents (KClO, KClO₃, KClO₄, HClO)", "front": "KClO + HI <span class=\"arrow-wrap\"><span class=\"arrow-label\"></span><span class=\"arrow-symbol\">→</span></span>", "correct": "KCl + I<sub>2</sub> + H<sub>2</sub>O", "incorrect": "KI + HCl + O<sub>2</sub>", "extra": ["KCl + HIO<sub>3</sub>", "Cl<sub>2</sub> + KI + H<sub>2</sub>O"]},
+   {"topic": "Reducing agents: metals (as elements)", "front": "Al + NaOH + H<sub>2</sub>O <span class=\"arrow-wrap\"><span class=\"arrow-label\"></span><span class=\"arrow-symbol\">→</span></span>", "correct": "Na[Al(OH)<sub>4</sub>] + H<sub>2</sub>", "incorrect": "NaAlO<sub>2</sub> + H<sub>2</sub>O", "extra": ["Al(OH)<sub>3</sub> + NaH", "Na[Al(OH)<sub>4</sub>] + O<sub>2</sub>"]},
+   {"topic": "Reducing agents: metals (as elements)", "front": "Fe + H<sub>2</sub>SO<sub>4</sub>(dil.) <span class=\"arrow-wrap\"><span class=\"arrow-label\"></span><span class=\"arrow-symbol\">→</span></span>", "correct": "FeSO<sub>4</sub> + H<sub>2</sub>", "incorrect": "Fe<sub>2</sub>(SO<sub>4</sub>)<sub>3</sub> + H<sub>2</sub>", "extra": ["FeSO<sub>4</sub> + SO<sub>2</sub> + H<sub>2</sub>O", "Fe<sub>2</sub>(SO<sub>4</sub>)<sub>3</sub> + SO<sub>2</sub> + H<sub>2</sub>O"]},
+   {"topic": "Reducing agents: metals (as elements)", "front": "Mg + HNO<sub>3</sub>(very dil.) <span class=\\\"arrow-wrap\\\"><span class=\\\"arrow-label\\\"></span><span class=\\\"arrow-symbol\\\">→</span></span>", "correct": "Mg(NO<sub>3</sub>)<sub>2</sub> + NH<sub>4</sub>NO<sub>3</sub> + H<sub>2</sub>O", "incorrect": "Mg(NO<sub>3</sub>)<sub>2</sub> + H<sub>2</sub>", "extra": ["Mg(NO<sub>3</sub>)<sub>2</sub> + NO<sub>2</sub> + H<sub>2</sub>O", "Mg(NO<sub>3</sub>)<sub>2</sub> + NO + H<sub>2</sub>O"]},
+   {"topic": "Reducing agents: metals (as elements)", "front": "Al + NaNO<sub>3</sub> + NaOH + H<sub>2</sub>O <span class=\"arrow-wrap\"><span class=\"arrow-label\"></span><span class=\"arrow-symbol\">→</span></span>", "correct": "Na[Al(OH)<sub>4</sub>] + NH<sub>3</sub>", "incorrect": "NaAlO<sub>2</sub> + NaNO<sub>2</sub> + H<sub>2</sub>O", "extra": ["Na[Al(OH)<sub>4</sub>] + N<sub>2</sub>", "Al(OH)<sub>3</sub> + NaNO<sub>2</sub> + H<sub>2</sub>"]},
+   {"topic": "Reducing agents: non-metals and CO (H₂, C, P, S, Si, CO)", "front": "CuO + H<sub>2</sub> <span class=\"arrow-wrap\"><span class=\"arrow-label\">t°</span><span class=\"arrow-symbol\">→</span></span>", "correct": "Cu + H<sub>2</sub>O", "incorrect": "Cu<sub>2</sub>O + H<sub>2</sub>O", "extra": ["CuH<sub>2</sub> + O<sub>2</sub>", "Cu(OH)<sub>2</sub>"]},
+   {"topic": "Reducing agents: non-metals and CO (H₂, C, P, S, Si, CO)", "front": "MgO + C <span class=\"arrow-wrap\"><span class=\"arrow-label\">Δ</span><span class=\"arrow-symbol\">→</span></span>", "correct": "Mg + CO", "incorrect": "Mg + CO<sub>2</sub>", "extra": ["MgC<sub>2</sub> + CO", "Mg<sub>2</sub>C + O<sub>2</sub>"]},
+   {"topic": "Reducing agents: non-metals and CO (H₂, C, P, S, Si, CO)", "front": "CaO + C <span class=\"arrow-wrap\"><span class=\"arrow-label\">t°</span><span class=\"arrow-symbol\">→</span></span>", "correct": "CaC<sub>2</sub> + CO", "incorrect": "CaC<sub>2</sub> + CO<sub>2</sub>", "extra": ["Ca + CO", "CaCO<sub>3</sub>"]},
+   {"topic": "Reducing agents: non-metals and CO (H₂, C, P, S, Si, CO)", "front": "BaSO<sub>4</sub> + C <span class=\"arrow-wrap\"><span class=\"arrow-label\">t°</span><span class=\"arrow-symbol\">→</span></span>", "correct": "BaS + CO", "incorrect": "BaSO<sub>3</sub> + CO", "extra": ["BaO + SO<sub>2</sub> + CO", "BaC<sub>2</sub> + SO<sub>2</sub>"]},
+   {"topic": "Reducing agents: non-metals and CO (H₂, C, P, S, Si, CO)", "front": "Si + NaOH + H<sub>2</sub>O <span class=\"arrow-wrap\"><span class=\"arrow-label\">t°</span><span class=\"arrow-symbol\">→</span></span>", "correct": "Na<sub>2</sub>SiO<sub>3</sub> + H<sub>2</sub>", "incorrect": "SiO<sub>2</sub> + NaH", "extra": ["Na<sub>2</sub>SiO<sub>3</sub> + H<sub>2</sub>O", "SiH<sub>4</sub> + Na<sub>2</sub>O"]},
+   {"topic": "Reducing agents: non-metals and CO (H₂, C, P, S, Si, CO)", "front": "BaSO<sub>4</sub> + H<sub>2</sub> <span class=\"arrow-wrap\"><span class=\"arrow-label\">t°</span><span class=\"arrow-symbol\">→</span></span>", "correct": "BaS + H<sub>2</sub>O", "incorrect": "BaO + H<sub>2</sub>S + H<sub>2</sub>O", "extra": ["BaS + H<sub>2</sub>O<sub>2</sub>", "BaSO<sub>3</sub> + H<sub>2</sub>O"]},
+   {"topic": "Reducing agents: non-metals and CO (H₂, C, P, S, Si, CO)", "front": "Ca<sub>3</sub>(PO<sub>4</sub>)<sub>2</sub> + SiO<sub>2</sub> + C <span class=\"arrow-wrap\"><span class=\"arrow-label\">t°</span><span class=\"arrow-symbol\">→</span></span>", "correct": "CaSiO<sub>3</sub> + P + CO", "incorrect": "CaSiO<sub>3</sub> + P<sub>2</sub>O<sub>5</sub> + CO", "extra": ["CaSiO<sub>3</sub> + P + CO<sub>2</sub>", "CaC<sub>2</sub> + P<sub>2</sub>O<sub>5</sub> + SiO<sub>2</sub>"]},
+   {"topic": "Sulfur and phosphorus with oxidizing salts when heated", "front": "S + KClO<sub>3</sub> <span class=\"arrow-wrap\"><span class=\"arrow-label\">t°</span><span class=\"arrow-symbol\">→</span></span>", "correct": "KCl + SO<sub>2</sub>", "incorrect": "KClO + SO<sub>2</sub>", "extra": ["KCl + SO<sub>3</sub>", "K<sub>2</sub>S + Cl<sub>2</sub> + O<sub>2</sub>"]},
+   {"topic": "Sulfur and phosphorus with oxidizing salts when heated", "front": "S + KNO<sub>3</sub> <span class=\"arrow-wrap\"><span class=\"arrow-label\">t°</span><span class=\"arrow-symbol\">→</span></span>", "correct": "K<sub>2</sub>SO<sub>4</sub> + N<sub>2</sub>", "incorrect": "K<sub>2</sub>S + NO<sub>2</sub>", "extra": ["K<sub>2</sub>SO<sub>3</sub> + N<sub>2</sub>O", "K<sub>2</sub>SO<sub>4</sub> + NO"]},
+   {"topic": "Sulfur and phosphorus with oxidizing salts when heated", "front": "S + KMnO<sub>4</sub> <span class=\"arrow-wrap\"><span class=\"arrow-label\">t°</span><span class=\"arrow-symbol\">→</span></span>", "correct": "K<sub>2</sub>SO<sub>4</sub> + MnO<sub>2</sub>", "incorrect": "K<sub>2</sub>S + MnO<sub>2</sub> + O<sub>2</sub>", "extra": ["K<sub>2</sub>MnO<sub>4</sub> + SO<sub>2</sub>", "K<sub>2</sub>SO<sub>4</sub> + Mn<sub>2</sub>O<sub>3</sub>"]},
+   {"topic": "Sulfur and phosphorus with oxidizing salts when heated", "front": "S + K<sub>2</sub>Cr<sub>2</sub>O<sub>7</sub> <span class=\"arrow-wrap\"><span class=\"arrow-label\">t°</span><span class=\"arrow-symbol\">→</span></span>", "correct": "K<sub>2</sub>SO<sub>4</sub> + Cr<sub>2</sub>O<sub>3</sub>", "incorrect": "K<sub>2</sub>S + Cr<sub>2</sub>O<sub>3</sub> + O<sub>2</sub>", "extra": ["K<sub>2</sub>CrO<sub>4</sub> + SO<sub>2</sub>", "K<sub>2</sub>SO<sub>4</sub> + CrO<sub>3</sub>"]},
+   {"topic": "Sulfur and phosphorus with oxidizing salts when heated", "front": "P + KClO<sub>3</sub> <span class=\"arrow-wrap\"><span class=\"arrow-label\">t°</span><span class=\"arrow-symbol\">→</span></span>", "correct": "P<sub>2</sub>O<sub>5</sub> + KCl", "incorrect": "P<sub>2</sub>O<sub>3</sub> + KCl", "extra": ["K<sub>3</sub>PO<sub>4</sub> + Cl<sub>2</sub>", "P<sub>2</sub>O<sub>5</sub> + KClO"]},
+   {"topic": "Reducing agents: copper(I) compounds — Cu₂O, CuCl, Cu₂S", "front": "Cu<sub>2</sub>O + HNO<sub>3</sub>(dil.) <span class=\"arrow-wrap\"><span class=\"arrow-label\"></span><span class=\"arrow-symbol\">→</span></span>", "correct": "Cu(NO<sub>3</sub>)<sub>2</sub> + NO + H<sub>2</sub>O", "incorrect": "Cu(NO<sub>3</sub>)<sub>2</sub> + NO<sub>2</sub> + H<sub>2</sub>O", "extra": ["CuNO<sub>3</sub> + NO + H<sub>2</sub>O", "Cu(NO<sub>3</sub>)<sub>2</sub> + H<sub>2</sub>"]},
+   {"topic": "Reducing agents: copper(I) compounds — Cu₂O, CuCl, Cu₂S", "front": "Cu<sub>2</sub>O + HNO<sub>3</sub> (conc.) <span class=\"arrow-wrap\"><span class=\"arrow-label\"></span><span class=\"arrow-symbol\">→</span></span>", "correct": "Cu(NO<sub>3</sub>)<sub>2</sub> + NO<sub>2</sub> + H<sub>2</sub>O", "incorrect": "Cu(NO<sub>3</sub>)<sub>2</sub> + NO + H<sub>2</sub>O", "extra": ["CuNO<sub>3</sub> + NO<sub>2</sub> + H<sub>2</sub>O", "CuO + NO<sub>2</sub> + H<sub>2</sub>O"]},
+   {"topic": "Reducing agents: copper(I) compounds — Cu₂O, CuCl, Cu₂S", "front": "CuCl + K<sub>2</sub>Cr<sub>2</sub>O<sub>7</sub> + HCl <span class=\"arrow-wrap\"><span class=\"arrow-label\"></span><span class=\"arrow-symbol\">→</span></span>", "correct": "CuCl<sub>2</sub> + CrCl<sub>3</sub> + KCl + H<sub>2</sub>O", "incorrect": "CuCl<sub>2</sub> + CrCl<sub>2</sub> + KCl + H<sub>2</sub>O", "extra": ["CuCl<sub>2</sub> + K<sub>2</sub>CrO<sub>4</sub> + H<sub>2</sub>O", "Cu + CrCl<sub>3</sub> + KCl + H<sub>2</sub>O"]},
+   {"topic": "Reducing agents: copper(I) compounds — Cu₂O, CuCl, Cu₂S", "front": "Cu<sub>2</sub>S + HNO<sub>3</sub> (conc.) <span class=\"arrow-wrap\"><span class=\"arrow-label\"></span><span class=\"arrow-symbol\">→</span></span>", "correct": "Cu(NO<sub>3</sub>)<sub>2</sub> + CuSO<sub>4</sub> + NO<sub>2</sub> + H<sub>2</sub>O", "incorrect": "Cu(NO<sub>3</sub>)<sub>2</sub> + S + NO<sub>2</sub> + H<sub>2</sub>O", "extra": ["CuNO<sub>3</sub> + H<sub>2</sub>SO<sub>4</sub> + NO<sub>2</sub>", "CuSO<sub>4</sub> + NO + H<sub>2</sub>O"]},
+   {"topic": "Reducing agents: copper(I) compounds — Cu₂O, CuCl, Cu₂S", "front": "Cu<sub>2</sub>S + HNO<sub>3</sub>(dil.) <span class=\"arrow-wrap\"><span class=\"arrow-label\"></span><span class=\"arrow-symbol\">→</span></span>", "correct": "Cu(NO<sub>3</sub>)<sub>2</sub> + S + NO + H<sub>2</sub>O", "incorrect": "Cu(NO<sub>3</sub>)<sub>2</sub> + H<sub>2</sub>SO<sub>4</sub> + NO + H<sub>2</sub>O", "extra": ["CuNO<sub>3</sub> + S + NO", "CuS + NO<sub>2</sub> + H<sub>2</sub>O"]},
+   {"topic": "Reducing agents: iron(II) compounds — Fe²⁺", "front": "FeSO<sub>4</sub> + KClO<sub>3</sub> + H<sub>2</sub>SO<sub>4</sub> <span class=\"arrow-wrap\"><span class=\"arrow-label\"></span><span class=\"arrow-symbol\">→</span></span>", "correct": "Fe<sub>2</sub>(SO<sub>4</sub>)<sub>3</sub> + KCl + H<sub>2</sub>O", "incorrect": "Fe<sub>2</sub>(SO<sub>4</sub>)<sub>3</sub> + Cl<sub>2</sub> + H<sub>2</sub>O", "extra": ["FeSO<sub>4</sub> + KClO<sub>4</sub> + H<sub>2</sub>O", "Fe<sub>2</sub>(SO<sub>4</sub>)<sub>3</sub> + KClO + H<sub>2</sub>O"]},
+   {"topic": "Reducing agents: iron(II) compounds — Fe²⁺", "front": "Fe(OH)<sub>2</sub> + H<sub>2</sub>O<sub>2</sub> + H<sub>2</sub>SO<sub>4</sub> <span class=\"arrow-wrap\"><span class=\"arrow-label\"></span><span class=\"arrow-symbol\">→</span></span>", "correct": "Fe<sub>2</sub>(SO<sub>4</sub>)<sub>3</sub> + H<sub>2</sub>O", "incorrect": "FeSO<sub>4</sub> + O<sub>2</sub> + H<sub>2</sub>O", "extra": ["Fe<sub>2</sub>(SO<sub>4</sub>)<sub>3</sub> + H<sub>2</sub>", "FeSO<sub>4</sub> + H<sub>2</sub>O"]},
+   {"topic": "Reducing agents: iron(II) compounds — Fe²⁺", "front": "FeSO<sub>4</sub> + Cl<sub>2</sub> <span class=\"arrow-wrap\"><span class=\"arrow-label\"></span><span class=\"arrow-symbol\">→</span></span>", "correct": "Fe<sub>2</sub>(SO<sub>4</sub>)<sub>3</sub> + FeCl<sub>3</sub>", "incorrect": "FeCl<sub>2</sub> + Fe<sub>2</sub>(SO<sub>4</sub>)<sub>3</sub>", "extra": ["FeCl<sub>3</sub> + SO<sub>2</sub>", "Fe<sub>2</sub>(SO<sub>4</sub>)<sub>3</sub> + Cl<sub>2</sub>O"]},
+   {"topic": "Reducing agents: iron(II) compounds — Fe²⁺", "front": "Fe(OH)<sub>2</sub> + H<sub>2</sub>O<sub>2</sub> <span class=\"arrow-wrap\"><span class=\"arrow-label\"></span><span class=\"arrow-symbol\">→</span></span>", "correct": "Fe(OH)<sub>3</sub>", "incorrect": "Fe(OH)<sub>3</sub> + O<sub>2</sub>", "extra": ["Fe<sub>2</sub>O<sub>3</sub> + H<sub>2</sub>", "FeO(OH) + H<sub>2</sub>O<sub>2</sub>"]},
+   {"topic": "Reducing agents: iron(II) compounds — Fe²⁺", "front": "Fe(OH)<sub>2</sub> + H<sub>2</sub>O + O<sub>2</sub> <span class=\"arrow-wrap\"><span class=\"arrow-label\"></span><span class=\"arrow-symbol\">→</span></span>", "correct": "Fe(OH)<sub>3</sub>", "incorrect": "Fe<sub>2</sub>O<sub>3</sub> + H<sub>2</sub>", "extra": ["Fe(OH)<sub>3</sub> + H<sub>2</sub>O<sub>2</sub>", "Fe<sub>3</sub>O<sub>4</sub> + H<sub>2</sub>O"]},
+   {"topic": "Reducing agents: chromium(III) compounds — Cr³⁺", "front": "Cr(OH)<sub>3</sub> + H<sub>2</sub>O<sub>2</sub> + NaOH <span class=\"arrow-wrap\"><span class=\"arrow-label\"></span><span class=\"arrow-symbol\">→</span></span>", "correct": "Na<sub>2</sub>CrO<sub>4</sub> + H<sub>2</sub>O", "incorrect": "Na<sub>2</sub>Cr<sub>2</sub>O<sub>7</sub> + H<sub>2</sub>O", "extra": ["Na<sub>3</sub>[Cr(OH)<sub>6</sub>] + O<sub>2</sub>", "NaCrO<sub>2</sub> + H<sub>2</sub>O"]},
+   {"topic": "Reducing agents: chromium(III) compounds — Cr³⁺", "front": "Cr<sub>2</sub>O<sub>3</sub> + KClO<sub>3</sub> + NaOH <span class=\"arrow-wrap\"><span class=\"arrow-label\">t°</span><span class=\"arrow-symbol\">→</span></span>", "correct": "Na<sub>2</sub>CrO<sub>4</sub> + KCl + H<sub>2</sub>O", "incorrect": "Na<sub>2</sub>Cr<sub>2</sub>O<sub>7</sub> + KCl + H<sub>2</sub>O", "extra": ["Na<sub>2</sub>CrO<sub>4</sub> + KClO + H<sub>2</sub>O", "NaCrO<sub>2</sub> + KCl + H<sub>2</sub>O"]},
+   {"topic": "Reducing agents: chromium(III) compounds — Cr³⁺", "front": "Cr<sub>2</sub>O<sub>3</sub> + KNO<sub>3</sub> + Na<sub>2</sub>CO<sub>3</sub> <span class=\"arrow-wrap\"><span class=\"arrow-label\">t°</span><span class=\"arrow-symbol\">→</span></span>", "correct": "Na<sub>2</sub>CrO<sub>4</sub> + KNO<sub>2</sub> + CO<sub>2</sub>", "incorrect": "Na<sub>2</sub>Cr<sub>2</sub>O<sub>7</sub> + KNO<sub>2</sub> + CO<sub>2</sub>", "extra": ["Na<sub>2</sub>CrO<sub>4</sub> + N<sub>2</sub> + CO<sub>2</sub>", "NaCrO<sub>2</sub> + KNO<sub>2</sub> + CO<sub>2</sub>"]},
+   {"topic": "Reducing agents: chromium(III) compounds — Cr³⁺", "front": "Cr<sub>2</sub>(SO<sub>4</sub>)<sub>3</sub> + Cl<sub>2</sub> + NaOH <span class=\"arrow-wrap\"><span class=\"arrow-label\"></span><span class=\"arrow-symbol\">→</span></span>", "correct": "Na<sub>2</sub>CrO<sub>4</sub> + NaCl + Na<sub>2</sub>SO<sub>4</sub> + H<sub>2</sub>O", "incorrect": "Na<sub>2</sub>Cr<sub>2</sub>O<sub>7</sub> + NaCl + Na<sub>2</sub>SO<sub>4</sub> + H<sub>2</sub>O", "extra": ["Na<sub>3</sub>[Cr(OH)<sub>6</sub>] + NaClO + Na<sub>2</sub>SO<sub>4</sub>", "NaCrO<sub>2</sub> + NaCl + Na<sub>2</sub>SO<sub>4</sub> + H<sub>2</sub>O"]},
+   {"topic": "Reducing agents: H₂S and sulfides (S⁻²)", "front": "H<sub>2</sub>S + K<sub>2</sub>Cr<sub>2</sub>O<sub>7</sub> + H<sub>2</sub>SO<sub>4</sub> <span class=\"arrow-wrap\"><span class=\"arrow-label\"></span><span class=\"arrow-symbol\">→</span></span>", "correct": "S + Cr<sub>2</sub>(SO<sub>4</sub>)<sub>3</sub> + K<sub>2</sub>SO<sub>4</sub> + H<sub>2</sub>O", "incorrect": "SO<sub>2</sub> + Cr<sub>2</sub>(SO<sub>4</sub>)<sub>3</sub> + K<sub>2</sub>SO<sub>4</sub> + H<sub>2</sub>O", "extra": ["S + Cr(OH)<sub>3</sub> + K<sub>2</sub>SO<sub>4</sub>", "S + CrSO<sub>4</sub> + K<sub>2</sub>SO<sub>4</sub> + H<sub>2</sub>O"]},
+   {"topic": "Reducing agents: H₂S and sulfides (S⁻²)", "front": "ZnS + O<sub>2</sub> <span class=\"arrow-wrap\"><span class=\"arrow-label\">t°, roasting</span><span class=\"arrow-symbol\">→</span></span>", "correct": "ZnO + SO<sub>2</sub>", "incorrect": "Zn + SO<sub>2</sub>", "extra": ["ZnO + S", "ZnO + SO<sub>3</sub>"]},
+   {"topic": "Reducing agents: H₂S and sulfides (S⁻²)", "front": "H<sub>2</sub>S + HNO<sub>3</sub> (conc.) <span class=\\\"arrow-wrap\\\"><span class=\\\"arrow-label\\\"></span><span class=\\\"arrow-symbol\\\">→</span></span>", "correct": "H<sub>2</sub>SO<sub>4</sub> + NO<sub>2</sub> + H<sub>2</sub>O", "incorrect": "S + NO<sub>2</sub> + H<sub>2</sub>O", "extra": ["SO<sub>2</sub> + NO + H<sub>2</sub>O", "H<sub>2</sub>SO<sub>4</sub> + NO + H<sub>2</sub>O"]},
+   {"topic": "Reducing agents: H₂S and sulfides (S⁻²)", "front": "H<sub>2</sub>S + Cl<sub>2</sub> + H<sub>2</sub>O <span class=\"arrow-wrap\"><span class=\"arrow-label\"></span><span class=\"arrow-symbol\">→</span></span>", "correct": "H<sub>2</sub>SO<sub>4</sub> + HCl", "incorrect": "H<sub>2</sub>SO<sub>3</sub> + HCl", "extra": ["SO<sub>2</sub> + HClO", "S + HClO<sub>3</sub>"]},
+   {"topic": "Halide ions: reducing power Cl⁻ < Br⁻ < I⁻", "front": "KMnO<sub>4</sub> + HCl (conc.) <span class=\"arrow-wrap\"><span class=\"arrow-label\"></span><span class=\"arrow-symbol\">→</span></span>", "correct": "MnCl<sub>2</sub> + Cl<sub>2</sub> + KCl + H<sub>2</sub>O", "incorrect": "MnCl<sub>2</sub> + HClO + KCl + H<sub>2</sub>O", "extra": ["MnO<sub>2</sub> + Cl<sub>2</sub> + KCl + H<sub>2</sub>O", "MnCl<sub>3</sub> + Cl<sub>2</sub> + KCl + H<sub>2</sub>O"]},
+   {"topic": "Halide ions: reducing power Cl⁻ < Br⁻ < I⁻", "front": "MnO<sub>2</sub> + HCl (conc.) <span class=\"arrow-wrap\"><span class=\"arrow-label\">t°</span><span class=\"arrow-symbol\">→</span></span>", "correct": "MnCl<sub>2</sub> + Cl<sub>2</sub> + H<sub>2</sub>O", "incorrect": "MnCl<sub>4</sub> + H<sub>2</sub>O", "extra": ["MnCl<sub>2</sub> + HClO + H<sub>2</sub>O", "MnCl<sub>3</sub> + Cl<sub>2</sub> + H<sub>2</sub>O"]},
+   {"topic": "Halide ions: reducing power Cl⁻ < Br⁻ < I⁻", "front": "NaBr + H<sub>2</sub>SO<sub>4</sub> (conc.) <span class=\"arrow-wrap\"><span class=\"arrow-label\">t°</span><span class=\"arrow-symbol\">→</span></span>", "correct": "Br<sub>2</sub> + SO<sub>2</sub> + Na<sub>2</sub>SO<sub>4</sub> + H<sub>2</sub>O", "incorrect": "HBr + Na<sub>2</sub>SO<sub>4</sub>", "extra": ["Br<sub>2</sub> + H<sub>2</sub>S + Na<sub>2</sub>SO<sub>4</sub> + H<sub>2</sub>O", "NaBrO<sub>3</sub> + SO<sub>2</sub> + H<sub>2</sub>O"]},
+   {"topic": "Halide ions: reducing power Cl⁻ < Br⁻ < I⁻", "front": "KI + CuCl<sub>2</sub> <span class=\"arrow-wrap\"><span class=\"arrow-label\"></span><span class=\"arrow-symbol\">→</span></span>", "correct": "I<sub>2</sub> + CuI + KCl", "incorrect": "CuI<sub>2</sub> + KCl", "extra": ["I<sub>2</sub> + CuCl + KCl", "KIO<sub>3</sub> + CuCl"]},
+   {"topic": "Halide ions: reducing power Cl⁻ < Br⁻ < I⁻", "front": "HI + Fe(OH)<sub>3</sub> <span class=\"arrow-wrap\"><span class=\"arrow-label\"></span><span class=\"arrow-symbol\">→</span></span>", "correct": "I<sub>2</sub> + FeI<sub>2</sub> + H<sub>2</sub>O", "incorrect": "FeI<sub>3</sub> + H<sub>2</sub>O", "extra": ["I<sub>2</sub> + Fe(OH)<sub>2</sub> + H<sub>2</sub>O", "HIO<sub>3</sub> + FeI<sub>2</sub>"]},
+   {"topic": "Halide ions: reducing power Cl⁻ < Br⁻ < I⁻", "front": "NaI + H<sub>2</sub>SO<sub>4</sub> (conc.) <span class=\"arrow-wrap\"><span class=\"arrow-label\">t°</span><span class=\"arrow-symbol\">→</span></span>", "correct": "I<sub>2</sub> + H<sub>2</sub>S + Na<sub>2</sub>SO<sub>4</sub> + H<sub>2</sub>O", "incorrect": "I<sub>2</sub> + SO<sub>2</sub> + Na<sub>2</sub>SO<sub>4</sub> + H<sub>2</sub>O", "extra": ["HI + Na<sub>2</sub>SO<sub>4</sub>", "NaIO<sub>3</sub> + H<sub>2</sub>S + H<sub>2</sub>O"]},
+   {"topic": "Reducing agents: nitrogen(−3) compounds and phosphorus(−3, 0, +3) species", "front": "NH<sub>3</sub> + KMnO<sub>4</sub> <span class=\"arrow-wrap\"><span class=\"arrow-label\"></span><span class=\"arrow-symbol\">→</span></span>", "correct": "N<sub>2</sub> + MnO<sub>2</sub> + KOH + H<sub>2</sub>O", "incorrect": "NO + MnO<sub>2</sub> + KOH + H<sub>2</sub>O", "extra": ["N<sub>2</sub> + K<sub>2</sub>MnO<sub>4</sub> + H<sub>2</sub>O", "KNO<sub>3</sub> + MnO<sub>2</sub> + H<sub>2</sub>O"]},
+   {"topic": "Reducing agents: nitrogen(−3) compounds and phosphorus(−3, 0, +3) species", "front": "P<sub>2</sub>O<sub>3</sub> + KMnO<sub>4</sub> + KOH <span class=\"arrow-wrap\"><span class=\"arrow-label\"></span><span class=\"arrow-symbol\">→</span></span>", "correct": "K<sub>3</sub>PO<sub>4</sub> + MnO<sub>2</sub> + H<sub>2</sub>O", "incorrect": "K<sub>3</sub>PO<sub>4</sub> + K<sub>2</sub>MnO<sub>4</sub> + H<sub>2</sub>O", "extra": ["K<sub>3</sub>PO<sub>3</sub> + MnO<sub>2</sub> + H<sub>2</sub>O", "P<sub>2</sub>O<sub>5</sub> + MnO + KOH"]},
+   {"topic": "Reducing agents: nitrogen(−3) compounds and phosphorus(−3, 0, +3) species", "front": "PH<sub>3</sub> + KMnO<sub>4</sub> + H<sub>2</sub>SO<sub>4</sub> <span class=\"arrow-wrap\"><span class=\"arrow-label\"></span><span class=\"arrow-symbol\">→</span></span>", "correct": "H<sub>3</sub>PO<sub>4</sub> + MnSO<sub>4</sub> + K<sub>2</sub>SO<sub>4</sub> + H<sub>2</sub>O", "incorrect": "H<sub>3</sub>PO<sub>3</sub> + MnSO<sub>4</sub> + K<sub>2</sub>SO<sub>4</sub> + H<sub>2</sub>O", "extra": ["H<sub>3</sub>PO<sub>4</sub> + MnO<sub>2</sub> + K<sub>2</sub>SO<sub>4</sub> + H<sub>2</sub>O", "P + MnSO<sub>4</sub> + K<sub>2</sub>SO<sub>4</sub> + H<sub>2</sub>O"]},
+   {"topic": "Reducing agents: nitrogen(−3) compounds and phosphorus(−3, 0, +3) species", "front": "P + Br<sub>2</sub> + H<sub>2</sub>O <span class=\"arrow-wrap\"><span class=\"arrow-label\"></span><span class=\"arrow-symbol\">→</span></span>", "correct": "H<sub>3</sub>PO<sub>4</sub> + HBr", "incorrect": "H<sub>3</sub>PO<sub>3</sub> + HBr", "extra": ["PBr<sub>3</sub> + H<sub>2</sub>O", "H<sub>3</sub>PO<sub>4</sub> + HBrO"]},
+   {"topic": "Reducing agents: nitrogen(−3) compounds and phosphorus(−3, 0, +3) species", "front": "NH<sub>3</sub> + Na<sub>2</sub>O<sub>2</sub> <span class=\"arrow-wrap\"><span class=\"arrow-label\">t°</span><span class=\"arrow-symbol\">→</span></span>", "correct": "N<sub>2</sub> + NaOH", "incorrect": "NO + NaOH", "extra": ["NaNO<sub>2</sub> + H<sub>2</sub>O", "N<sub>2</sub> + Na<sub>2</sub>O + H<sub>2</sub>"]},
+   {"topic": "Dual redox behaviour: H₂O₂", "front": "H<sub>2</sub>O<sub>2</sub> + AgNO<sub>3</sub> + KOH <span class=\"arrow-wrap\"><span class=\"arrow-label\"></span><span class=\"arrow-symbol\">→</span></span>", "correct": "Ag + O<sub>2</sub> + KNO<sub>3</sub> + H<sub>2</sub>O", "incorrect": "Ag<sub>2</sub>O + O<sub>2</sub> + KNO<sub>3</sub> + H<sub>2</sub>O", "extra": ["Ag + KNO<sub>3</sub> + H<sub>2</sub>O", "AgOH + O<sub>2</sub> + KNO<sub>3</sub>"]},
+   {"topic": "Dual redox behaviour: H₂O₂", "front": "H<sub>2</sub>O<sub>2</sub> + NH<sub>3</sub> <span class=\"arrow-wrap\"><span class=\"arrow-label\"></span><span class=\"arrow-symbol\">→</span></span>", "correct": "N<sub>2</sub> + H<sub>2</sub>O", "incorrect": "NO + H<sub>2</sub>O", "extra": ["HNO<sub>3</sub> + H<sub>2</sub>O", "N<sub>2</sub>H<sub>4</sub> + H<sub>2</sub>O"]},
+   {"topic": "Dual redox behaviour: H₂O₂", "front": "H<sub>2</sub>O<sub>2</sub> + PbS <span class=\"arrow-wrap\"><span class=\"arrow-label\"></span><span class=\"arrow-symbol\">→</span></span>", "correct": "PbSO<sub>4</sub> + H<sub>2</sub>O", "incorrect": "PbSO<sub>3</sub> + H<sub>2</sub>O", "extra": ["PbO + S + H<sub>2</sub>O", "Pb(OH)<sub>2</sub> + SO<sub>2</sub>"]},
+   {"topic": "Dual redox behaviour: H₂O₂", "front": "H<sub>2</sub>O<sub>2</sub> + KMnO<sub>4</sub> + H<sub>2</sub>SO<sub>4</sub> <span class=\"arrow-wrap\"><span class=\"arrow-label\"></span><span class=\"arrow-symbol\">→</span></span>", "correct": "O<sub>2</sub> + MnSO<sub>4</sub> + K<sub>2</sub>SO<sub>4</sub> + H<sub>2</sub>O", "incorrect": "O<sub>2</sub> + MnO<sub>2</sub> + K<sub>2</sub>SO<sub>4</sub> + H<sub>2</sub>O", "extra": ["H<sub>2</sub>O + K<sub>2</sub>MnO<sub>4</sub> + H<sub>2</sub>SO<sub>4</sub>", "O<sub>3</sub> + MnSO<sub>4</sub> + K<sub>2</sub>SO<sub>4</sub> + H<sub>2</sub>O"]},
+   {"topic": "Dual redox behaviour: SO₂ and sulfites (S⁺⁴)", "front": "SO<sub>2</sub> + HNO<sub>3</sub> (conc.) <span class=\\\"arrow-wrap\\\"><span class=\\\"arrow-label\\\"></span><span class=\\\"arrow-symbol\\\">→</span></span>", "correct": "H<sub>2</sub>SO<sub>4</sub> + NO<sub>2</sub>", "incorrect": "H<sub>2</sub>SO<sub>4</sub> + NO", "extra": ["SO<sub>3</sub> + NO<sub>2</sub> + H<sub>2</sub>O", "H<sub>2</sub>SO<sub>3</sub> + NO<sub>2</sub>"]},
+   {"topic": "Dual redox behaviour: SO₂ and sulfites (S⁺⁴)", "front": "K<sub>2</sub>SO<sub>3</sub> + K<sub>2</sub>Cr<sub>2</sub>O<sub>7</sub> + H<sub>2</sub>SO<sub>4</sub> <span class=\"arrow-wrap\"><span class=\"arrow-label\"></span><span class=\"arrow-symbol\">→</span></span>", "correct": "K<sub>2</sub>SO<sub>4</sub> + Cr<sub>2</sub>(SO<sub>4</sub>)<sub>3</sub> + H<sub>2</sub>O", "incorrect": "K<sub>2</sub>SO<sub>4</sub> + CrSO<sub>4</sub> + H<sub>2</sub>O", "extra": ["K<sub>2</sub>S + Cr<sub>2</sub>(SO<sub>4</sub>)<sub>3</sub> + H<sub>2</sub>O", "K<sub>2</sub>SO<sub>4</sub> + Cr(OH)<sub>3</sub>"]},
+   {"topic": "Dual redox behaviour: SO₂ and sulfites (S⁺⁴)", "front": "Na<sub>2</sub>SO<sub>3</sub> + Zn + HCl <span class=\"arrow-wrap\"><span class=\"arrow-label\"></span><span class=\"arrow-symbol\">→</span></span>", "correct": "H<sub>2</sub>S + NaCl + ZnCl<sub>2</sub> + H<sub>2</sub>O", "incorrect": "S + NaCl + ZnCl<sub>2</sub> + H<sub>2</sub>O", "extra": ["SO<sub>2</sub> + NaCl + ZnCl<sub>2</sub> + H<sub>2</sub>", "Na<sub>2</sub>S + ZnCl<sub>2</sub> + H<sub>2</sub>O"]},
+   {"topic": "Dual redox behaviour: SO₂ and sulfites (S⁺⁴)", "front": "SO<sub>2</sub> + H<sub>2</sub>S <span class=\"arrow-wrap\"><span class=\"arrow-label\"></span><span class=\"arrow-symbol\">→</span></span>", "correct": "S + H<sub>2</sub>O", "incorrect": "H<sub>2</sub>SO<sub>4</sub>", "extra": ["SO<sub>3</sub> + H<sub>2</sub>", "H<sub>2</sub>SO<sub>3</sub> + S"]},
+   {"topic": "Dual redox behaviour: SO₂ and sulfites (S⁺⁴)", "front": "SO<sub>2</sub> + Br<sub>2</sub> + H<sub>2</sub>O <span class=\"arrow-wrap\"><span class=\"arrow-label\"></span><span class=\"arrow-symbol\">→</span></span>", "correct": "H<sub>2</sub>SO<sub>4</sub> + HBr", "incorrect": "H<sub>2</sub>SO<sub>3</sub> + HBrO", "extra": ["S + HBr + O<sub>2</sub>", "H<sub>2</sub>SO<sub>4</sub> + Br<sub>2</sub>O"]},
+   {"topic": "Dual redox behaviour: nitrites (N⁺³)", "front": "KNO<sub>2</sub> + H<sub>2</sub>O<sub>2</sub> <span class=\"arrow-wrap\"><span class=\"arrow-label\"></span><span class=\"arrow-symbol\">→</span></span>", "correct": "KNO<sub>3</sub> + H<sub>2</sub>O", "incorrect": "KNO<sub>3</sub> + O<sub>2</sub> + H<sub>2</sub>O", "extra": ["NO + KOH + O<sub>2</sub>", "KNO<sub>2</sub> + O<sub>2</sub> + H<sub>2</sub>"]},
+   {"topic": "Dual redox behaviour: nitrites (N⁺³)", "front": "KNO<sub>2</sub> + K<sub>2</sub>S + H<sub>2</sub>SO<sub>4</sub> <span class=\"arrow-wrap\"><span class=\"arrow-label\"></span><span class=\"arrow-symbol\">→</span></span>", "correct": "NO + S + K<sub>2</sub>SO<sub>4</sub> + H<sub>2</sub>O", "incorrect": "NO<sub>2</sub> + S + K<sub>2</sub>SO<sub>4</sub> + H<sub>2</sub>O", "extra": ["N<sub>2</sub> + K<sub>2</sub>SO<sub>4</sub> + H<sub>2</sub>O", "NO + SO<sub>2</sub> + K<sub>2</sub>SO<sub>4</sub> + H<sub>2</sub>O"]},
+   {"topic": "Dual redox behaviour: nitrites (N⁺³)", "front": "NaNO<sub>2</sub> + KMnO<sub>4</sub> + H<sub>2</sub>SO<sub>4</sub> <span class=\"arrow-wrap\"><span class=\"arrow-label\"></span><span class=\"arrow-symbol\">→</span></span>", "correct": "NaNO<sub>3</sub> + MnSO<sub>4</sub> + K<sub>2</sub>SO<sub>4</sub> + H<sub>2</sub>O", "incorrect": "NO + MnSO<sub>4</sub> + K<sub>2</sub>SO<sub>4</sub> + H<sub>2</sub>O", "extra": ["NaNO<sub>3</sub> + MnO<sub>2</sub> + K<sub>2</sub>SO<sub>4</sub> + H<sub>2</sub>O", "N<sub>2</sub> + MnSO<sub>4</sub> + K<sub>2</sub>SO<sub>4</sub> + H<sub>2</sub>O"]},
+   {"topic": "Dual redox behaviour: nitrites (N⁺³)", "front": "HNO<sub>2</sub> + HI <span class=\"arrow-wrap\"><span class=\"arrow-label\"></span><span class=\"arrow-symbol\">→</span></span>", "correct": "NO + I<sub>2</sub> + H<sub>2</sub>O", "incorrect": "NO<sub>2</sub> + I<sub>2</sub> + H<sub>2</sub>O", "extra": ["N<sub>2</sub> + HIO<sub>3</sub> + H<sub>2</sub>O", "NH<sub>3</sub> + I<sub>2</sub> + H<sub>2</sub>O"]},
+   {"topic": "Dual redox behaviour: nitrites (N⁺³)", "front": "KNO<sub>2</sub> + KI + H<sub>2</sub>SO<sub>4</sub> <span class=\"arrow-wrap\"><span class=\"arrow-label\"></span><span class=\"arrow-symbol\">→</span></span>", "correct": "NO + I<sub>2</sub> + K<sub>2</sub>SO<sub>4</sub> + H<sub>2</sub>O", "incorrect": "NO<sub>2</sub> + I<sub>2</sub> + K<sub>2</sub>SO<sub>4</sub> + H<sub>2</sub>O", "extra": ["N<sub>2</sub> + KIO<sub>3</sub> + H<sub>2</sub>O", "KNO<sub>3</sub> + HI + K<sub>2</sub>SO<sub>4</sub>"]},
+   {"topic": "Disproportionation reactions in alkaline media", "front": "Cl<sub>2</sub> + KOH (cold solution) <span class=\"arrow-wrap\"><span class=\"arrow-label\"></span><span class=\"arrow-symbol\">→</span></span>", "correct": "KCl + KClO + H<sub>2</sub>O", "incorrect": "KCl + KClO<sub>3</sub> + H<sub>2</sub>O", "extra": ["KClO + H<sub>2</sub>O", "KCl + O<sub>2</sub> + H<sub>2</sub>O"]},
+   {"topic": "Disproportionation reactions in alkaline media", "front": "Cl<sub>2</sub> + KOH <span class=\"arrow-wrap\"><span class=\"arrow-label\">t°</span><span class=\"arrow-symbol\">→</span></span>", "correct": "KCl + KClO<sub>3</sub> + H<sub>2</sub>O", "incorrect": "KCl + KClO + H<sub>2</sub>O", "extra": ["KClO<sub>4</sub> + KCl + H<sub>2</sub>O", "KClO<sub>3</sub> + H<sub>2</sub>"]},
+   {"topic": "Disproportionation reactions in alkaline media", "front": "Br<sub>2</sub> + KOH <span class=\"arrow-wrap\"><span class=\"arrow-label\">t°</span><span class=\"arrow-symbol\">→</span></span>", "correct": "KBr + KBrO<sub>3</sub> + H<sub>2</sub>O", "incorrect": "KBr + KBrO + H<sub>2</sub>O", "extra": ["KBrO<sub>4</sub> + KBr + H<sub>2</sub>O", "KBr + O<sub>2</sub> + H<sub>2</sub>O"]},
+   {"topic": "Disproportionation reactions in alkaline media", "front": "I<sub>2</sub> + KOH <span class=\"arrow-wrap long\"><span class=\"arrow-label\">t° or cold</span><span class=\"arrow-symbol\">→</span></span>", "correct": "KI + KIO<sub>3</sub> + H<sub>2</sub>O", "incorrect": "KI + KIO + H<sub>2</sub>O", "extra": ["KIO<sub>4</sub> + KI + H<sub>2</sub>O", "KI + O<sub>2</sub> + H<sub>2</sub>O"]},
+   {"topic": "Disproportionation reactions in alkaline media", "front": "S + KOH <span class=\"arrow-wrap\"><span class=\"arrow-label\">t°</span><span class=\"arrow-symbol\">→</span></span>", "correct": "K<sub>2</sub>S + K<sub>2</sub>SO<sub>3</sub> + H<sub>2</sub>O", "incorrect": "K<sub>2</sub>S + K<sub>2</sub>SO<sub>4</sub> + H<sub>2</sub>O", "extra": ["K<sub>2</sub>SO<sub>3</sub> + H<sub>2</sub>", "K<sub>2</sub>S + O<sub>2</sub> + H<sub>2</sub>O"]},
+   {"topic": "Disproportionation reactions in alkaline media", "front": "P + KOH + H<sub>2</sub>O <span class=\"arrow-wrap\"><span class=\"arrow-label\">t°</span><span class=\"arrow-symbol\">→</span></span>", "correct": "PH<sub>3</sub> + KH<sub>2</sub>PO<sub>2</sub>", "incorrect": "P<sub>2</sub>O<sub>5</sub> + KH<sub>2</sub>PO<sub>4</sub>", "extra": ["K<sub>3</sub>P + KH<sub>2</sub>PO<sub>4</sub>", "PH<sub>3</sub> + K<sub>3</sub>PO<sub>4</sub>"]}
+];
+
+const LETTERS = ["A","B","C","D","E","F"];
+const CHECK_SVG = '<svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>';
+
+function shuffle(arr){
+  for(let i=arr.length-1;i>0;i--){
+    const j = Math.floor(Math.random()*(i+1));
+    [arr[i],arr[j]] = [arr[j],arr[i]];
+  }
+  return arr;
+}
+
+
+function buildBlocks(indices){
+  const blocks = [];
+  for(let i=0;i<indices.length;i+=4){
+    const group = indices.slice(i, i+4);
+    const options = [];
+    const correctOptionIndexForSlot = [];
+    group.forEach(idx => {
+      const right = REACTIONS[idx].correct;
+      const wrong = REACTIONS[idx].wrong;
+      const pair = shuffle([right, wrong, ...REACTIONS[idx].extra]);
+      options.push(pair);
+      correctOptionIndexForSlot.push(pair.indexOf(right));
+    });
+    blocks.push({ reactionIdxs: group, options, correctOptionIndexForSlot });
+  }
+  return blocks;
+}
+
+let blocks = [];
+let blockPos = 0;
+let assignments = [];
+let activeSlot = null;
+let revealed = false;
+let answers = new Array(REACTIONS.length).fill(null);
+let score = 0;
+let startTime = null;
+let studentName = '';
+const ATTEMPTS_KEY = 'rx_ovr1_attempts';
+function loadAttempts(){ try{ const a = JSON.parse(localStorage.getItem(ATTEMPTS_KEY) || '[]'); return Array.isArray(a) ? a : []; }catch(e){ return []; } }
+function saveAttempts(){ try{ localStorage.setItem(ATTEMPTS_KEY, JSON.stringify(attemptHistory.slice(-50))); }catch(e){} }
+let attemptHistory = loadAttempts();
+let reviewMode = false;
+let firstAttemptScore = null;
+let firstAttemptTotal = 0;
+let mistakesTotalCount = 0;
+let wrongGroups = [];
+const GSIZE = 4;
+const TOTAL_CARDS = Math.ceil(REACTIONS.length / GSIZE);
+function groupsOk(){
+  const r = [];
+  for(let g=0; g<TOTAL_CARDS; g++){
+    let ok = true;
+    for(let i=g*GSIZE; i<Math.min(REACTIONS.length,(g+1)*GSIZE); i++){ if(!(answers[i] && answers[i].isCorrect)) ok = false; }
+    r.push(ok);
+  }
+  return r;
+}
+function resetHighlights(){
+  document.querySelectorAll('#rxnList .rxn-row, #rxnList .opt').forEach(el => {'assigned','active','locked','chosen','reveal-correct','reveal-wrong','reveal-good','reveal-bad','reveal-unused','used-somewhere');
+    el.removeAttribute('style');
+  });
+  rxnList.querySelectorAll('.rxn-correct-note').forEach(n => n.remove());
+  if(document.activeElement && document.activeElement.blur) document.activeElement.blur();
+  revealed = false; assignments = []; activeSlot = null;
+}
+
+const qNum = document.getElementById('qNum');'qTopic');'qHint');'rxnList');
+const optionsList = document.getElementById('optionsList');'prevBtn');'nextBtn');'selectCount');'progressFill');'quizCard');'finalCard');'startCard');'studentName');'startBtn');'0') + ':' + String(s).padStart(2,'0');
+}
+
+startBtn.addEventListener('click', () => {
+  studentName = studentNameInput.value.trim();
+  startTime = Date.now();
+  startCard.style.display = 'none';
+  quizCard.style.display = 'block';
+  blocks = buildBlocks(REACTIONS.map((_,i)=>i));
+  blockPos = 0;
+  renderBlock();
+});
+studentNameInput.addEventListener('keydown', (e) => { if(e.key === 'Enter') startBtn.click(); });
+
+
+function renderBlock(){
+  resetHighlights();
+  const block = blocks[blockPos];
+  assignments = new Array(block.reactionIdxs.length).fill(null);
+  activeSlot = null;
+  revealed = false;
+
+  if(reviewMode){
+    qNum.textContent = 'Errors: card' + (blockPos+1) + ' / ' + blocks.length;
+  } else {
+    qNum.textContent = 'Card' + (blockPos+1) + ' / ' + blocks.length;
+  }
+  const topics = [...new Set(block.reactionIdxs.map(idx => REACTIONS[idx].topic))];
+  qTopic.textContent = topics.length === 1 ? topics[0] : 'Redox reactions in inorganic chemistry';
+  qHint.style.display = 'block';
+  qHint.textContent = 'For each reaction, select the correct products from the four options given.';
+
+  rxnList.innerHTML = '';'div');
+    row.className = 'rxn-row';
+    row.innerHTML = '<span class="rxn-num">'+(j+1)+'</span><span class="rxn-eq">'+REACTIONS[idx].front+'</span><span class="rxn-answer">?</span><div class="rxn-opts"></div>';'.rxn-opts');'div');
+      div.className = 'opt';
+      div.innerHTML = '<span class="letter">'+LETTERS[i]+'</span><span class="label">'+optText+'</span><span class="status-icon"></span>';'click', () => handleOptionClick(j, i));
+      optBox.appendChild(div);
+    });
+    rxnList.appendChild(row);
+  });
+
+  updateVisuals();
+  updateControls();
+  updateProgress();
+}
+
+function handleOptionClick(j, i){
+  if(revealed) return;
+  assignments[j] = i;
+  updateVisuals();
+  updateControls();
+}
+
+function updateVisuals(){
+  const block = blocks[blockPos];
+  const rows = rxnList.querySelectorAll('.rxn-row');'.rxn-answer');'locked', revealed);'assigned', assignments[j] !== null);
+    row.classList.remove('reveal-correct','reveal-wrong');
+    answerSpan.textContent = assignments[j] !== null ? LETTERS[assignments[j]] : '?';
+    const oldNote = row.querySelector('.rxn-correct-note');
+    if(oldNote) oldNote.remove();
+    row.querySelectorAll('.opt').forEach((el, i) => {
+      const icon = el.querySelector('.status-icon');
+      icon.innerHTML = '';
+      el.classList.remove('reveal-good','reveal-unused','reveal-bad','chosen','locked');
+      el.classList.toggle('chosen', assignments[j] === i);
+      if(revealed){
+        el.classList.add('locked');
+      }
+    });
+  });
+}
+
+function updateControls(){
+  const block = blocks[blockPos];
+  const allAssigned = assignments.every(a => a !== null);
+  if(revealed){
+    selectCount.textContent = 'Answer submitted';
+    nextBtn.disabled = false;
+    if(blockPos === blocks.length - 1){
+      nextBtn.textContent = reviewMode ? 'Submit →' : 'Submit →';
+    } else {
+      nextBtn.textContent = 'Submit →';
+    }
+  } else {
+    const doneCount = assignments.filter(a => a !== null).length;
+    selectCount.textContent = doneCount + ' / ' + block.reactionIdxs.length + 'selected';
+    nextBtn.disabled = !allAssigned;
+    nextBtn.textContent = 'Submit →';
+  }
+  prevBtn.disabled = blockPos === 0;
+}
+
+function updateProgress(){
+  const pct = Math.max(2, Math.round((blockPos / blocks.length) * 100));
+  progressFill.style.width = pct + '%';
+}
+
+function recomputeScore(){
+  score = groupsOk().filter(Boolean).length;
+}
+
+nextBtn.addEventListener('click', () => {
+  const block = blocks[blockPos];
+  if(!revealed){
+    revealed = true;
+    block.reactionIdxs.forEach((idx, j) => {
+      const isCorrect = assignments[j] === block.correctOptionIndexForSlot[j];
+      answers[idx] = { isCorrect, chosen: block.options[j][assignments[j]], opts: block.options[j].slice() };
+    });
+    recomputeScore();
+  }
+  if(blockPos === blocks.length - 1){
+    if(reviewMode){ finishReview(); } else { showFinal(); }
+  } else {
+    blockPos++;
+    resetHighlights();
+    renderBlock();
+  }
+});
+
+prevBtn.addEventListener('click', () => {
+  if(blockPos > 0){
+    blockPos--;
+    renderBlock();
+  }
+});
+
+function showFinal(){
+  quizCard.style.display = 'none';
+  finalCard.style.display = 'block';
+  progressFill.style.width = '100%';'ringSingle').style.display = 'flex';'ringsDual').style.display = 'none';
+  const pct = Math.round((score / TOTAL_CARDS) * 100);
+  document.getElementById('finalPct').textContent = pct + '%';'ring').style.setProperty('--pct', pct);'finalResultScore').textContent = score;'finalResultTotal').textContent = TOTAL_CARDS;
+  document.getElementById('finalResultPct').textContent = pct;
+  const elapsedMs = startTime ? (Date.now() - startTime) : 0;
+  document.getElementById('finalTimeVal').textContent = formatDuration(elapsedMs);'finalStudent');'finalStudentName').textContent = studentName;
+    finalStudent.style.display = 'block';
+  } else {
+    finalStudent.style.display = 'none';
+  }
+  let title = 'Test completed';'finalTitle').textContent = title;
+  document.getElementById('finalSub').innerHTML = 'Your answer is correct <span id="finalScore">' + score + '</span> out of' + TOTAL_CARDS + 'tasks';
+
+  const mistakesCount = TOTAL_CARDS - score;
+  attemptHistory.push({
+    number: attemptHistory.length + 1,
+    name: studentName,
+    score: score,
+    total: TOTAL_CARDS,
+    pct: pct,
+    time: formatDuration(elapsedMs),
+    mistakes: mistakesCount
+  });
+  saveAttempts();
+  renderAttempts();
+  updateMistakesLink();
+}
+
+function updateMistakesLink(){
+  const mistakesLink = document.getElementById('mistakesLink');
+  const mistakesCount = groupsOk().filter(x => !x).length;
+  if(mistakesCount > 0){
+    document.getElementById('mistakesCount').textContent = mistakesCount;
+    mistakesLink.style.display = 'block';
+  } else {
+    mistakesLink.style.display = 'none';
+  }
+}
+
+function renderAttempts(){
+  const block = document.getElementById('attemptsBlock');'attemptsList');
+  if(attemptHistory.length === 0){ block.style.display = 'none'; return; }
+  block.style.display = 'block';
+  list.innerHTML = attemptHistory.map(a =>
+    '<div class="attempt-row"><span class="attempt-num">Attempt No.'+a.number+'</span>'+
+    '<span>'+(a.name ? a.name + ' · ' : '')+'correct'+a.score+'out of'+a.total+' ('+a.pct+'%)'+' · '+a.time+'</span></div>'
+  ).join('');'mistakesBtn').addEventListener('click', () => {
+  const wrongIndices = [];
+  answers.forEach((a, idx) => { if(a && !a.isCorrect) wrongIndices.push(idx); });
+  if(wrongIndices.length === 0) return;
+  firstAttemptScore = score;
+  firstAttemptTotal = TOTAL_CARDS;
+  wrongGroups = []; groupsOk().forEach((ok,g) => { if(!ok) wrongGroups.push(g); });
+  mistakesTotalCount = wrongGroups.length;
+  wrongIndices.forEach(idx => { answers[idx] = null; });
+  blocks = buildBlocks(wrongIndices);
+  blockPos = 0;
+  reviewMode = true;
+  finalCard.style.display = 'none';
+  quizCard.style.display = 'block';
+  renderBlock();
+});
+
+function finishReview(){
+  reviewMode = false;
+  recomputeScore();
+  quizCard.style.display = 'none';
+  finalCard.style.display = 'block';
+
+  const pct1 = firstAttemptTotal ? Math.round((firstAttemptScore / firstAttemptTotal) * 100) : 0;
+  const okNow = groupsOk();
+  let nowCorrect = 0;
+  wrongGroups.forEach(g => { if(okNow[g]) nowCorrect++; });
+  const pct2 = mistakesTotalCount ? Math.round((nowCorrect / mistakesTotalCount) * 100) : 0;
+
+  document.getElementById('ringSingle').style.display = 'none';'ringsDual').style.display = 'flex';'finalPct1').textContent = pct1 + '%';'ring1').style.setProperty('--pct', pct1);'finalPct2').textContent = pct2 + '%';'ring2').style.setProperty('--pct', pct2);'finalTitle').textContent = 'Error review complete';'finalSub').textContent = 'Corrected' + nowCorrect + 'out of' + mistakesTotalCount + 'errors';
+
+  const pctOverall = Math.round((score / TOTAL_CARDS) * 100);
+  document.getElementById('finalResultScore').textContent = score;'finalResultPct').textContent = pctOverall;
+  updateMistakesLink();
+}
+
+document.getElementById('restartBtn').addEventListener('click', () => {
+  answers = new Array(REACTIONS.length).fill(null);
+  score = 0;
+  startTime = null;
+  reviewMode = false;
+  blockPos = 0;
+  firstAttemptScore = null;
+  firstAttemptTotal = 0;
+  mistakesTotalCount = 0;
+  wrongGroups = [];
+  document.getElementById('ringSingle').style.display = 'flex';'ringsDual').style.display = 'none';
+  studentNameInput.value = studentName;
+  startCard.style.display = 'block';
+  quizCard.style.display = 'none';
+  finalCard.style.display = 'none';
+});</script>
+</div>
+<script id="reactiff-protect-js">
+(function(){
+  var URL_='https://t.me/reactifff';
+  function isField(t){return t&&(t.tagName==='INPUT'||t.tagName==='TEXTAREA');}
+  function stop(e){if(isField(e.target))return;e.preventDefault();e.stopPropagation();return false;}
+  ['contextmenu','selectstart','dragstart','copy','cut'].forEach(function(n){
+    document.addEventListener(n,function(e){
+      if((n==='copy'||n==='cut')&&e.clipboardData){try{var st='';try{st=String(document.getSelection()||'');}catch(q){}e.clipboardData.setData('text/plain',(st?st+'\n\n':'')+'Source: Dr Osman (https://telegram/reactiff) © 2026');}catch(_){}}
+      return stop(e);
+    },true);
+  });
+  document.addEventListener('keydown',function(e){
+    var k=(e.key||'').toLowerCase(), c=e.ctrlKey||e.metaKey;
+    var f=isField(e.target);
+    if(e.key==='F12'||e.key==='Print Screen'){e.preventDefault();return;}
+    if(c&&e.shiftKey&&['i','j','c','k'].indexOf(k)>-1){e.preventDefault();return;}
+    if(c&&['u','s','p'].indexOf(k)>-1){e.preventDefault();return;}
+    if(c&&['c','x','a'].indexOf(k)>-1&&!f){e.preventDefault();return;}
+  },true);
+  function clearSel(){var s=window.getSelection&&window.getSelection();if(s&&s.rangeCount&&!isField(document.activeElement))s.removeAllRanges();}
+  document.addEventListener('selectionchange',clearSel);
+  function mount(){
+    var m='reactiff-protect';
+    if(!document.getElementById(m+'-wm')){var w=document.createElement('div');w.id=m+'-wm';w.setAttribute('aria-hidden','true');document.body.appendChild(w);}
+    
+  }
+  function start(){
+    mount();
+   
+    new MutationObserver(mount).observe(document.body,{childList:true});
+  }
+  if(document.body)start();else document.addEventListener('DOMContentLoaded',start);
+})();</script>
+<nav aria-label="Navigation through tasks" class="task-pagination">
+<a class="nav-btn" href="/trenazhery/nazvaniya-protsessov-v-organicheskoy-khimii">← Names of Processes in Organic Chemistry</a>
+<a class="nav-btn topic-btn" href="/trenazhery">All tests: Chemistry Practice Exercises</a>
+<a class="nav-btn" href="/trenazhery/h2so4-khimicheskie-svoystva">H₂SO₄ — chemical properties →</a>
+</nav>
+</main>
+<script src="/assets/js/test-runtime.js?v=2"></script>
+<footer class="rx-footer"><div class="rx-fcols"><div><h4>Sections</h4><a href="/">Home</a><a href="/ege">Exam Practice</a><a href="/organika">Organic Chemistry</a><a href="/trenazhery">Practice Quizzes</a><a href="/itogovye-raboty">Final Tests</a></div><div><h4>Reference Materials</h4><a href="/tablitsa-rastvorimosti">Solubility table</a><a href="/periodicheskaya-sistema">Periodic Table</a><a href="/kalkulyator">Calculator</a></div><div><h4>Chemistry Tutor</h4><a href="/repetitor-oge-khimiya">IGCSE Chemistry</a><a href="/repetitor-ege-khimiya">A-Level &amp; AP Chemistry</a><a href="/khimiya-dlya-studentov">University &amp; Pre-Med Chemistry</a><a href="/igcse-chemistry">IGCSE Chemistry</a></div><div><h4>Contact</h4><a href="https://t.me/reactifff" rel="noopener" target="_blank">t.me/reactifff</a></div></div></footer>
+<div class="rx-legal" style="box-sizing:border-box;width:100%;max-width:820px;margin:24px auto 0;padding:14px 16px 20px;font:400 12px/1.55 system-ui,sans-serif;letter-spacing:normal;text-transform:none;text-align:center;color:#7c8794;position:relative;z-index:1"><p style="margin:0 0 6px;font:inherit;color:inherit;text-align:center">© 2026 REACTIFFF (reactifff.com). Course structure and problem sets by Dr. Osman Ablialimov &amp; Irina Proshina. All rights reserved.</p><p style="margin:0;font:inherit;text-align:center"><a href="/privacy" style="color:inherit;text-decoration:underline">Privacy Policy</a></p></div>
+</body>
+</html>

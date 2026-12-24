@@ -1,0 +1,837 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Trainer "Redox Reactions (Inorganic)" — 100 reactions | reactifff.com</title>
+<style>
+    :root {
+      --bg: #f4f7fb;
+      --surface: #ffffff;
+      --surface-alt: #f0f4fa;
+      --primary: #2563eb;
+      --primary-hover: #1d4ed8;
+      --primary-light: #dbeafe;
+      --text: #1e293b;
+      --text-muted: #64748b;
+      --border: #e2e8f0;
+      --success: #16a34a;
+      --success-bg: #dcfce7;
+      --danger: #dc2626;
+      --danger-bg: #fee2e2;
+      --warning: #d97706;
+      --warning-bg: #fef3c7;
+      --radius: 14px;
+      --shadow: 0 4px 20px rgba(15, 23, 42, 0.06);
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.5;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+    }
+    header {
+      background: var(--surface);
+      border-bottom: 1px solid var(--border);
+      padding: 14px 20px;
+      position: sticky;
+      top: 0;
+      z-index: 50;
+      box-shadow: 0 1px 4px rgba(0,0,0,0.03);
+    }
+    .header-inner {
+      max-width: 1000px;
+      margin: 0 auto;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      text-decoration: none;
+      color: var(--text);
+      font-weight: 700;
+      font-size: 1.05rem;
+    }
+    .brand-badge {
+      background: var(--primary);
+      color: #fff;
+      padding: 4px 10px;
+      border-radius: 8px;
+      font-size: 0.85rem;
+      letter-spacing: 0.02em;
+    }
+    .tools-bar {
+      display: flex;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+    .btn-tool {
+      background: var(--surface-alt);
+      border: 1px solid var(--border);
+      color: var(--text);
+      padding: 6px 12px;
+      border-radius: 8px;
+      font-size: 0.85rem;
+      font-weight: 500;
+      cursor: pointer;
+      transition: all 0.15s;
+    }
+    .btn-tool:hover {
+      background: var(--primary-light);
+      border-color: var(--primary);
+      color: var(--primary);
+    }
+    main {
+      max-width: 1000px;
+      width: 100%;
+      margin: 28px auto;
+      padding: 0 20px;
+      flex: 1;
+    }
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 28px;
+      box-shadow: var(--shadow);
+      margin-bottom: 20px;
+    }
+    h1 {
+      font-size: 1.65rem;
+      margin-bottom: 8px;
+      color: #0f172a;
+    }
+    .subtitle {
+      color: var(--text-muted);
+      margin-bottom: 24px;
+      font-size: 0.98rem;
+    }
+    .tests-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(175px, 1fr));
+      gap: 12px;
+      margin-bottom: 24px;
+    }
+    .test-btn {
+      background: var(--surface-alt);
+      border: 2px solid var(--border);
+      border-radius: 12px;
+      padding: 14px 12px;
+      text-align: left;
+      cursor: pointer;
+      transition: all 0.15s;
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+    }
+    .test-btn:hover {
+      border-color: var(--primary);
+      background: var(--primary-light);
+    }
+    .test-btn.active {
+      border-color: var(--primary);
+      background: var(--primary);
+      color: #fff;
+    }
+    .test-btn.active .test-range,
+    .test-btn.active .test-best {
+      color: rgba(255,255,255,0.88);
+    }
+    .test-title { font-weight: 700; font-size: 1rem; }
+    .test-range { font-size: 0.82rem; color: var(--text-muted); }
+    .test-best { font-size: 0.78rem; color: var(--success); font-weight: 600; margin-top: 2px; }
+    .form-row {
+      display: flex;
+      gap: 12px;
+      flex-wrap: wrap;
+      align-items: flex-end;
+      margin-bottom: 16px;
+    }
+    .field {
+      flex: 1;
+      min-width: 220px;
+    }
+    .field label {
+      display: block;
+      font-size: 0.88rem;
+      font-weight: 600;
+      margin-bottom: 6px;
+    }
+    .field input {
+      width: 100%;
+      padding: 11px 14px;
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      font-size: 1rem;
+      outline: none;
+    }
+    .field input:focus {
+      border-color: var(--primary);
+      box-shadow: 0 0 0 3px var(--primary-light);
+    }
+    .btn-primary {
+      background: var(--primary);
+      color: #fff;
+      border: none;
+      padding: 12px 24px;
+      border-radius: 10px;
+      font-size: 1rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: background 0.15s;
+    }
+    .btn-primary:hover { background: var(--primary-hover); }
+    .btn-secondary {
+      background: var(--surface-alt);
+      color: var(--text);
+      border: 1px solid var(--border);
+      padding: 10px 18px;
+      border-radius: 10px;
+      font-size: 0.95rem;
+      font-weight: 600;
+      cursor: pointer;
+    }
+    .btn-secondary:hover { background: #e2e8f0; }
+    .btn-warning {
+      background: var(--warning);
+      color: #fff;
+      border: none;
+      padding: 12px 22px;
+      border-radius: 10px;
+      font-size: 0.98rem;
+      font-weight: 600;
+      cursor: pointer;
+    }
+    .btn-warning:hover { background: #b45309; }
+    .quiz-meta {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 14px;
+      font-size: 0.92rem;
+      color: var(--text-muted);
+      font-weight: 600;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+    .progress-bar {
+      height: 8px;
+      background: var(--surface-alt);
+      border-radius: 99px;
+      overflow: hidden;
+      margin-bottom: 22px;
+    }
+    .progress-fill {
+      height: 100%;
+      background: var(--primary);
+      width: 0%;
+      transition: width 0.25s ease;
+    }
+    .question-box {
+      background: var(--surface-alt);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 20px;
+      margin-bottom: 20px;
+    }
+    .q-badge {
+      display: inline-block;
+      background: var(--primary-light);
+      color: var(--primary);
+      font-weight: 700;
+      font-size: 0.8rem;
+      padding: 3px 10px;
+      border-radius: 99px;
+      margin-bottom: 10px;
+    }
+    .q-equation {
+      font-size: 1.45rem;
+      font-weight: 700;
+      color: #0f172a;
+      margin-bottom: 6px;
+      letter-spacing: 0.01em;
+    }
+    .q-condition {
+      font-size: 0.92rem;
+      color: var(--text-muted);
+    }
+    .options-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 12px;
+      margin-bottom: 20px;
+    }
+    .option-btn {
+      background: var(--surface);
+      border: 2px solid var(--border);
+      border-radius: 12px;
+      padding: 15px 16px;
+      font-size: 1.05rem;
+      font-weight: 600;
+      color: var(--text);
+      text-align: left;
+      cursor: pointer;
+      transition: all 0.15s;
+    }
+    .option-btn:hover:not(:disabled) {
+      border-color: var(--primary);
+      background: var(--primary-light);
+    }
+    .option-btn.correct {
+      border-color: var(--success);
+      background: var(--success-bg);
+      color: #14532d;
+    }
+    .option-btn.wrong {
+      border-color: var(--danger);
+      background: var(--danger-bg);
+      color: #7f1d1d;
+    }
+    .option-btn:disabled { cursor: default; }
+    .feedback-bar {
+      display: none;
+      padding: 12px 16px;
+      border-radius: 10px;
+      font-weight: 600;
+      margin-bottom: 16px;
+    }
+    .feedback-bar.ok { display: block; background: var(--success-bg); color: #166534; }
+    .feedback-bar.err { display: block; background: var(--danger-bg); color: #991b1b; }
+    .stats-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+      gap: 12px;
+      margin: 20px 0;
+    }
+    .stat-box {
+      background: var(--surface-alt);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 16px;
+      text-align: center;
+    }
+    .stat-val { font-size: 1.65rem; font-weight: 800; color: var(--primary); }
+    .stat-label { font-size: 0.85rem; color: var(--text-muted); margin-top: 2px; }
+    .mistakes-list {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+      margin-top: 16px;
+    }
+    .mistake-item {
+      border: 1px solid #fecaca;
+      background: #fff5f5;
+      border-radius: 12px;
+      padding: 14px 16px;
+    }
+    .mistake-item .eq { font-weight: 700; font-size: 1.08rem; margin-bottom: 4px; }
+    .mistake-item .cond { font-size: 0.86rem; color: var(--text-muted); margin-bottom: 6px; }
+    .mistake-item .ans { font-size: 0.94rem; }
+    .ans-ok { color: var(--success); font-weight: 700; }
+    .ans-err { color: var(--danger); font-weight: 600; }
+    .history-table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-top: 12px;
+      font-size: 0.9rem;
+    }
+    .history-table th, .history-table td {
+      padding: 10px 12px;
+      border-bottom: 1px solid var(--border);
+      text-align: left;
+    }
+    .history-table th { background: var(--surface-alt); font-weight: 600; }
+    .hidden { display: none !important; }
+    
+    .modal-backdrop {
+      display: none;
+      position: fixed;
+      inset: 0;
+      background: rgba(15,23,42,0.45);
+      z-index: 100;
+      align-items: center;
+      justify-content: center;
+      padding: 20px;
+    }
+    .modal-backdrop.open { display: flex; }
+    .modal {
+      background: var(--surface);
+      border-radius: var(--radius);
+      max-width: 680px;
+      width: 100%;
+      max-height: 85vh;
+      overflow-y: auto;
+      padding: 24px;
+      box-shadow: 0 20px 50px rgba(0,0,0,0.2);
+    }
+    .modal-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 16px;
+    }
+    .modal-close {
+      background: none;
+      border: none;
+      font-size: 1.5rem;
+      cursor: pointer;
+      color: var(--text-muted);
+    }
+    .calc-display {
+      width: 100%;
+      padding: 12px;
+      font-size: 1.35rem;
+      text-align: right;
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      margin-bottom: 12px;
+      background: var(--surface-alt);
+    }
+    .calc-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 8px;
+    }
+    .calc-grid button {
+      padding: 14px;
+      font-size: 1.1rem;
+      font-weight: 600;
+      border: 1px solid var(--border);
+      background: var(--surface-alt);
+      border-radius: 10px;
+      cursor: pointer;
+    }
+    .calc-grid button:hover { background: var(--primary-light); }
+    footer {
+      text-align: center;
+      padding: 18px;
+      font-size: 0.85rem;
+      color: var(--text-muted);
+      border-top: 1px solid var(--border);
+      background: var(--surface);
+    }
+  </style>
+</head>
+<body>
+<header>
+<div class="header-inner">
+<div class="brand">
+<a class="brand-badge" href="/" title="Back to main REACTIFFF">reactifff.com</a>
+<a href="/trenazhery" style="text-decoration:none; color:inherit;">Trainer "Redox Reactions (Inorganic)"</a>
+</div>
+<div class="tools-bar">
+<a class="btn-tool" href="/" style="text-decoration:none; display:inline-flex; align-items:center;">Home</a>
+<a class="btn-tool" href="/trenazhery" style="text-decoration:none; display:inline-flex; align-items:center;">All trainers</a>
+<button class="btn-tool" onclick="openModal('solubility')">Solubility table</button>
+<button class="btn-tool" onclick="openModal('periodic')">Periodic Table</button>
+<button class="btn-tool" onclick="openModal('calc')">Calculator</button>
+</div>
+</div>
+</header>
+<main>
+
+<section class="card" id="screen-start">
+<h2 style="font-size: 28px; margin: 0 0 4px; text-align: center; color: #000000;">Redox Reactions (Inorganic) — 100 reactions A-Level / AP Chemistry</h2>
+<p class="subtitle">Choose one of 10 options (with 10 unique reactions in each), enter your last name and first name, and select the correct reaction products without coefficients.</p>
+<div class="tests-grid" id="tests-grid"></div>
+<div class="form-row">
+<div class="field">
+<label for="student-name">Student's last name and first name</label>
+<input id="student-name" placeholder="For example: John Smith" type="text"/>
+</div>
+<button class="btn-primary" onclick="startSelectedTest()">Start selected test</button>
+</div>
+<div class="hidden" id="history-block" style="margin-top:24px;">
+<h3 style="margin-bottom:8px;">Attempt history (<span id="history-test-label"></span>)</h3>
+<table class="history-table">
+<thead>
+<tr><th>Date</th><th>Student</th><th>Result</th><th>Time</th><th>Mode</th></tr>
+</thead>
+<tbody id="history-body"></tbody>
+</table>
+</div>
+</section>
+
+<section class="card hidden" id="screen-quiz">
+<div class="quiz-meta">
+<span id="quiz-title">Test 1</span>
+<span id="quiz-progress-text">Question 1 of 10</span>
+<span id="quiz-timer">00:00</span>
+</div>
+<div class="progress-bar"><div class="progress-fill" id="progress-fill"></div></div>
+<div class="question-box">
+<div class="q-badge" id="q-number">Reaction No. 1</div>
+<div class="q-equation" id="q-equation"></div>
+<div class="q-condition" id="q-condition"></div>
+</div>
+<div class="options-grid" id="options-grid"></div>
+<div class="feedback-bar" id="feedback-bar"></div>
+<div style="display:flex; justify-content:space-between; gap:12px; flex-wrap:wrap;">
+<button class="btn-secondary" onclick="goHome()">← Back to test selection</button>
+<button class="btn-primary hidden" id="btn-next" onclick="nextQuestion()">Next reaction →</button>
+</div>
+</section>
+
+<section class="card hidden" id="screen-result">
+<h1 id="result-heading">Test results</h1>
+<p class="subtitle" id="result-subtitle"></p>
+<div class="stats-grid">
+<div class="stat-box">
+<div class="stat-val" id="res-score">0/10</div>
+<div class="stat-label">Correct answers</div>
+</div>
+<div class="stat-box">
+<div class="stat-val" id="res-percent">0%</div>
+<div class="stat-label">Completion percentage</div>
+</div>
+<div class="stat-box">
+<div class="stat-val" id="res-time">00:00</div>
+<div class="stat-label">Time taken</div>
+</div>
+</div>
+<div style="display:flex; gap:12px; flex-wrap:wrap; margin-bottom:20px;">
+<button class="btn-warning hidden" id="btn-rno" onclick="startRNO()">Take the error review</button>
+<button class="btn-primary" onclick="restartTest()">Retake test</button>
+<button class="btn-secondary" onclick="goHome()">Choose another test</button>
+</div>
+<div class="hidden" id="mistakes-section">
+<h3>Error analysis</h3>
+<div class="mistakes-list" id="mistakes-list"></div>
+</div>
+</section>
+</main>
+
+<div class="modal-backdrop" id="modal-backdrop" onclick="if(event.target===this) closeModal()">
+<div class="modal">
+<div class="modal-header">
+<h3 id="modal-title">Reference guide</h3>
+<button class="modal-close" onclick="closeModal()">×</button>
+</div>
+<div id="modal-body"></div>
+</div>
+</div>
+<footer>Trainer "Redox Reactions (Inorganic)" • 10 tests × 10 reactions • reactifff.com</footer>
+<script>
+    const TESTS_DATA = [{"id": 1, "name": "Test 1", "range": "Reactions No. 1–10", "questions": [{"num": 1, "reactants": "KMnO₄ + K₂SO₃ + H₂O", "condition": "neutral medium (water)", "correct": "MnO₂, K₂SO₄, KOH", "options": ["MnO₂, K₂SO₄, KOH", "MnSO₄, K₂SO₄, H₂O", "K₂MnO₄, K₂SO₄, H₂O", "MnO₂, K₂SO₃, KOH"]}, {"num": 2, "reactants": "NaMnO₄ + Na₂SO₃ + H₂SO₄", "condition": "acidic medium (sulfuric acid)", "correct": "MnSO₄, Na₂SO₄, H₂O", "options": ["MnSO₄, Na₂SO₄, H₂O", "MnO₂, Na₂SO₄, NaOH", "Na₂MnO₄, Na₂SO₄, H₂O", "MnSO₄, SO₂, Na₂SO₄, H₂O"]}, {"num": 3, "reactants": "KMnO₄ + K₂SO₃ + KOH", "condition": "alkaline medium (potassium hydroxide)", "correct": "K₂MnO₄, K₂SO₄, H₂O", "options": ["K₂MnO₄, K₂SO₄, H₂O", "MnO₂, K₂SO₄, KOH", "MnSO₄, K₂SO₄, H₂O", "K₂MnO₄, SO₂, H₂O"]}, {"num": 4, "reactants": "KMnO₄ + KNO₂ + H₂O", "condition": "neutral medium (water)", "correct": "MnO₂, KNO₃, KOH", "options": ["MnO₂, KNO₃, KOH", "MnSO₄, KNO₃, H₂O", "K₂MnO₄, KNO₃, H₂O", "MnO₂, NO₂, KOH"]}, {"num": 5, "reactants": "KMnO₄ + NaNO₂ + H₂SO₄", "condition": "acidic medium (sulfuric acid)", "correct": "MnSO₄, NaNO₃, K₂SO₄, H₂O", "options": ["MnSO₄, NaNO₃, K₂SO₄, H₂O", "MnO₂, NaNO₃, KOH", "K₂MnO₄, NaNO₃, K₂SO₄, H₂O", "MnSO₄, NO₂, Na₂SO₄, H₂O"]}, {"num": 6, "reactants": "NaMnO₄ + NaNO₂ + NaOH", "condition": "alkaline medium (sodium hydroxide)", "correct": "Na₂MnO₄, NaNO₃, H₂O", "options": ["Na₂MnO₄, NaNO₃, H₂O", "MnO₂, NaNO₃, NaOH", "MnSO₄, NaNO₃, H₂O", "Na₂MnO₄, NO, H₂O"]}, {"num": 7, "reactants": "KMnO₄ + KI + H₂O", "condition": "neutral medium (water)", "correct": "MnO₂, I₂, KOH", "options": ["MnO₂, I₂, KOH", "MnSO₄, I₂, K₂SO₄, H₂O", "K₂MnO₄, I₂, H₂O", "MnO₂, KIO₃, KOH"]}, {"num": 8, "reactants": "KMnO₄ + KI + H₂SO₄", "condition": "acidic medium (sulfuric acid)", "correct": "MnSO₄, I₂, K₂SO₄, H₂O", "options": ["MnSO₄, I₂, K₂SO₄, H₂O", "MnO₂, I₂, KOH", "K₂MnO₄, I₂, K₂SO₄, H₂O", "MnSO₄, KIO₃, H₂O"]}, {"num": 9, "reactants": "KMnO₄ + NaI + H₂SO₄", "condition": "acidic medium (sulfuric acid)", "correct": "MnSO₄, I₂, K₂SO₄, Na₂SO₄, H₂O", "options": ["MnSO₄, I₂, K₂SO₄, Na₂SO₄, H₂O", "MnO₂, I₂, NaOH, KOH", "K₂MnO₄, I₂, Na₂SO₄, H₂O", "MnSO₄, NaIO₃, K₂SO₄, H₂O"]}, {"num": 10, "reactants": "KMnO₄ + HBr", "condition": "concentrated hydrobromic acid", "correct": "MnBr₂, Br₂, KBr, H₂O", "options": ["MnBr₂, Br₂, KBr, H₂O", "MnO₂, Br₂, KOH", "K₂MnO₄, Br₂, KBr, H₂O", "MnBr₂, HBrO₃, KBr, H₂O"]}]}, {"id": 2, "name": "Test 2", "range": "Reactions No. 11–20", "questions": [{"num": 11, "reactants": "KMnO₄ + HCl", "condition": "concentrated hydrochloric acid", "correct": "MnCl₂, Cl₂, KCl, H₂O", "options": ["MnCl₂, Cl₂, KCl, H₂O", "MnO₂, Cl₂, KOH", "K₂MnO₄, Cl₂, KCl, H₂O", "MnCl₂, KClO₃, H₂O"]}, {"num": 12, "reactants": "KMnO₄ + H₂O₂ + H₂SO₄", "condition": "acidic medium (sulfuric acid)", "correct": "MnSO₄, O₂, K₂SO₄, H₂O", "options": ["MnSO₄, O₂, K₂SO₄, H₂O", "MnO₂, O₂, KOH, H₂O", "K₂MnO₄, O₂, K₂SO₄, H₂O", "MnSO₄, H₂O, K₂SO₄"]}, {"num": 13, "reactants": "KMnO₄ + H₂O₂", "condition": "neutral medium", "correct": "MnO₂, O₂, KOH, H₂O", "options": ["MnO₂, O₂, KOH, H₂O", "MnSO₄, O₂, KOH, H₂O", "K₂MnO₄, O₂, H₂O", "MnO₂, H₂, KOH"]}, {"num": 14, "reactants": "KMnO₄ + SO₂ + H₂O", "condition": "aqueous medium", "correct": "MnSO₄, K₂SO₄, H₂SO₄", "options": ["MnSO₄, K₂SO₄, H₂SO₄", "MnO₂, K₂SO₄, KOH", "K₂MnO₄, K₂SO₄, H₂O", "MnSO₄, S, H₂SO₄"]}, {"num": 15, "reactants": "K₂Cr₂O₇ + KI + H₂SO₄", "condition": "acidic medium (sulfuric acid)", "correct": "Cr₂(SO₄)₃, I₂, K₂SO₄, H₂O", "options": ["Cr₂(SO₄)₃, I₂, K₂SO₄, H₂O", "Cr(OH)₃, I₂, KOH", "K₂CrO₄, I₂, K₂SO₄, H₂O", "Cr₂(SO₄)₃, KIO₃, H₂O"]}, {"num": 16, "reactants": "K₂Cr₂O₇ + Na₂SO₃ + H₂SO₄", "condition": "acidic medium (sulfuric acid)", "correct": "Cr₂(SO₄)₃, Na₂SO₄, K₂SO₄, H₂O", "options": ["Cr₂(SO₄)₃, Na₂SO₄, K₂SO₄, H₂O", "Cr(OH)₃, Na₂SO₄, KOH", "K₂CrO₄, Na₂SO₄, K₂SO₄, H₂O", "Cr₂(SO₄)₃, SO₂, K₂SO₄, H₂O"]}, {"num": 17, "reactants": "K₂Cr₂O₇ + NaNO₂ + H₂SO₄", "condition": "acidic medium (sulfuric acid)", "correct": "Cr₂(SO₄)₃, NaNO₃, K₂SO₄, H₂O", "options": ["Cr₂(SO₄)₃, NaNO₃, K₂SO₄, H₂O", "Cr(OH)₃, NaNO₃, KOH", "K₂CrO₄, NaNO₃, K₂SO₄, H₂O", "Cr₂(SO₄)₃, NO₂, K₂SO₄, H₂O"]}, {"num": 18, "reactants": "Na₂Cr₂O₇ + NaBr + H₂SO₄", "condition": "acidic medium (sulfuric acid)", "correct": "Cr₂(SO₄)₃, Br₂, Na₂SO₄, H₂O", "options": ["Cr₂(SO₄)₃, Br₂, Na₂SO₄, H₂O", "Cr(OH)₃, Br₂, NaOH", "Na₂CrO₄, Br₂, Na₂SO₄, H₂O", "Cr₂(SO₄)₃, NaBrO₃, H₂O"]}, {"num": 19, "reactants": "K₂Cr₂O₇ + HCl", "condition": "concentrated hydrochloric acid", "correct": "CrCl₃, Cl₂, KCl, H₂O", "options": ["CrCl₃, Cl₂, KCl, H₂O", "Cr(OH)₃, Cl₂, KCl", "K₂CrO₄, Cl₂, KCl, H₂O", "CrCl₂, Cl₂, KCl, H₂O"]}, {"num": 20, "reactants": "K₂Cr₂O₇ + K₂S + H₂O", "condition": "neutral medium (water)", "correct": "Cr(OH)₃, S, KOH", "options": ["Cr(OH)₃, S, KOH", "Cr₂(SO₄)₃, S, KOH", "K₂CrO₄, S, H₂O", "Cr(OH)₃, K₂SO₄, KOH"]}]}, {"id": 3, "name": "Test 3", "range": "Reactions No. 21–30", "questions": [{"num": 21, "reactants": "H₂O₂ + KI + H₂SO₄", "condition": "acidic medium (sulfuric acid)", "correct": "I₂, K₂SO₄, H₂O", "options": ["I₂, K₂SO₄, H₂O", "I₂, KOH, H₂O", "KIO₃, K₂SO₄, H₂O", "I₂, O₂, K₂SO₄"]}, {"num": 22, "reactants": "H₂O₂ + NaI", "condition": "neutral medium", "correct": "I₂, NaOH", "options": ["I₂, NaOH", "I₂, O₂, NaOH", "NaIO₃, H₂O", "I₂, Na₂O, H₂O"]}, {"num": 23, "reactants": "Na₂S + H₂O₂", "condition": "neutral medium", "correct": "Na₂SO₄, H₂O", "options": ["Na₂SO₄, H₂O", "S, NaOH", "Na₂SO₃, H₂O", "SO₂, NaOH, H₂O"]}, {"num": 24, "reactants": "Cr(OH)₃ + H₂O₂ + KOH", "condition": "alkaline medium (potassium hydroxide)", "correct": "K₂CrO₄, H₂O", "options": ["K₂CrO₄, H₂O", "K₂Cr₂O₇, H₂O", "Cr₂O₃, O₂, KOH", "K₃[Cr(OH)₆], O₂"]}, {"num": 25, "reactants": "Fe(OH)₂ + H₂O₂", "condition": "neutral medium", "correct": "Fe(OH)₃", "options": ["Fe(OH)₃", "FeO, H₂O", "Fe₂O₃, H₂, H₂O", "Fe(OH)₃, O₂"]}, {"num": 26, "reactants": "CuS + H₂O₂", "condition": "neutral medium", "correct": "CuSO₄, H₂O", "options": ["CuSO₄, H₂O", "CuO, S, H₂O", "Cu(OH)₂, SO₂", "CuSO₃, H₂O"]}, {"num": 27, "reactants": "H₂O₂ + NaNO₂", "condition": "neutral medium", "correct": "NaNO₃, H₂O", "options": ["NaNO₃, H₂O", "NO₂, NaOH", "NO, NaOH, H₂O", "N₂, NaOH, H₂O"]}, {"num": 28, "reactants": "Cl₂ + KI", "condition": "aqueous solution", "correct": "I₂, KCl", "options": ["I₂, KCl", "KIO₃, KCl", "I₂, KClO", "HI, KCl"]}, {"num": 29, "reactants": "Br₂ + K₂SO₃ + H₂O", "condition": "aqueous medium", "correct": "K₂SO₄, HBr", "options": ["K₂SO₄, HBr", "K₂SO₄, KBr, H₂O", "SO₂, KBr, H₂O", "S, KBr, KOH"]}, {"num": 30, "reactants": "Br₂ + SO₂ + H₂O", "condition": "aqueous medium", "correct": "H₂SO₄, HBr", "options": ["H₂SO₄, HBr", "S, HBr, H₂O", "H₂SO₃, HBr", "H₂SO₄, Br₂O"]}]}, {"id": 4, "name": "Test 4", "range": "Reactions No. 31–40", "questions": [{"num": 31, "reactants": "KClO + NH₃", "condition": "aqueous solution", "correct": "N₂, KCl, H₂O", "options": ["N₂, KCl, H₂O", "NO, KCl, H₂O", "NO₂, KCl, H₂O", "N₂, KClO₃, H₂O"]}, {"num": 32, "reactants": "I₂ + KClO + KOH", "condition": "alkaline medium (potassium hydroxide)", "correct": "KIO₃, KCl, H₂O", "options": ["KIO₃, KCl, H₂O", "KI, KCl, H₂O", "KIO₃, Cl₂, H₂O", "I₂O₅, KCl, H₂O"]}, {"num": 33, "reactants": "Br₂ + NaClO + NaOH", "condition": "alkaline medium (sodium hydroxide)", "correct": "NaBrO₃, NaCl, H₂O", "options": ["NaBrO₃, NaCl, H₂O", "NaBr, NaCl, H₂O", "NaBrO₃, Cl₂, H₂O", "Br₂O, NaCl, H₂O"]}, {"num": 34, "reactants": "Cu₂O + HNO₃", "condition": "concentrated nitric acid", "correct": "Cu(NO₃)₂, NO₂, H₂O", "options": ["Cu(NO₃)₂, NO₂, H₂O", "Cu(NO₃)₂, NO, H₂O", "CuO, NO₂, H₂O", "Cu(NO₃)₂, N₂O, H₂O"]}, {"num": 35, "reactants": "FeO + HNO₃", "condition": "concentrated nitric acid", "correct": "Fe(NO₃)₃, NO₂, H₂O", "options": ["Fe(NO₃)₃, NO₂, H₂O", "Fe(NO₃)₂, NO₂, H₂O", "Fe(NO₃)₃, NO, H₂O", "Fe₂O₃, NO₂, H₂O"]}, {"num": 36, "reactants": "CuS + HNO₃", "condition": "concentrated nitric acid", "correct": "CuSO₄, NO₂, H₂O", "options": ["CuSO₄, NO₂, H₂O", "Cu(NO₃)₂, S, NO₂, H₂O", "CuSO₄, NO, H₂O", "CuO, SO₂, NO₂"]}, {"num": 37, "reactants": "H₂S + HNO₃", "condition": "concentrated nitric acid", "correct": "H₂SO₄, NO₂, H₂O", "options": ["H₂SO₄, NO₂, H₂O", "S, NO₂, H₂O", "H₂SO₄, NO, H₂O", "SO₂, NO, H₂O"]}, {"num": 38, "reactants": "Fe(OH)₂ + HNO₃", "condition": "concentrated nitric acid", "correct": "Fe(NO₃)₃, NO₂, H₂O", "options": ["Fe(NO₃)₃, NO₂, H₂O", "Fe(NO₃)₂, NO₂, H₂O", "Fe(NO₃)₃, H₂O", "Fe₂O₃, NO, H₂O"]}, {"num": 39, "reactants": "FeSO₄ + KMnO₄ + H₂SO₄", "condition": "acidic medium (sulfuric acid)", "correct": "Fe₂(SO₄)₃, MnSO₄, K₂SO₄, H₂O", "options": ["Fe₂(SO₄)₃, MnSO₄, K₂SO₄, H₂O", "Fe(OH)₃, MnO₂, K₂SO₄", "Fe₂(SO₄)₃, K₂MnO₄, H₂O", "Fe₂O₃, MnSO₄, H₂O"]}, {"num": 40, "reactants": "K₂Cr₂O₇ + FeSO₄ + H₂SO₄", "condition": "acidic medium (sulfuric acid)", "correct": "Cr₂(SO₄)₃, Fe₂(SO₄)₃, K₂SO₄, H₂O", "options": ["Cr₂(SO₄)₃, Fe₂(SO₄)₃, K₂SO₄, H₂O", "Cr(OH)₃, Fe₂(SO₄)₃, KOH", "K₂CrO₄, Fe₂(SO₄)₃, H₂O", "Cr₂(SO₄)₃, FeO, K₂SO₄"]}]}, {"id": 5, "name": "Test 5", "range": "Reactions No. 41–50", "questions": [{"num": 41, "reactants": "KClO₃ + HBr", "condition": "concentrated hydrobromic acid", "correct": "KCl, Br₂, H₂O", "options": ["KCl, Br₂, H₂O", "KClO, Br₂, H₂O", "Cl₂, Br₂, KOH", "KBr, HClO₃, H₂O"]}, {"num": 42, "reactants": "KClO₃ + FeSO₄ + H₂SO₄", "condition": "acidic medium (sulfuric acid)", "correct": "KCl, Fe₂(SO₄)₃, H₂O", "options": ["KCl, Fe₂(SO₄)₃, H₂O", "KClO, Fe₂(SO₄)₃, H₂O", "Cl₂, Fe(OH)₃, K₂SO₄", "KCl, Fe₂O₃, H₂O"]}, {"num": 43, "reactants": "KClO₃ + HI", "condition": "concentrated hydriodic acid", "correct": "KCl, I₂, H₂O", "options": ["KCl, I₂, H₂O", "KClO, I₂, H₂O", "KIO₃, Cl₂, H₂O", "KI, Cl₂, H₂O"]}, {"num": 44, "reactants": "MnO₂ + HCl", "condition": "concentrated hydrochloric acid, heat", "correct": "MnCl₂, Cl₂, H₂O", "options": ["MnCl₂, Cl₂, H₂O", "MnCl₄, H₂O", "MnO, Cl₂, H₂O", "Mn(OH)₂, Cl₂"]}, {"num": 45, "reactants": "MnO₂ + KI + H₂SO₄", "condition": "acidic medium (sulfuric acid)", "correct": "MnSO₄, I₂, K₂SO₄, H₂O", "options": ["MnSO₄, I₂, K₂SO₄, H₂O", "MnO, I₂, K₂SO₄, H₂O", "KMnO₄, I₂, H₂O", "MnSO₄, KIO₃, H₂O"]}, {"num": 46, "reactants": "MnO₂ + K₂SO₃ + H₂SO₄", "condition": "acidic medium (sulfuric acid)", "correct": "MnSO₄, K₂SO₄, H₂O", "options": ["MnSO₄, K₂SO₄, H₂O", "Mn₂O₃, K₂SO₄, H₂O", "K₂MnO₄, K₂SO₄, H₂O", "MnSO₄, SO₂, H₂O"]}, {"num": 47, "reactants": "MnO₂ + SO₂", "condition": "heating / combination reaction", "correct": "MnSO₄", "options": ["MnSO₄", "MnS, O₂", "MnSO₃, O₂", "MnO, SO₃"]}, {"num": 48, "reactants": "PH₃ + KMnO₄ + H₂SO₄", "condition": "acidic medium (sulfuric acid)", "correct": "H₃PO₄, MnSO₄, K₂SO₄, H₂O", "options": ["H₃PO₄, MnSO₄, K₂SO₄, H₂O", "P, MnSO₄, K₂SO₄, H₂O", "P₂O₅, MnO₂, KOH", "H₃PO₃, MnSO₄, H₂O"]}, {"num": 49, "reactants": "KMnO₄ + NH₃", "condition": "aqueous solution", "correct": "MnO₂, N₂, KOH, H₂O", "options": ["MnO₂, N₂, KOH, H₂O", "MnSO₄, N₂, H₂O", "MnO₂, NO₂, KOH", "K₂MnO₄, N₂, H₂O"]}, {"num": 50, "reactants": "Fe₂(SO₄)₃ + HI", "condition": "aqueous solution", "correct": "FeSO₄, I₂, H₂SO₄", "options": ["FeSO₄, I₂, H₂SO₄", "FeI₃, H₂SO₄", "Fe, I₂, H₂SO₄", "Fe₂O₃, I₂, SO₂"]}]}, {"id": 6, "name": "Test 6", "range": "Reactions No. 51–60", "questions": [{"num": 51, "reactants": "FeCl₃ + KI", "condition": "aqueous solution", "correct": "FeCl₂, I₂, KCl", "options": ["FeCl₂, I₂, KCl", "FeI₃, KCl", "Fe, I₂, KCl", "FeCl₂, KIO₃"]}, {"num": 52, "reactants": "FeCl₃ + H₂S", "condition": "aqueous solution", "correct": "FeCl₂, S, HCl", "options": ["FeCl₂, S, HCl", "Fe₂S₃, HCl", "FeCl₂, H₂SO₄, HCl", "FeS, Cl₂, HCl"]}, {"num": 53, "reactants": "FeCl₃ + Na₂SO₃ + H₂O", "condition": "aqueous medium", "correct": "FeCl₂, Na₂SO₄, HCl", "options": ["FeCl₂, Na₂SO₄, HCl", "FeSO₄, NaCl, H₂O", "Fe(OH)₃, SO₂, NaCl", "FeCl₂, S, NaOH"]}, {"num": 54, "reactants": "Fe₂O₃ + HI", "condition": "hydriodic acid", "correct": "FeI₂, I₂, H₂O", "options": ["FeI₂, I₂, H₂O", "FeI₃, H₂O", "Fe, I₂, H₂O", "FeO, I₂, H₂O"]}, {"num": 55, "reactants": "KNO₂ + KI + H₂SO₄", "condition": "acidic medium (sulfuric acid)", "correct": "NO, I₂, K₂SO₄, H₂O", "options": ["NO, I₂, K₂SO₄, H₂O", "NO₂, I₂, K₂SO₄, H₂O", "N₂, I₂, KOH", "KNO₃, I₂, H₂O"]}, {"num": 56, "reactants": "NaNO₂ + FeSO₄ + H₂SO₄", "condition": "acidic medium (sulfuric acid)", "correct": "NO, Fe₂(SO₄)₃, Na₂SO₄, H₂O", "options": ["NO, Fe₂(SO₄)₃, Na₂SO₄, H₂O", "NO₂, Fe₂(SO₄)₃, H₂O", "N₂, Fe₂(SO₄)₃, Na₂SO₄", "NaNO₃, Fe(OH)₃, H₂O"]}, {"num": 57, "reactants": "H₂S + SO₂", "condition": "gas phase / solution", "correct": "S, H₂O", "options": ["S, H₂O", "H₂SO₄, H₂", "SO₃, H₂S", "S, O₂"]}, {"num": 58, "reactants": "Na₂SO₃ + I₂ + H₂O", "condition": "aqueous medium", "correct": "Na₂SO₄, HI", "options": ["Na₂SO₄, HI", "Na₂SO₄, NaI, H₂O", "S, NaI, NaOH", "SO₂, HI, NaOH"]}, {"num": 59, "reactants": "Na₂SO₃ + Cl₂ + H₂O", "condition": "aqueous medium", "correct": "Na₂SO₄, HCl", "options": ["Na₂SO₄, HCl", "S, NaCl, NaOH", "SO₂, HCl, NaOH", "Na₂SO₄, NaClO, H₂O"]}, {"num": 60, "reactants": "Na₂S + Cl₂", "condition": "aqueous solution", "correct": "NaCl, S", "options": ["NaCl, S", "Na₂SO₄, HCl", "NaCl, SO₂", "Na₂S₂O₃, NaCl"]}]}, {"id": 7, "name": "Test 7", "range": "Reactions No. 61–70", "questions": [{"num": 61, "reactants": "H₂S + Br₂", "condition": "aqueous solution", "correct": "HBr, S", "options": ["HBr, S", "H₂SO₄, HBr", "SO₂, HBr", "SBr₂, H₂"]}, {"num": 62, "reactants": "SO₂ + I₂ + H₂O", "condition": "aqueous medium", "correct": "H₂SO₄, HI", "options": ["H₂SO₄, HI", "S, HI, H₂O", "H₂SO₃, HI", "H₂SO₄, I₂O₅"]}, {"num": 63, "reactants": "K₂Cr₂O₇ + SO₂ + H₂SO₄", "condition": "acidic medium (sulfuric acid)", "correct": "K₂SO₄, Cr₂(SO₄)₃, H₂O", "options": ["K₂SO₄, Cr₂(SO₄)₃, H₂O", "Cr(OH)₃, K₂SO₄, H₂O", "K₂CrO₄, S, H₂O", "Cr₂(SO₄)₃, S, H₂O"]}, {"num": 64, "reactants": "SO₂ + Cl₂ + H₂O", "condition": "aqueous medium", "correct": "H₂SO₄, HCl", "options": ["H₂SO₄, HCl", "S, HCl, H₂O", "SO₃, HCl", "H₂SO₃, HClO"]}, {"num": 65, "reactants": "NaBr + NaBrO₃ + H₂SO₄", "condition": "acidic medium (sulfuric acid)", "correct": "Br₂, Na₂SO₄, H₂O", "options": ["Br₂, Na₂SO₄, H₂O", "NaBrO, Na₂SO₄, H₂O", "Br₂O, Na₂SO₄, H₂O", "HBr, Na₂SO₄, O₂"]}, {"num": 66, "reactants": "KIO₃ + KI + H₂SO₄", "condition": "acidic medium (sulfuric acid)", "correct": "I₂, K₂SO₄, H₂O", "options": ["I₂, K₂SO₄, H₂O", "KIO, K₂SO₄, H₂O", "HI, K₂SO₄, O₂", "I₂O₅, K₂SO₄, H₂O"]}, {"num": 67, "reactants": "K₂Cr₂O₇ + HBr", "condition": "concentrated hydrobromic acid", "correct": "CrBr₃, Br₂, KBr, H₂O", "options": ["CrBr₃, Br₂, KBr, H₂O", "Cr(OH)₃, Br₂, KBr", "K₂CrO₄, Br₂, H₂O", "CrBr₂, Br₂, KBr, H₂O"]}, {"num": 68, "reactants": "K₂CrO₄ + Na₂SO₃ + H₂O", "condition": "neutral medium (water)", "correct": "Cr(OH)₃, Na₂SO₄, KOH", "options": ["Cr(OH)₃, Na₂SO₄, KOH", "Cr₂(SO₄)₃, Na₂SO₄, H₂O", "K₂Cr₂O₇, Na₂SO₄, H₂O", "Cr(OH)₃, SO₂, NaOH"]}, {"num": 69, "reactants": "K₂S + KMnO₄ + H₂O", "condition": "neutral medium (water)", "correct": "S, MnO₂, KOH", "options": ["S, MnO₂, KOH", "K₂SO₄, MnO₂, KOH", "S, MnSO₄, H₂O", "K₂SO₄, K₂MnO₄, H₂O"]}, {"num": 70, "reactants": "Fe(OH)₂ + KMnO₄ + H₂O", "condition": "neutral medium (water)", "correct": "Fe(OH)₃, MnO₂, KOH", "options": ["Fe(OH)₃, MnO₂, KOH", "Fe₂(SO₄)₃, MnSO₄, H₂O", "Fe(OH)₃, K₂MnO₄, H₂O", "Fe₂O₃, MnO, KOH"]}]}, {"id": 8, "name": "Test 8", "range": "Reactions No. 71–80", "questions": [{"num": 71, "reactants": "K₂Cr₂O₇ + H₂O₂ + H₂SO₄", "condition": "acidic medium (sulfuric acid)", "correct": "Cr₂(SO₄)₃, O₂, K₂SO₄, H₂O", "options": ["Cr₂(SO₄)₃, O₂, K₂SO₄, H₂O", "Cr(OH)₃, O₂, KOH", "K₂CrO₄, O₂, H₂O", "Cr₂(SO₄)₃, H₂, K₂SO₄"]}, {"num": 72, "reactants": "NaNO₂ + NaClO", "condition": "aqueous solution", "correct": "NaNO₃, NaCl", "options": ["NaNO₃, NaCl", "NO₂, NaCl, NaOH", "NaNO₃, Cl₂, NaOH", "NO, NaCl, H₂O"]}, {"num": 73, "reactants": "Na₂SO₃ + NaClO", "condition": "aqueous solution", "correct": "Na₂SO₄, NaCl", "options": ["Na₂SO₄, NaCl", "SO₂, NaCl, NaOH", "S, NaCl, NaOH", "Na₂SO₄, Cl₂, NaOH"]}, {"num": 74, "reactants": "NH₃ + Br₂", "condition": "excess ammonia", "correct": "N₂, NH₄Br", "options": ["N₂, NH₄Br", "NO, NH₄Br", "N₂, HBr, H₂O", "NH₄BrO₃, N₂"]}, {"num": 75, "reactants": "NH₃ + Cl₂", "condition": "excess ammonia", "correct": "N₂, NH₄Cl", "options": ["N₂, NH₄Cl", "NO, NH₄Cl", "N₂, HCl, H₂O", "NH₄ClO, N₂"]}, {"num": 76, "reactants": "Na₂S + NaClO", "condition": "aqueous solution", "correct": "Na₂SO₄, NaCl", "options": ["Na₂SO₄, NaCl", "S, NaCl, NaOH", "Na₂SO₃, NaCl", "SO₂, NaCl, H₂O"]}, {"num": 77, "reactants": "KClO + KI + H₂O", "condition": "aqueous medium", "correct": "KCl, I₂, KOH", "options": ["KCl, I₂, KOH", "KCl, KIO₃, H₂O", "Cl₂, I₂, KOH", "KClO₃, I₂, H₂O"]}, {"num": 78, "reactants": "KClO + Fe(OH)₂ + H₂O", "condition": "aqueous medium", "correct": "Fe(OH)₃, KCl", "options": ["Fe(OH)₃, KCl", "FeCl₃, KOH, H₂O", "Fe₂O₃, KClO₃, H₂O", "Fe(OH)₃, Cl₂, KOH"]}, {"num": 79, "reactants": "HI + H₂O₂", "condition": "aqueous solution", "correct": "I₂, H₂O", "options": ["I₂, H₂O", "HIO₃, H₂O", "I₂, O₂, H₂", "I₂O₅, H₂O"]}, {"num": 80, "reactants": "HBr + H₂O₂", "condition": "aqueous solution", "correct": "Br₂, H₂O", "options": ["Br₂, H₂O", "HBrO₃, H₂O", "Br₂, O₂, H₂", "Br₂O, H₂O"]}]}, {"id": 9, "name": "Test 9", "range": "Reactions No. 81–90", "questions": [{"num": 81, "reactants": "Cu₂O + H₂SO₄", "condition": "concentrated sulfuric acid, heat", "correct": "CuSO₄, SO₂, H₂O", "options": ["CuSO₄, SO₂, H₂O", "CuSO₄, H₂S, H₂O", "CuO, SO₂, H₂O", "CuSO₄, S, H₂O"]}, {"num": 82, "reactants": "K₂Cr₂O₇ + K₂SO₃ + H₂SO₄", "condition": "acidic medium (sulfuric acid)", "correct": "Cr₂(SO₄)₃, K₂SO₄, H₂O", "options": ["Cr₂(SO₄)₃, K₂SO₄, H₂O", "Cr(OH)₃, K₂SO₄, KOH", "K₂CrO₄, K₂SO₄, H₂O", "Cr₂(SO₄)₃, SO₂, H₂O"]}, {"num": 83, "reactants": "CrCl₃ + Br₂ + KOH", "condition": "alkaline medium (potassium hydroxide)", "correct": "K₂CrO₄, KBr, KCl, H₂O", "options": ["K₂CrO₄, KBr, KCl, H₂O", "K₂Cr₂O₇, KBr, KCl, H₂O", "Cr(OH)₃, KBr, KCl", "CrBr₃, KClO, H₂O"]}, {"num": 84, "reactants": "Cr(OH)₃ + Br₂ + KOH", "condition": "alkaline medium (potassium hydroxide)", "correct": "K₂CrO₄, KBr, H₂O", "options": ["K₂CrO₄, KBr, H₂O", "K₂Cr₂O₇, KBr, H₂O", "Cr₂O₃, KBr, H₂O", "K₃[Cr(OH)₆], KBr"]}, {"num": 85, "reactants": "Cr₂(SO₄)₃ + Br₂ + NaOH", "condition": "alkaline medium (sodium hydroxide)", "correct": "Na₂CrO₄, Na₂SO₄, NaBr, H₂O", "options": ["Na₂CrO₄, Na₂SO₄, NaBr, H₂O", "Na₂Cr₂O₇, Na₂SO₄, NaBr, H₂O", "Cr(OH)₃, Na₂SO₄, NaBr", "CrBr₃, Na₂SO₄, NaOH"]}, {"num": 86, "reactants": "CrCl₃ + Cl₂ + KOH", "condition": "alkaline medium (potassium hydroxide)", "correct": "K₂CrO₄, KCl, H₂O", "options": ["K₂CrO₄, KCl, H₂O", "K₂Cr₂O₇, KCl, H₂O", "Cr(OH)₃, KCl, H₂O", "K₂CrO₄, KClO, H₂O"]}, {"num": 87, "reactants": "H₂S + KMnO₄ + H₂SO₄", "condition": "acidic medium (sulfuric acid)", "correct": "S, MnSO₄, K₂SO₄, H₂O", "options": ["S, MnSO₄, K₂SO₄, H₂O", "SO₂, MnSO₄, K₂SO₄, H₂O", "S, MnO₂, KOH", "K₂SO₄, K₂MnO₄, H₂O"]}, {"num": 88, "reactants": "Na₂S + Br₂ + NaOH", "condition": "alkaline medium (sodium hydroxide)", "correct": "Na₂SO₄, NaBr, H₂O", "options": ["Na₂SO₄, NaBr, H₂O", "S, NaBr, NaOH", "Na₂SO₃, NaBr, H₂O", "SO₂, NaBr, H₂O"]}, {"num": 89, "reactants": "KBrO₃ + KBr + H₂SO₄", "condition": "acidic medium (sulfuric acid)", "correct": "Br₂, K₂SO₄, H₂O", "options": ["Br₂, K₂SO₄, H₂O", "KBrO, K₂SO₄, H₂O", "HBr, K₂SO₄, O₂", "Br₂O, K₂SO₄, H₂O"]}, {"num": 90, "reactants": "KMnO₄ + MnSO₄ + H₂O", "condition": "aqueous medium", "correct": "MnO₂, K₂SO₄, H₂SO₄", "options": ["MnO₂, K₂SO₄, H₂SO₄", "K₂MnO₄, K₂SO₄, H₂O", "MnO, K₂SO₄, H₂SO₄", "Mn₂O₃, K₂SO₄, KOH"]}]}, {"id": 10, "name": "Test 10", "range": "Reactions No. 91–100", "questions": [{"num": 91, "reactants": "KMnO₄ + Na₂SO₃ + H₂O", "condition": "neutral medium (water)", "correct": "MnO₂, Na₂SO₄, KOH", "options": ["MnO₂, Na₂SO₄, KOH", "MnSO₄, Na₂SO₄, H₂O", "K₂MnO₄, Na₂SO₄, H₂O", "MnO₂, SO₂, NaOH"]}, {"num": 92, "reactants": "NaMnO₄ + NaNO₂ + H₂O", "condition": "neutral medium (water)", "correct": "MnO₂, NaNO₃, NaOH", "options": ["MnO₂, NaNO₃, NaOH", "MnSO₄, NaNO₃, H₂O", "Na₂MnO₄, NaNO₃, H₂O", "MnO₂, NO₂, NaOH"]}, {"num": 93, "reactants": "KMnO₄ + KBr + H₂SO₄", "condition": "acidic medium (sulfuric acid)", "correct": "MnSO₄, Br₂, K₂SO₄, H₂O", "options": ["MnSO₄, Br₂, K₂SO₄, H₂O", "MnO₂, Br₂, KOH", "K₂MnO₄, Br₂, K₂SO₄, H₂O", "MnSO₄, KBrO₃, H₂O"]}, {"num": 94, "reactants": "SO₂ + H₂O₂", "condition": "aqueous solution", "correct": "H₂SO₄", "options": ["H₂SO₄", "H₂SO₃, O₂", "S, H₂O", "SO₃, H₂"]}, {"num": 95, "reactants": "Br₂ + KI", "condition": "aqueous solution", "correct": "I₂, KBr", "options": ["I₂, KBr", "KIO₃, KBr", "I₂, KBrO", "HI, KBr"]}, {"num": 96, "reactants": "Cl₂ + NaBr", "condition": "aqueous solution", "correct": "Br₂, NaCl", "options": ["Br₂, NaCl", "NaBrO₃, NaCl", "Br₂, NaClO", "HBr, NaCl"]}, {"num": 97, "reactants": "FeCl₂ + Cl₂", "condition": "aqueous solution", "correct": "FeCl₃", "options": ["FeCl₃", "Fe, Cl₂", "FeCl₂, HCl", "FeCl₃, O₂"]}, {"num": 98, "reactants": "FeCl₂ + H₂O₂ + HCl", "condition": "acidic medium (hydrochloric acid)", "correct": "FeCl₃, H₂O", "options": ["FeCl₃, H₂O", "Fe(OH)₃, HCl", "FeCl₂, O₂, H₂O", "Fe, Cl₂, H₂O"]}, {"num": 99, "reactants": "KClO₃ + K₂SO₃", "condition": "heating / fusion or in solution", "correct": "KCl, K₂SO₄", "options": ["KCl, K₂SO₄", "KClO, K₂SO₄", "Cl₂, K₂SO₄, KOH", "KCl, SO₂, KOH"]}, {"num": 100, "reactants": "H₂O₂ + Na₂SO₃", "condition": "aqueous solution", "correct": "Na₂SO₄, H₂O", "options": ["Na₂SO₄, H₂O", "SO₂, NaOH, H₂O", "S, NaOH, H₂O", "Na₂SO₄, O₂, H₂"]}]}];
+
+    let selectedTestId = 1;
+    let currentQuestions = [];
+    let currentIndex = 0;
+    let correctCount = 0;
+    let mistakes = [];
+    let isRNOMode = false;
+    let studentName = "";
+    let timerInterval = null;
+    let elapsedSeconds = 0;
+
+    function formatTime(sec) {
+      const m = String(Math.floor(sec / 60)).padStart(2, "0");
+      const s = String(sec % 60).padStart(2, "0");
+      return m + ":" + s;
+    }
+
+    function shuffle(arr) {
+      const a = arr.slice();
+      for (let i = a.length - 1; i > 0; i--) {
+        const j = Math.floor(Math.random() * (i + 1));
+        [a[i], a[j]] = [a[j], a[i]];
+      }
+      return a;
+    }
+
+    function getHistory(testId) {
+      try {
+        return JSON.parse(localStorage.getItem("ovr_history_test_" + testId) || "[]");
+      } catch (e) {
+        return [];
+      }
+    }
+
+    function saveHistory(testId, entry) {
+      const h = getHistory(testId);
+      h.unshift(entry);
+      localStorage.setItem("ovr_history_test_" + testId, JSON.stringify(h.slice(0, 20)));
+    }
+
+    function renderTestsGrid() {
+      const grid = document.getElementById("tests-grid");
+      grid.innerHTML = "";
+      TESTS_DATA.forEach(t => {
+        const h = getHistory(t.id);
+        const best = h.length ? Math.max(...h.map(x => x.percent)) : null;
+        const btn = document.createElement("button");
+        btn.className = "test-btn" + (t.id === selectedTestId ? " active" : "");
+        btn.innerHTML = `
+          <span class="test-title">${t.title}</span>
+          <span class="test-range">${t.range}</span>
+          ${best !== null ? `<span class="test-best">Best: ${best}%</span>` : ""}
+        `;
+        btn.onclick = () => {
+          selectedTestId = t.id;
+          renderTestsGrid();
+          renderHistory();
+        };
+        grid.appendChild(btn);
+      });
+    }
+
+    function renderHistory() {
+      const h = getHistory(selectedTestId);
+      const block = document.getElementById("history-block");
+      const tbody = document.getElementById("history-body");
+      document.getElementById("history-test-label").textContent = "Test" + selectedTestId;
+      if (!h.length) {
+        block.classList.add("hidden");
+        return;
+      }
+      block.classList.remove("hidden");
+      tbody.innerHTML = h.map(r => `
+        <tr>
+          <td>${r.date}</td>
+          <td>${r.name}</td>
+          <td><b>${r.score}/${r.total}</b> (${r.percent}%)</td>
+          <td>${r.time}</td>
+          <td>${r.mode}</td>
+        </tr>
+      `).join("");
+    }
+
+    function showScreen(id) {
+      ["screen-start", "screen-quiz", "screen-result"].forEach(s => {
+        document.getElementById(s).classList.toggle("hidden", s !== id);
+      });
+    }
+
+    function startTimer() {
+      clearInterval(timerInterval);
+      elapsedSeconds = 0;
+      document.getElementById("quiz-timer").textContent = "00:00";
+      timerInterval = setInterval(() => {
+        elapsedSeconds++;
+        document.getElementById("quiz-timer").textContent = formatTime(elapsedSeconds);
+      }, 1000);
+    }
+
+    function startSelectedTest() {
+      const nameInput = document.getElementById("student-name").value.trim();
+      studentName = nameInput || "Untitled";
+      const test = TESTS_DATA.find(t => t.id === selectedTestId);
+      currentQuestions = test.questions.slice();
+      isRNOMode = false;
+      currentIndex = 0;
+      correctCount = 0;
+      mistakes = [];
+      showScreen("screen-quiz");
+      startTimer();
+      renderQuestion();
+    }
+
+    function startRNO() {
+      currentQuestions = mistakes.map(m => m.question);
+      isRNOMode = true;
+      currentIndex = 0;
+      correctCount = 0;
+      mistakes = [];
+      showScreen("screen-quiz");
+      startTimer();
+      renderQuestion();
+    }
+
+    function restartTest() {
+      startSelectedTest();
+    }
+
+    function goHome() {
+      clearInterval(timerInterval);
+      currentQuestions = [];
+      currentIndex = 0;
+      mistakes = [];
+      isRNOMode = false;
+      showScreen("screen-start");
+      renderTestsGrid();
+      renderHistory();
+    }
+
+    function renderQuestion() {
+      const q = currentQuestions[currentIndex];
+      const total = currentQuestions.length;
+      document.getElementById("quiz-title").textContent =
+        isRNOMode ? `Test ${selectedTestId} — Review of Mistakes` : `Test ${selectedTestId}`;
+      document.getElementById("quiz-progress-text").textContent = `Question ${currentIndex + 1} of ${total}`;
+      document.getElementById("progress-fill").style.width = `${((currentIndex) / total) * 100}%`;
+      document.getElementById("q-number").textContent = `Reaction No. ${q.num}`;
+      document.getElementById("q-equation").textContent = `${q.reactants} → ?`;
+      document.getElementById("q-condition").textContent = `Condition / medium: ${q.condition}`;
+
+      const fb = document.getElementById("feedback-bar");
+      fb.className = "feedback-bar";
+      fb.textContent = "";
+      document.getElementById("btn-next").classList.add("hidden");
+
+      const optsGrid = document.getElementById("options-grid");
+      optsGrid.innerHTML = "";
+      shuffle(q.options).forEach(opt => {
+        const b = document.createElement("button");
+        b.className = "option-btn";
+        b.textContent = opt;
+        b.onclick = () => handleAnswer(b, opt, q);
+        optsGrid.appendChild(b);
+      });
+    }
+
+    function handleAnswer(btn, chosen, q) {
+      const allBtns = document.querySelectorAll(".option-btn");
+      allBtns.forEach(b => b.disabled = true);
+
+      const fb = document.getElementById("feedback-bar");
+      if (chosen === q.correct) {
+        correctCount++;
+        btn.classList.add("correct");
+        fb.className = "feedback-bar ok";
+        fb.textContent = "Correct! Products:" + q.correct;
+      } else {
+        btn.classList.add("incorrect");
+        allBtns.forEach(b => {
+          if (b.textContent === q.correct) b.classList.add("correct");
+        });
+        fb.className = "feedback-bar err";
+        fb.textContent = "Incorrect. The correct products are:" + q.correct;
+        mistakes.push({ question: q, chosen });
+      }
+      document.getElementById("progress-fill").style.width = `${((currentIndex + 1) / currentQuestions.length) * 100}%`;
+      document.getElementById("btn-next").classList.remove("hidden");
+      document.getElementById("btn-next").textContent =
+        currentIndex + 1 < currentQuestions.length ? "Next reaction →" : "Show result";
+    }
+
+    function nextQuestion() {
+      currentIndex++;
+      if (currentIndex < currentQuestions.length) {
+        renderQuestion();
+      } else {
+        finishQuiz();
+      }
+    }
+
+    function finishQuiz() {
+      clearInterval(timerInterval);
+      const total = currentQuestions.length;
+      const percent = Math.round((correctCount / total) * 100);
+      const timeStr = formatTime(elapsedSeconds);
+
+      saveHistory(selectedTestId, {
+        date: new Date().toLocaleDateString("ru-RU"),
+        name: studentName,
+        score: correctCount,
+        total,
+        percent,
+        time: timeStr,
+        mode: isRNOMode ? "Review Mistakes" : "Test"
+      });
+
+      document.getElementById("result-heading").textContent =
+        isRNOMode ? `Mistake Review Summary (Test ${selectedTestId})` : `Results: Test ${selectedTestId}`;
+      document.getElementById("result-subtitle").textContent =
+        `Student: ${studentName} • Time: ${timeStr}`;
+      document.getElementById("res-score").textContent = `${correctCount}/${total}`;
+      document.getElementById("res-percent").textContent = `${percent}%`;
+      document.getElementById("res-time").textContent = timeStr;
+
+      const btnRno = document.getElementById("btn-rno");
+      btnRno.classList.toggle("hidden", mistakes.length === 0);
+
+      const mSection = document.getElementById("mistakes-section");
+      const mList = document.getElementById("mistakes-list");
+      if (mistakes.length === 0) {
+        mSection.classList.add("hidden");
+      } else {
+        mSection.classList.remove("hidden");
+        mList.innerHTML = mistakes.map(m => `
+          <div class="mistake-item">
+            <div class="eq">No.${m.question.num}. ${m.question.reactants} → ${m.question.correct}</div>
+            <div class="cond">Conditions / Medium: ${m.question.condition}</div>
+            <div class="ans">Your answer: <span class="ans-err">${m.chosen}</span></div>
+            <div class="ans">Correct answer: <span class="ans-ok">${m.question.correct}</span></div>
+          </div>
+        `).join("");
+      }
+      showScreen("screen-result");
+    }
+
+   
+    let calcExpr = "";
+    function openModal(type) {
+      const title = document.getElementById("modal-title");
+      const body = document.getElementById("modal-body");
+      if (type === "solubility") {
+        title.textContent = "Solubility Table and Reaction Media (for Reference)";
+        body.innerHTML = `<p style="font-size:0.93rem; line-height:1.6;">`;
+      } else if (type === "periodic") {
+        title.textContent = "Oxidation States and Products of Redox Reactions";
+        body.innerHTML = `<p style="font-size:0.93rem; line-height:1.6;">`;
+      } else if (type === "calc") {
+        title.textContent = "Calculator";
+        calcExpr = "";
+        body.innerHTML = `
+          <input id="calc-disp" class="calc-display" readonly value="0" />
+          <div class="calc-grid">
+            <button onclick="cKey('7')">7</button><button onclick="cKey('8')">8</button><button onclick="cKey('9')">9</button><button onclick="cKey('/')">/</button>
+            <button onclick="cKey('4')">4</button><button onclick="cKey('5')">5</button><button onclick="cKey('6')">6</button><button onclick="cKey('*')">×</button>
+            <button onclick="cKey('1')">1</button><button onclick="cKey('2')">2</button><button onclick="cKey('3')">3</button><button onclick="cKey('-')">−</button>
+            <button onclick="cKey('0')">0</button><button onclick="cKey('.')">.</button><button onclick="cEval()">=</button><button onclick="cKey('+')">+</button>
+            <button onclick="cClear()" style="grid-column:span 4;">C</button>
+          </div>`;
+      }
+      document.getElementById("modal-backdrop").classList.add("open");
+    }
+    function closeModal() { document.getElementById("modal-backdrop").classList.remove("open"); }
+    document.addEventListener("keydown", function(e) {
+      if (e.key === "Escape") closeModal();
+    });
+    function cKey(k) {
+      if (calcExpr.length >= 40) return;
+      calcExpr += k;
+      document.getElementById("calc-disp").value = calcExpr;
+    }
+    function cClear() { calcExpr = ""; document.getElementById("calc-disp").value = "0"; }
+    function evalSafeMath(expr) {
+      const normalized = expr.replace(/×/g, "*").replace(/−/g, "-").replace(/\s+/g, "");
+      if (!normalized || !/^[0-9+\-*/().]+$/.test(normalized)) {
+        throw new Error("Invalid expression");
+      }
+     
+      if (/([+*/]{2,})|(\*\s*-\s*\*)|(\/\s*-\s*\/)/.test(normalized)) {
+        throw new Error("Malformed operator");
+      }
+      const fn = new Function("return (" + normalized + ")");
+      const val = fn();
+      if (typeof val !== "number" || !Number.isFinite(val)) {
+        throw new Error("Result is not a finite number");
+      }
+      return Math.round(val * 1e10) / 1e10;
+    }
+    function cEval() {
+      try {
+        calcExpr = String(evalSafeMath(calcExpr));
+        document.getElementById("calc-disp").value = calcExpr;
+      } catch (e) {
+        document.getElementById("calc-disp").value = "Error";
+        calcExpr = "";
+      }
+    }
+
+    renderTestsGrid();
+    renderHistory();
+  </script>
+</body>
+</html>

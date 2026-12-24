@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<meta content="noindex, nofollow" name="robots"/>
+<title>404 — Reaction Not Found | REACTIFFF</title>
+<link href="/favicon.svg" rel="icon" type="image/svg+xml"/>
+<link href="/favicon-48.png" rel="icon" sizes="48x48" type="image/png"/>
+<style>
+        :root {
+            --bg-dark: #070d19;
+            --card-bg: #0d172a;
+            --accent: #00d2d3;
+            --accent-hover: #00f2f3;
+            --text-main: #ffffff;
+            --text-muted: #8b9bb4;
+            --border-color: rgba(0, 210, 211, 0.25);
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, Arial, sans-serif;
+            background-color: var(--bg-dark);
+            background-image: 
+                radial-gradient(circle at 15% 20%, rgba(0, 210, 211, 0.08) 0%, transparent 40%),
+                radial-gradient(circle at 85% 80%, rgba(16, 185, 129, 0.07) 0%, transparent 45%);
+            color: var(--text-main);
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            line-height: 1.5;
+        }
+
+        
+        header {
+            padding: 20px 5%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.06);
+        }
+
+        .logo {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            text-decoration: none;
+            color: var(--text-main);
+            font-weight: 800;
+            font-size: 1.1rem;
+            letter-spacing: 0.5px;
+        }
+
+        .logo span {
+            color: var(--accent);
+        }
+
+        .nav-link {
+            color: var(--text-muted);
+            text-decoration: none;
+            font-size: 0.9rem;
+            transition: color 0.2s;
+        }
+
+        .nav-link:hover {
+            color: var(--accent);
+        }
+
+        
+        main {
+            max-width: 760px;
+            margin: 0 auto;
+            padding: 40px 20px;
+            text-align: center;
+        }
+
+        .badge {
+            display: inline-block;
+            padding: 6px 14px;
+            border-radius: 20px;
+            background: rgba(0, 210, 211, 0.1);
+            border: 1px solid var(--border-color);
+            color: var(--accent);
+            font-size: 0.8rem;
+            font-weight: 700;
+            letter-spacing: 1.5px;
+            text-transform: uppercase;
+            margin-bottom: 20px;
+        }
+
+        .error-code {
+            font-size: clamp(5rem, 15vw, 8.5rem);
+            font-weight: 900;
+            line-height: 1;
+            letter-spacing: 4px;
+            color: var(--accent);
+            text-shadow: 0 0 35px rgba(0, 210, 211, 0.35);
+            margin-bottom: 16px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 12px;
+        }
+
+        .flask-icon {
+            width: clamp(55px, 11vw, 85px);
+            height: clamp(55px, 11vw, 85px);
+            filter: drop-shadow(0 0 15px rgba(0, 210, 211, 0.4));
+        }
+
+        h1 {
+            font-size: clamp(1.5rem, 4vw, 2.2rem);
+            font-weight: 700;
+            margin-bottom: 14px;
+        }
+
+        .subtitle {
+            color: var(--text-muted);
+            font-size: 1.05rem;
+            max-width: 560px;
+            margin: 0 auto 36px;
+        }
+
+        
+        .btn-primary {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            background-color: var(--accent);
+            color: #041014;
+            font-weight: 700;
+            font-size: 1rem;
+            padding: 14px 32px;
+            border-radius: 30px;
+            text-decoration: none;
+            transition: all 0.25s ease;
+            box-shadow: 0 4px 20px rgba(0, 210, 211, 0.3);
+            margin-bottom: 44px;
+        }
+
+        .btn-primary:hover {
+            background-color: var(--accent-hover);
+            transform: translateY(-2px);
+            box-shadow: 0 6px 25px rgba(0, 210, 211, 0.5);
+        }
+
+        
+        .quick-links-title {
+            font-size: 0.85rem;
+            text-transform: uppercase;
+            letter-spacing: 1.2px;
+            color: var(--text-muted);
+            margin-bottom: 16px;
+        }
+
+        .quick-links {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 12px;
+        }
+
+        .quick-card {
+            background: var(--card-bg);
+            border: 1px solid var(--border-color);
+            border-radius: 12px;
+            padding: 16px;
+            text-decoration: none;
+            color: var(--text-main);
+            font-weight: 600;
+            font-size: 0.95rem;
+            transition: all 0.2s ease;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 8px;
+        }
+
+        .quick-card:hover {
+            border-color: var(--accent);
+            background: rgba(0, 210, 211, 0.08);
+            transform: translateY(-2px);
+        }
+
+        footer {
+            text-align: center;
+            padding: 20px;
+            color: var(--text-muted);
+            font-size: 0.85rem;
+            border-top: 1px solid rgba(255, 255, 255, 0.05);
+        }
+    </style>
+</head>
+<body>
+<header>
+<a class="logo" href="/">
+            🧪 <span>REACTIFFF</span> | A-LEVEL / AP CHEMISTRY
+        </a>
+<a class="nav-link" href="/">Back to Home →</a>
+</header>
+<main>
+<div class="badge">Error 404 • Page Not Found</div>
+<div class="error-code">
+            4
+            
+<svg class="flask-icon" fill="none" viewbox="0 0 64 64" xmlns="http://w3.org">
+<path d="M24 8H40M27 8V22L15 48C13.8 50.6 15.7 54 18.6 54H45.4C48.3 54 50.2 50.6 49 48L37 22V8" stroke="#00d2d3" stroke-linecap="round" stroke-linejoin="round" stroke-width="4"></path>
+<path d="M18.5 41H45.5L49 48C50.2 50.6 48.3 54 45.4 54H18.6C15.7 54 13.8 50.6 15 48L18.5 41Z" fill="rgba(0, 210, 211, 0.35)"></path>
+<circle cx="28" cy="47" fill="#ffffff" r="2.5"></circle>
+<circle cx="36" cy="44" fill="#ffffff" r="1.8"></circle>
+<circle cx="32" cy="35" fill="#00d2d3" r="2"></circle>
+</svg>
+            4
+        </div>
+<h1>It seems this reaction did not go through</h1>
+<p class="subtitle">
+            There is no such page on the site — there may be a typo in the link or the material has moved to another section. Please select the necessary tool below:
+        </p>
+<a class="btn-primary" href="/">Return to Home</a>
+<div class="quick-links-title">Popular Course Sections</div>
+<div class="quick-links">
+<a class="quick-card" href="/ege">📘 A-Level / AP Chemistry Tasks by Number</a>
+<a class="quick-card" href="/trenazhery">⚗️ Interactive Simulators</a>
+<a class="quick-card" href="/tablitsa-rastvorimosti">📊 Solubility Table</a>
+<a class="quick-card" href="/itogovye-raboty">📝 Final Assessments</a>
+</div>
+</main>
+<footer>
+        © REACTIFFF — Preparation for A-Level / AP and IGCSE Chemistry
+    </footer>
+</body>
+</html>

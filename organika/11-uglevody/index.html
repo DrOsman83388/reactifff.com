@@ -1,0 +1,844 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Carbohydrates Test: A-Level / AP Chemistry 2027 with Answers — REACTIFFF</title>
+<meta content='Take the online test on organic chemistry "Carbohydrates" (A-Level / AP Chemistry format 2027). Check your knowledge of properties, synthesis, and reactions for free with explanations.' name="description"/>
+<link href="https://reactifff.com/organika/11-uglevody" rel="canonical"/>
+<meta content="article" property="og:type"/>
+<meta content="REACTIFFF — A-Level / AP Chemistry" property="og:site_name"/>
+<meta content='Carbohydrates Test: A-Level / AP Chemistry 2027 with Answers — REACTIFFF' property="og:title"/>
+<meta content='Take the online test on organic chemistry "Carbohydrates" (A-Level / AP Chemistry format 2027). Check your knowledge of properties, synthesis, and reactions for free with explanations.' property="og:description"/>
+<meta content="https://reactifff.com/organika/11-uglevody" property="og:url"/>
+<meta content="en_US" property="og:locale"/>
+<link href="/assets/css/style.css?v=5" rel="stylesheet"/>
+<link href="/assets/css/test-unify.css?v=2" rel="stylesheet"/>
+<style>
+:root{
+  --ink-900:#ffffff;
+  --ink-800:#ffffff;
+  --ink-700:#f2f2f2;
+  --paper:#000000;
+  --paper-dim:#3a3a3a;
+  --iodine:#000000;
+  --iodine-dim:#000000;
+  --correct:#2f8f4e;
+  --correct-glow:rgba(47,143,78,.30);
+  --wrong:#c0392b;
+  --wrong-glow:rgba(192,57,43,.30);
+  --line:rgba(0,0,0,.18);
+}
+*{box-sizing:border-box; font-family:'Times New Roman', Times, serif;}
+html,body{margin:0;padding:0;}
+body{
+  background:#ffffff;
+  color:var(--paper);
+  font-family:'Times New Roman', Times, serif;
+  min-height:100vh;
+  display:flex;
+  flex-direction:column;
+  align-items:center;
+  padding:32px 16px 64px;
+}
+
+.wrap{ width:100%; max-width:760px; position:relative; z-index:1; }
+
+.link-corner{
+  width:100%;
+  text-align:right;
+  margin-bottom:6px;
+}
+.link-corner a{
+  font-style:italic;
+  font-size:17px;
+  color:#000000;
+  text-decoration:none;
+  border-bottom:1px solid rgba(0,0,0,.35);
+}
+.link-corner a:hover{ border-bottom-color:#000000; }
+
+
+header.top{
+  display:flex; align-items:baseline; justify-content:space-between;
+  margin-bottom:22px; gap:12px; flex-wrap:wrap;
+}
+.eyebrow{
+  font-family:'Times New Roman', Times, serif;
+  font-size:14px; letter-spacing:.14em; text-transform:uppercase;
+  color:var(--iodine); opacity:.9;
+}
+h1{
+  font-family:'Times New Roman', Times, serif;
+  font-weight:600;
+  font-size:clamp(34px,5.5vw,48px);
+  margin:2px 0 0;
+  letter-spacing:-.01em;
+}
+.score-pill{
+  font-family:'Times New Roman', Times, serif;
+  font-size:16px;
+  background:rgba(64,224,208,.105);
+  border:1px solid var(--line);
+  border-radius:100px;
+  padding:8px 16px;
+  display:flex; align-items:center; gap:8px;
+  white-space:nowrap;
+}
+.score-pill b{color:var(--correct); font-weight:600;}
+
+
+.progress-rail{
+  height:6px; width:100%;
+  background:rgba(0,0,0,.08);
+  border-radius:4px; overflow:hidden;
+  margin-bottom:28px;
+  border:1px solid var(--line);
+}
+.progress-fill{
+  height:100%;
+  background:linear-gradient(90deg,var(--iodine-dim),var(--iodine));
+  width:2%;
+  transition:width .4s cubic-bezier(.4,0,.2,1);
+}
+
+
+.card{
+  background:rgba(64,224,208,.105);
+  border:1px solid var(--line);
+  border-radius:18px;
+  padding:32px 28px 26px;
+  position:relative;
+  overflow:hidden;
+}
+.card::before{
+  content:"";
+  position:absolute; top:0; left:0; right:0; height:3px;
+  background:linear-gradient(90deg,var(--iodine),transparent 70%);
+}
+.qmeta{
+  display:flex; align-items:center; gap:12px; margin-bottom:14px;
+}
+.qnum{
+  font-family:'Times New Roman', Times, serif;
+  font-size:20.8px; color:var(--iodine);
+  background:rgba(64,224,208,.105);
+  border:1px solid rgba(0,0,0,.35);
+  border-radius:8px;
+  padding:4px 10px;
+}
+.qtopic{
+  font-family:'Times New Roman', Times, serif;
+  font-size:18.2px; letter-spacing:.06em; text-transform:uppercase;
+  color:var(--paper); opacity:.55;
+}
+.qtext{
+  font-family:'Times New Roman', Times, serif;
+  font-weight:500;
+  font-size:clamp(16.1px,2.17vw,19.6px);
+  line-height:1.38;
+  margin:0 0 24px;
+}
+#quizCard .qtext{font-size:calc(2 * (clamp(16.1px,2.17vw,19.6px)))}
+.hint{
+  font-family:'Times New Roman', Times, serif;
+  font-size:9.8px;
+  color:var(--paper-dim);
+  margin:-16px 0 20px;
+  opacity:.7;
+}
+#quizCard .hint{font-size:calc(2 * (9.8px))}
+
+
+.options{ display:flex; flex-direction:column; gap:10px; }
+.opt{
+  display:flex; align-items:center; gap:14px;
+  text-align:left;
+  background:rgba(64,224,208,.105);
+  border:1px solid var(--line);
+  border-radius:12px;
+  padding:14px 16px;
+  cursor:pointer;
+  font-size:22.8px;
+  line-height:1.45;
+  color:var(--paper);
+  transition:border-color .18s, background .18s, transform .12s;
+  font-family:'Times New Roman', Times, serif;
+}
+.opt:hover:not(.locked){
+  border-color:rgba(0,0,0,.5);
+  background:rgba(64,224,208,.14);
+}
+.opt:active:not(.locked){ transform:scale(.995); }
+.opt .letter{
+  font-family:'Times New Roman', Times, serif;
+  font-size:19.2px; font-weight:600;
+  color:var(--iodine);
+  width:28.8px; height:28.8px; flex:0 0 28.8px;
+  border:1px solid rgba(0,0,0,.4);
+  border-radius:50%;
+  display:flex; align-items:center; justify-content:center;
+  transition:all .18s;
+}
+.opt .status-icon{
+  margin-left:auto; flex:0 0 auto;
+  width:22px; height:22px;
+  display:flex; align-items:center; justify-content:center;
+  opacity:0; transform:scale(.5);
+  transition:all .25s cubic-bezier(.34,1.56,.64,1);
+}
+.opt.selected{ border-color:var(--iodine); background:rgba(64,224,208,.105); }
+.opt.selected .letter{ background:var(--iodine); color:var(--ink-900); border-color:var(--iodine); }
+
+.opt.reveal-correct{
+  border-color:var(--correct);
+  background:rgba(79,174,111,.10);
+  box-shadow:0 0 0 1px var(--correct-glow), 0 0 18px -4px var(--correct-glow);
+}
+.opt.reveal-correct .letter{ background:var(--correct); color:var(--ink-900); border-color:var(--correct); }
+.opt.reveal-correct .status-icon{ opacity:1; transform:scale(1); color:var(--correct); }
+
+.opt.reveal-wrong{
+  border-color:var(--wrong);
+  background:rgba(226,96,79,.08);
+}
+.opt.reveal-wrong .letter{ background:var(--wrong); color:#ffffff; border-color:var(--wrong); }
+.opt.reveal-wrong .status-icon{ opacity:1; transform:scale(1); color:var(--wrong); }
+
+.opt.locked{ cursor:default; }
+.opt.locked:not(.reveal-correct):not(.reveal-wrong){ opacity:.55; }
+
+
+.controls{
+  display:flex; align-items:center; justify-content:space-between;
+  gap:12px; margin-top:24px;
+}
+.btn{
+  font-family:'Times New Roman', Times, serif;
+  font-size:16px; letter-spacing:.03em;
+  border-radius:10px; padding:12px 20px;
+  border:1px solid var(--line);
+  background:rgba(64,224,208,.105);
+  color:var(--paper);
+  cursor:pointer;
+  transition:all .18s;
+}
+.btn:hover:not(:disabled){ border-color:rgba(0,0,0,.4); background:rgba(64,224,208,.14); }
+.btn:disabled{ opacity:.3; cursor:not-allowed; }
+.btn.primary{
+  background:var(--iodine); border-color:var(--iodine); color:var(--ink-900); font-weight:600;
+}
+.btn.primary:hover:not(:disabled){ background:var(--iodine-dim); border-color:var(--iodine-dim); }
+.selectcount{
+  font-family:'Times New Roman', Times, serif; font-size:14px; color:var(--paper-dim); opacity:.7;
+}
+
+
+.final{
+  text-align:center; padding:60px 24px;
+}
+.final .ring{
+  width:150px; height:150px; margin:0 auto 28px;
+  border-radius:50%;
+  display:flex; align-items:center; justify-content:center;
+  background:conic-gradient(var(--correct) calc(var(--pct,0)*1%), rgba(0,0,0,.08) 0);
+  position:relative;
+}
+.final .ring::before{
+  content:""; position:absolute; inset:10px; border-radius:50%;
+  background:var(--ink-800);
+}
+.final .ring span{ position:relative; font-family:'Times New Roman', Times, serif; font-size:38px; font-weight:600; }
+.rings-dual{
+  display:flex; justify-content:center; align-items:flex-start;
+  gap:36px; flex-wrap:wrap; margin-bottom:28px;
+}
+.ring-single{ display:flex; justify-content:center; }
+.ring-single .ring{ margin:0 auto 28px; }
+.ring-item{ display:flex; flex-direction:column; align-items:center; gap:12px; }
+.ring-item .ring{ margin:0; }
+.ring-label{
+  font-family:'Times New Roman', Times, serif; font-size:15px;
+  color:var(--paper-dim);
+}
+.final h2{ font-family:'Times New Roman', Times, serif; font-size:34px; margin:0 0 10px; }
+.final p{ color:var(--paper-dim); font-size:18px; margin:0 0 28px; }
+.final-result{
+  font-weight:600; color:var(--paper); font-size:18px;
+  margin:-14px 0 28px !important;
+}
+.final-theme{
+  text-align:center;
+  font-size:29px;
+  font-weight:600;
+  letter-spacing:.01em;
+  margin:0 0 22px;
+  padding-bottom:14px;
+  border-bottom:1px solid var(--line);
+}
+.mistakes-link{
+  margin:-14px 0 22px !important;
+}
+.mistakes-link a{
+  font-style:italic;
+  font-size:17px;
+  color:#000000;
+  text-decoration:none;
+  border-bottom:1px solid rgba(0,0,0,.4);
+  cursor:pointer;
+}
+.mistakes-link a:hover{ border-bottom-color:#000000; }
+.vk-link{
+  text-align:center;
+  margin:0 0 20px;
+}
+.vk-link a{
+  font-style:italic;
+  font-size:16px;
+  color:#000000;
+  text-decoration:none;
+  border-bottom:1px solid rgba(0,0,0,.4);
+  cursor:pointer;
+}
+.vk-link a:hover{ border-bottom-color:#000000; }
+.attempts-block{
+  margin-top:34px;
+  padding-top:22px;
+  border-top:1px solid var(--line);
+  text-align:left;
+}
+.attempts-title{
+  font-size:16px; font-weight:600; margin-bottom:12px; text-align:center;
+}
+.attempts-list{ display:flex; flex-direction:column; gap:8px; }
+.attempt-row{
+  display:flex; align-items:center; justify-content:space-between;
+  gap:10px;
+  font-size:15px;
+  padding:8px 12px;
+  border:1px solid var(--line);
+  border-radius:8px;
+  background:rgba(0,0,0,.02);
+}
+.attempt-row .attempt-num{ font-weight:600; }
+
+
+.name-input{
+  width:100%;
+  font-family:'Times New Roman', Times, serif;
+  font-size:19px;
+  padding:14px 16px;
+  border:1px solid var(--line);
+  border-radius:12px;
+  background:rgba(64,224,208,.105);
+  color:var(--paper);
+  margin-bottom:20px;
+}
+.name-input:focus{ outline:none; border-color:#000000; }
+.name-input::placeholder{ color:var(--paper-dim); opacity:.6; }
+
+footer.foot{
+  margin-top:30px; text-align:center;
+  font-family:'Times New Roman', Times, serif;
+  font-size:13px; color:var(--paper-dim); opacity:.45;
+}
+
+@media (max-width:480px){
+  .card{ padding:24px 18px 20px; }
+  .controls{ flex-wrap:wrap; }
+}
+
+#restartBtn{display:none!important}
+</style>
+<script type="application/ld+json">{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://reactifff.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Organic Chemistry Tests",
+          "item": "https://reactifff.com/organika"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "11. Carbohydrates",
+          "item": "https://reactifff.com/organika/11-uglevody"
+        }
+      ]
+    },
+    {
+      "@type": "Quiz",
+      "name": "Organic Chemistry Test: Carbohydrates",
+      "description": "Take the online organic chemistry test on \"Carbohydrates\" (A-Level / AP Chemistry 2027 format). Test your knowledge of their properties, preparation and reactions for free, with explanations.",
+      "educationalLevel": "A-Level / AP Grade 11",
+      "about": "Chemistry",
+      "isAccessibleForFree": true,
+      "provider": {
+        "@type": "Organization",
+        "name": "REACTIFFF",
+        "url": "https://reactifff.com/"
+      },
+      "url": "https://reactifff.com/organika/11-uglevody",
+      "inLanguage": "ru"
+    }
+  ]
+}</script>
+<style id="seo-tasks-css">
+.seo-tasks{max-width:1000px;margin:36px auto 0;padding:0 4px;content-visibility:auto;contain-intrinsic-size:auto 1200px;font-family:'Times New Roman',Times,serif;color:#202a37}
+.seo-tasks>h2{font-size:22px;margin:0 0 6px}.seo-tasks>p{margin:0 0 16px;font-style:italic;color:#64707f;font-size:15px}
+.seo-task{border-top:1px solid #d7e1ee;padding:12px 0}.seo-task h3{font-size:17px;margin:0 0 6px}
+.seo-q{margin:0 0 6px;line-height:1.45}.seo-items,.seo-opts{margin:4px 0 0;padding-left:22px;line-height:1.5}
+.seo-items{list-style:none;padding-left:4px}.seo-opts li,.seo-items li{margin:2px 0}
+</style>
+<meta content="Ablialimov Osman Kurtsaytovich, Proshina Irina Vasilievna, REACTIFFF" name="author"/>
+<meta content="REACTIFFF (reactifff.com)" name="copyright"/>
+<script defer="" src="/assets/js/vk-gate.js?v=2"></script>
+<link href="/assets/css/rx-nav.css?v=2" rel="stylesheet"/>
+</head>
+<body class="test-page">
+<header class="subpage-header">
+<div class="container">
+<a class="brand-link" href="/">REACTIFFF</a>
+<nav aria-label="Breadcrumbs" class="breadcrumbs">
+<a href="/">Home</a> <span class="bc-sep">→</span> <a href="/organika">Organic Chemistry Tests</a> <span class="bc-sep">→</span> <span aria-current="page" class="bc-current">11. Carbohydrates</span>
+</nav><div aria-label="Website Sections" class="rx-sitenav" role="navigation"><a href="/ege">Exam Practice</a><a href="/organika">Organic Chemistry</a><a href="/trenazhery">Practice Quizzes</a><a href="/itogovye-raboty">Final Tests</a><details><summary>Reference Materials</summary><div><a href="/tablitsa-rastvorimosti">Solubility table</a><a href="/periodicheskaya-sistema">Periodic Table</a><a href="/kalkulyator">Calculator</a></div></details><details><summary>Tutor</summary><div><a href="/repetitor-oge-khimiya">IGCSE Chemistry</a><a href="/repetitor-ege-khimiya">A-Level &amp; AP Chemistry</a><a href="/khimiya-dlya-studentov">University &amp; Pre-Med Chemistry</a><a href="/igcse-chemistry">IGCSE Chemistry</a></div></details><a class="rx-vk" href="https://t.me/reactifff" rel="noopener" target="_blank">Telegram</a></div>
+</div>
+</header>
+<main class="container test-wrapper">
+<h1 class="test-h1">Organic Chemistry Test: Carbohydrates</h1>
+<section class="org-theory-box" id="konsp" style="max-width:760px;margin:0 auto 24px;padding:20px 24px;border-radius:16px;background:rgba(64,224,208,.105);border:1px solid rgba(0,0,0,.18);color:#000;font-family:'Times New Roman',Times,serif;line-height:1.55;"><h2 style="margin:0 0 12px;font-size:22px;color:#000;">Revision Summary: Carbohydrates</h2><ul style="margin:0 0 14px;padding-left:22px;font-size:17px;"><li style="margin-bottom:6px;">Monosaccharides (C₆H₁₂O₆): glucose (an aldose: it gives a deep blue solution with Cu(OH)₂ at room temperature and, on heating, a "silver mirror" (with Tollens' reagent) or a brick-red precipitate of Cu₂O (with Cu(OH)₂)) and fructose (a ketose).</li><li style="margin-bottom:6px;">Disaccharides (C₁₂H₂₂O₁₁): sucrose is a non-reducing disaccharide (it does not give a positive "silver mirror" test) and undergoes acid hydrolysis to give glucose and fructose.</li><li style="margin-bottom:6px;">Polysaccharides (C₆H₁₀O₅)ₙ: starch (gives a blue-black color with iodine solution, I₂) and cellulose (forms cellulose trinitrate and cellulose triacetate).</li></ul><p style="margin:0;padding:12px 14px;border-radius:10px;background:#fff;border-left:3px solid #000;font-size:16px;"><strong>Important for A-Level / AP Chemistry:</strong> During the alcoholic fermentation of glucose, ethanol and carbon dioxide are produced (C₆H₁₂O₆ → 2C₂H₅OH + 2CO₂), while lactic acid is produced during lactic acid fermentation.</p></section>
+<div id="testApp">
+<div class="wrap">
+<header class="top">
+<div></div>
+<div style="display:none"><b id="scoreVal">0</b><span id="scoreTotal">0</span></div>
+</header>
+<div class="progress-rail"><div class="progress-fill" id="progressFill"></div></div>
+<div class="card start" id="startCard">
+<div class="qmeta">
+<span class="qnum">Before you begin</span>
+</div>
+<div class="qtext" style="margin-bottom:16px;">Enter your first and last name</div>
+<input autocomplete="off" class="name-input" id="studentName" placeholder="For example: John Smith" type="text"/>
+<div class="controls" style="justify-content:flex-end;">
+<button class="btn primary" id="startBtn">Start test →</button>
+</div>
+</div>
+<div class="card" id="quizCard" style="display:none;">
+<div class="qmeta">
+<span class="qnum" id="qNum">No. 01 / 50</span>
+<span class="qtopic" id="qTopic">Classification</span>
+</div>
+<div class="qtext" id="qText"></div>
+<div class="hint" id="qHint">Choose two options.</div>
+<div class="options" id="optionsList"></div>
+<div class="controls">
+<button class="btn" id="prevBtn">← Back</button>
+<span class="selectcount" id="selectCount"></span>
+<button class="btn primary" disabled="" id="nextBtn">Submit →</button>
+</div>
+</div>
+<div class="card final" id="finalCard" style="display:none;">
+<p class="vk-link"></p>
+<div class="final-theme">Carbohydrates: structure and chemical properties</div>
+<div class="ring-single" id="ringSingle">
+<div class="ring" id="ring"><span id="finalPct">0%</span></div>
+</div>
+<div class="rings-dual" id="ringsDual" style="display:none;">
+<div class="ring-item">
+<div class="ring" id="ring1"><span id="finalPct1">0%</span></div>
+<div class="ring-label">First attempt</div>
+</div>
+<div class="ring-item">
+<div class="ring" id="ring2"><span id="finalPct2">0%</span></div>
+<div class="ring-label">Error review</div>
+</div>
+</div>
+<h2 id="finalTitle">Test completed</h2>
+<p id="finalSub">You answered correctly <span id="finalScore">0</span> out of 50 questions</p>
+<p class="final-result" id="finalResult">Result: <span id="finalResultScore">0</span> out of <span id="finalResultTotal">50</span> (<span id="finalResultPct">0</span>%)</p>
+<p class="final-result" id="finalStudent" style="display:none;">Student: <span id="finalStudentName"></span></p>
+<p class="final-result" id="finalTime">Time taken: <span id="finalTimeVal">00:00</span></p>
+<p class="mistakes-link" id="mistakesLink" style="display:none;"><a href="javascript:void(0)" id="mistakesBtn">Review mistakes (<span id="mistakesCount">0</span>)</a></p>
+<button class="btn primary" id="restartBtn">Start over</button>
+<div class="attempts-block" id="attemptsBlock" style="display:none;">
+<div class="attempts-title">Attempt history</div>
+<div class="attempts-list" id="attemptsList"></div>
+</div>
+</div>
+<footer class="foot">Carbohydrates · monosaccharides · disaccharides · polysaccharides · glucose · starch · cellulose</footer>
+</div>
+<script>
+const QUESTIONS = [{"topic": "Classification", "q": "Select the substances that are monosaccharides:", "opts": ["sucrose", "fructose", "starch", "lactose", "cellulose", "ribose"], "correct": [1, 5]}, {"topic": "Classification", "q": "Select the substances that are disaccharides:", "opts": ["starch", "lactose", "ribose", "cellulose", "glucose", "sucrose"], "correct": [1, 5]}, {"topic": "Classification", "q": "Choose the substances that are polysaccharides:", "opts": ["fructose", "starch", "ribose", "cellulose", "lactose", "sucrose"], "correct": [1, 3]}, {"topic": "Classification", "q": "Select the pentoses from the carbohydrates listed:", "opts": ["glucose", "ribose", "sucrose", "fructose", "starch", "deoxyribose"], "correct": [1, 5]}, {"topic": "Classification", "q": "From the carbohydrates listed, select the hexoses:", "opts": ["ribose", "fructose", "sucrose", "glucose", "starch", "cellulose"], "correct": [1, 3]}, {"topic": "Classification", "q": "Select the substances that are classified as aldoses (sugars containing an aldehyde group in the open-chain form):", "opts": ["fructose", "sucrose", "starch", "ribose", "cellulose", "glucose"], "correct": [3, 5]}, {"topic": "Classification", "q": "Select the correct molecular formulae of the given carbohydrates:", "opts": ["cellulose — C₆H₁₂O₆", "glucose — C₆H₁₂O₆", "starch: C₁₂H₂₂O₁₁", "ribose — C₆H₁₂O₆", "sucrose — C₆H₁₂O₆", "fructose — C₆H₁₂O₆"], "correct": [1, 5]}, {"topic": "Classification", "q": "Select the substances that are isomers with the molecular formula C₆H₁₂O₆:", "opts": ["sucrose", "starch", "fructose", "ribose", "glucose", "cellulose"], "correct": [2, 4]}, {"topic": "Classification", "q": "Choose two disaccharides that yield glucose on hydrolysis:", "opts": ["fructose", "starch", "cellulose", "lactose", "ribose", "sucrose"], "correct": [3, 5]}, {"topic": "Classification", "q": "Choose two polysaccharides that yield only glucose on hydrolysis:", "opts": ["cellulose", "sucrose", "ribose", "lactose", "starch", "fructose"], "correct": [0, 4]}, {"topic": "Glucose", "q": "When glucose reacts with ammoniacal silver oxide solution (the \"silver mirror\" test), the product formed is:", "opts": ["acetic acid", "ammonium gluconate", "glucaric acid", "gluconic acid", "silver", "ethanol"], "correct": [1, 4]}, {"topic": "Glucose", "q": "Select the correct statements about the reaction of glucose with copper(II) hydroxide:", "opts": ["on heating, a brick-red precipitate of Cu₂O is formed (test for the aldehyde group)", "The reaction is possible only in the presence of ammonia.", "At room temperature, a bright blue solution forms (a test for polyhydric alcohols).", "The reaction occurs only on heating.", "Glucose does not behave as an alcohol in this case.", "The product of the reaction is always acetic acid."], "correct": [0, 2]}, {"topic": "Glucose", "q": "Products of the alcoholic fermentation of glucose:", "opts": ["lactic acid", "carbon dioxide", "acetic acid", "butyric acid", "ethanol", "sorbitol"], "correct": [1, 4]}, {"topic": "Glucose", "q": "Select the correct statements about the fermentation of glucose:", "opts": ["Only polysaccharides undergo fermentation.", "CH₃COOH is produced during alcoholic fermentation", "The fermentation of glucose is catalysed by enzymes.", "Fructose cannot undergo fermentation.", "CH₃CH(OH)COOH is produced during lactic acid fermentation", "any type of fermentation produces only water and CO₂"], "correct": [2, 4]}, {"topic": "Glucose", "q": "Select the correct statements about the hydrogenation of glucose (glucose + H₂, cat. Ni):", "opts": ["The product of the reaction is sorbitol (a hexahydric alcohol).", "The product of the reaction is glycerol.", "The reaction is classified as an oxidation reaction.", "The product of the reaction is gluconic acid.", "The reaction takes place without a catalyst.", "The aldehyde group is reduced to a primary alcohol group."], "correct": [0, 5]}, {"topic": "Glucose", "q": "Select the correct statements about the reaction of glucose with bromine water:", "opts": ["fructose does not decolorize bromine water", "the reaction does not occur, as glucose is not oxidized by bromine water", "glucose decolorizes bromine water and is oxidized to gluconic acid", "the reaction product is glucaric acid", "the reaction confirms the presence of a ketone group in the molecule", "the reaction occurs only with fructose"], "correct": [0, 2]}, {"topic": "Glucose", "q": "Select the correct statements about the complete oxidation of glucose in the body, C₆H₁₂O₆ + 6O₂ → 6CO₂ + 6H₂O:", "opts": ["the products of the reaction are ethanol and carbon dioxide", "12 moles of carbon dioxide are produced per 1 mole of glucose", "the process releases energy that the organism needs", "6 mol of oxygen are consumed for every 1 mol of glucose", "the process is endothermic", "12 moles of oxygen are consumed per 1 mole of glucose"], "correct": [2, 3]}, {"topic": "Glucose", "q": "The esterification of glucose (by reaction with acetic anhydride) leads to the formation of:", "opts": ["Gluconic acid", "An ester: glucose pentaacetate", "A product in which all five OH groups are retained", "A substance in which the hydroxyl groups are etherified", "An ether", "Sorbitol"], "correct": [1, 3]}, {"topic": "Glucose", "q": "Select the features of the open-chain form of the glucose molecule:", "opts": ["Five hydroxyl groups", "Carboxyl group", "Ketone group", "Four hydroxyl groups", "Six hydroxyl groups", "Aldehyde group"], "correct": [0, 5]}, {"topic": "Glucose", "q": "The cyclic forms of glucose are called:", "opts": ["para-glucose", "β-glucose", "meta-glucose", "γ-glucose", "ortho-glucose", "α-glucose"], "correct": [1, 5]}, {"topic": "Glucose", "q": "Select the correct statements about the structure of the glucose molecule:", "opts": ["glucose is insoluble in water", "in solution, a dynamic equilibrium is established between the open-chain and cyclic forms", "glucose is an aromatic compound", "the glucose molecule has no asymmetric carbon atoms", "the glucose molecule contains a benzene ring", "in the crystalline state, glucose exists in the cyclic form"], "correct": [1, 5]}, {"topic": "Glucose", "q": "Select the correct physical properties of glucose:", "opts": ["colorless crystalline solid", "has a strong smell of ammonia", "it does not form crystals", "virtually insoluble in water", "is a gas at STP", "readily soluble in water"], "correct": [0, 5]}, {"topic": "Fructose", "q": "Select the correct statements about fructose:", "opts": ["does not taste sweet", "does not dissolve in water", "is an isomer of glucose (has the same molecular formula)", "is a disaccharide", "contains an aldehyde group in its open-chain form", "is classified as a ketose"], "correct": [2, 5]}, {"topic": "Fructose", "q": "Select the correct statements about the behavior of fructose in qualitative tests:", "opts": ["Does not decolorize bromine water (unlike glucose).", "immediately forms a precipitate with [Ag(NH₃)₂]OH, without heating or isomerization", "Decolorizes bromine water faster than glucose does.", "does not give a red precipitate of Cu₂O when heated with Cu(OH)₂", "Does not react with any of these reagents under normal conditions.", "does not react with Cu(OH)₂ because it contains no hydroxyl groups"], "correct": [0, 3]}, {"topic": "Fructose", "q": "In nature, fructose is found mainly in:", "opts": ["natural gas.", "fruit", "oil", "honey", "wood", "cotton"], "correct": [1, 3]}, {"topic": "Fructose", "q": "Select the correct statements about the structure of the fructose molecule:", "opts": ["contains four hydroxyl groups", "contains an aldehyde group at the first carbon atom", "contains a ketone group at the second carbon atom", "contains six hydroxyl groups", "molecular formula: C₆H₁₂O₆", "is an aldohexose"], "correct": [2, 4]}, {"topic": "Fructose", "q": "Select the correct statements comparing glucose and fructose:", "opts": ["glucose is insoluble in water, whereas fructose is soluble", "neither has a sweet taste", "glucose and fructose are isomers", "both contain an aldehyde group", "both are disaccharides", "both are classified as hexose monosaccharides"], "correct": [2, 5]}, {"topic": "Ribose", "q": "Select the correct statements about ribose:", "opts": ["molecular formula C₆H₁₂O₆", "is classified as a hexose", "is classified as a pentose", "it is a disaccharide", "is a component of RNA molecules", "does not contain hydroxyl groups"], "correct": [2, 4]}, {"topic": "Ribose", "q": "Select the correct statements about the chemical structure of ribose:", "opts": ["is a disaccharide", "molecular formula C₅H₁₀O₅", "is classified as a ketopentose", "is classified as an aldopentose (contains an aldehyde group)", "cannot form a cyclic structure", "molecular formula C₆H₁₂O₆"], "correct": [1, 3]}, {"topic": "Ribose", "q": "Select the correct statements describing the similarities in the properties of ribose and glucose:", "opts": ["Unlike glucose, ribose is insoluble in water.", "Ribose does not undergo oxidation reactions.", "Like glucose, ribose contains an aldehyde group.", "Unlike glucose, ribose does not form cyclic structures.", "Ribose, like cellulose, is a polysaccharide.", "Like glucose, ribose gives a positive \"silver mirror\" test."], "correct": [2, 5]}, {"topic": "Ribose", "q": "Deoxyribose differs from ribose in that:", "opts": ["it is a disaccharide", "it does not contain any carbon atoms", "it is found in DNA molecules but not in RNA molecules", "it is a hexose, not a pentose", "it contains one more oxygen atom", "it has one fewer oxygen atom at the second carbon atom"], "correct": [2, 5]}, {"topic": "Sucrose", "q": "Select the correct statements about sucrose:", "opts": ["does not undergo hydrolysis", "is a disaccharide", "is not found in plants", "hydrolysis produces glucose and fructose", "is a monosaccharide", "does not dissolve in water"], "correct": [1, 3]}, {"topic": "Sucrose", "q": "Choose the correct statements about the reactivity of sucrose:", "opts": ["is classified as a reducing disaccharide", "contains a free aldehyde group", "reacts with Cu(OH)₂ at room temperature, showing the properties of a polyhydric alcohol", "readily gives a positive \"silver mirror\" test", "does not give a \"silver mirror\" reaction, as it does not contain a free aldehyde group", "reacts with Cu(OH)₂ on heating to form Cu₂O"], "correct": [2, 4]}, {"topic": "Sucrose", "q": "Products of sucrose hydrolysis:", "opts": ["fructose", "galactose", "glucose", "ribose", "acetic acid", "ethanol"], "correct": [0, 2]}, {"topic": "Sucrose", "q": "Select the correct statements about the structure of the sucrose molecule:", "opts": ["is a polysaccharide", "formed from α-glucose and β-fructose residues", "does not contain hydroxyl groups", "formed from three monosaccharide residues", "molecular formula C₁₂H₂₂O₁₁", "molecular formula C₆H₁₂O₆"], "correct": [1, 4]}, {"topic": "Sucrose", "q": "Select the reducing disaccharides:", "opts": ["fructose", "maltose", "starch", "lactose", "sucrose", "deoxyribose"], "correct": [1, 3]}, {"topic": "Lactose", "q": "Select the correct statements about lactose:", "opts": ["is a monosaccharide", "On hydrolysis, it yields glucose and galactose.", "is a polysaccharide", "It is found in wood.", "is a disaccharide", "It does not occur naturally."], "correct": [1, 4]}, {"topic": "Lactose", "q": "Select the correct statements about the reactivity of lactose:", "opts": ["It contains a free aldehyde group and is a reducing disaccharide.", "does not undergo hydrolysis", "does not react with ammoniacal silver nitrate solution (Tollens' reagent)", "does not react with Cu(OH)₂", "is a non-reducing disaccharide, like sucrose", "gives the \"silver mirror\" reaction"], "correct": [0, 5]}, {"topic": "Lactose", "q": "Products of lactose hydrolysis:", "opts": ["starch", "ribose", "glucose", "cellulose", "fructose", "galactose"], "correct": [2, 5]}, {"topic": "Lactose", "q": "Choose the correct statements comparing lactose and sucrose:", "opts": ["both are disaccharides", "both consist of glucose and fructose residues", "lactose is a reducing sugar, whereas sucrose is not", "hydrolysis of sucrose yields galactose", "both are polysaccharides", "both are insoluble in water"], "correct": [0, 2]}, {"topic": "Lactose", "q": "Select the correct statements about the properties of lactose:", "opts": ["it is found in the milk of mammals", "it is sweeter than sucrose", "it does not form crystals", "it is sparingly soluble in water", "it is poorly digested in the absence of the enzyme lactase", "does not undergo fermentation"], "correct": [0, 4]}, {"topic": "Starch", "q": "Select the correct statements about starch:", "opts": ["has the molecular formula (C₆H₁₀O₅)ₙ", "is formed from fructose residues", "dissolves readily in cold water", "is a polysaccharide", "does not occur in nature", "is a monosaccharide"], "correct": [0, 3]}, {"topic": "Starch", "q": "Qualitative test for starch:", "opts": ["the blue coloration disappears on heating and reappears on cooling", "\"silver mirror\" reaction", "decolorization of bromine water", "precipitation of AgCl", "reaction with iodine solution (appearance of a blue colour)", "reaction with Cu(OH)₂ on heating"], "correct": [0, 4]}, {"topic": "Starch", "q": "Select the correct statements about the structure of starch:", "opts": ["Consists of amylose and amylopectin.", "Does not contain glucose residues.", "It is a pure chemical compound with a fixed composition.", "Is not hydrolysed by enzymes.", "Amylose has a linear structure, whereas amylopectin has a branched structure.", "All starch molecules have the same relative molecular mass."], "correct": [0, 4]}, {"topic": "Starch", "q": "Select the correct statements about the hydrolysis of starch:", "opts": ["the product of complete hydrolysis is glucose", "hydrolysis of starch does not occur", "the hydrolysis product is fructose", "hydrolysis is catalysed by acids or enzymes", "the hydrolysis product is galactose", "the hydrolysis product is cellulose"], "correct": [0, 3]}, {"topic": "Starch", "q": "Select the correct statements about the properties and uses of starch:", "opts": ["is an aromatic compound", "is not absorbed by the human body", "forms a paste when heated with water", "is the monomer that makes up cellulose", "is used as a thickener in the food industry", "does not take part in esterification reactions"], "correct": [2, 4]}, {"topic": "Cellulose", "q": "Select the correct statements about cellulose:", "opts": ["Does not contain glucose residues.", "is a polysaccharide", "readily soluble in water", "is a disaccharide", "It has a linear molecular structure.", "Each repeating unit contains five hydroxyl groups."], "correct": [1, 4]}, {"topic": "Cellulose", "q": "Select the products formed in the esterification of cellulose:", "opts": ["Cellulose trinitrate (guncotton) — formed in the reaction of cellulose with nitric acid.", "Cellulose does not undergo esterification reactions.", "sorbitol", "glucose", "cellulose triacetate (formed on reaction with acetic anhydride)", "cellulose ether"], "correct": [0, 4]}, {"topic": "Cellulose", "q": "Select the correct statements about the hydrolysis and uses of cellulose:", "opts": ["artificial fibers (acetate rayon) are made from esterification products", "does not undergo hydrolysis", "has a simpler composition than glucose", "the human body can fully digest cellulose", "forms glucose on hydrolysis", "is not used in paper or textile production"], "correct": [0, 4]}, {"topic": "Cellulose", "q": "Select the correct statements that distinguish cellulose from starch:", "opts": ["cellulose is more soluble in water than starch", "cellulose and starch have the same molecular structure", "has only a linear structure, whereas starch has both linear and branched (amylopectin) structures", "starch is not hydrolyzed to glucose", "cellulose, like starch, is easily digested by the human body", "does not give a blue colour with iodine, unlike starch"], "correct": [2, 5]}];
+
+const LETTERS = ["A","B","C","D","E","F"];
+const CHECK_SVG = '<svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>';
+const CROSS_SVG = '<svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line></svg>';
+
+let current = 0;
+let selected = [];
+let revealed = false;
+let answers = new Array(QUESTIONS.length).fill(null);
+let score = 0;
+let startTime = null;
+let studentName = '';
+let attemptHistory = [];
+let reviewMode = false;
+let reviewQueue = [];
+let reviewPos = 0;
+let firstAttemptScore = null;
+let firstAttemptTotal = 0;
+let mistakesTotalCount = 0;
+
+const qNum = document.getElementById('qNum');'qTopic');
+const qText = document.getElementById('qText');'qHint');
+const optionsList = document.getElementById('optionsList');'prevBtn');'nextBtn');'selectCount');'progressFill');
+const scoreVal = document.getElementById('scoreVal');
+const scoreTotal = document.getElementById('scoreTotal');'quizCard');'finalCard');'startCard');'studentName');'startBtn');
+
+function formatDuration(ms){
+  const totalSeconds = Math.max(0, Math.round(ms / 1000));
+  const m = Math.floor(totalSeconds / 60);
+  const s = totalSeconds % 60;
+  return String(m).padStart(2,'0') + ':' + String(s).padStart(2,'0');
+}
+
+startBtn.addEventListener('click', () => {
+  studentName = studentNameInput.value.trim();
+  startTime = Date.now();
+  startCard.style.display = 'none';
+  quizCard.style.display = 'block';
+});
+studentNameInput.addEventListener('keydown', (e) => {
+  if(e.key === 'Enter') startBtn.click();
+});
+
+scoreTotal.textContent = QUESTIONS.length;
+
+function renderQuestion(){
+  const item = QUESTIONS[current];
+  const saved = answers[current];
+  selected = saved ? [...saved.selected] : [];
+  revealed = !!saved;
+
+  if(reviewMode){
+    qNum.textContent = "Error" + (reviewPos+1) + " / " + reviewQueue.length;
+  } else {
+    qNum.textContent = "No. " + String(current+1).padStart(2,'0') + " / " + QUESTIONS.length;
+  }
+  qTopic.textContent = item.topic;
+  qText.textContent = item.q;
+  qHint.style.display = revealed ? 'none' : 'block';
+
+  optionsList.innerHTML = '';
+  item.opts.forEach((opt, i) => {
+    const div = document.createElement('div');
+    div.className = 'opt';
+    div.innerHTML = '<span class="letter">'+LETTERS[i]+'</span><span class="label">'+opt+'</span><span class="status-icon"></span>';
+    div.addEventListener('click', () => handleOptionClick(i));
+    optionsList.appendChild(div);
+  });
+
+  updateOptionVisuals();
+  updateControls();
+  updateProgress();
+}
+
+function handleOptionClick(i){
+  if(revealed) return;
+  const idx = selected.indexOf(i);
+  if(idx > -1){
+    selected.splice(idx,1);
+  } else {
+    if(selected.length >= 2){
+      selected.shift();
+    }
+    selected.push(i);
+  }
+  updateOptionVisuals();
+  updateControls();
+}
+
+function updateOptionVisuals(){
+  const opts = optionsList.querySelectorAll('.opt');
+  opts.forEach((el, i) => {
+    const icon = el.querySelector('.status-icon');
+    icon.innerHTML = '';
+    el.classList.toggle('selected', selected.includes(i));
+    el.classList.toggle('locked', revealed);
+  });
+}
+
+function updateControls(){
+  clearTimeout(autoTimer);
+  nextBtn.style.display = (revealed && reviewMode) ? 'none' : '';
+  if(revealed){
+    selectCount.textContent = 'Answer submitted';
+    nextBtn.disabled = false;
+    nextBtn.textContent = 'Submit →';
+    if(reviewMode) autoTimer = setTimeout(advance, 2500);
+  } else {
+    selectCount.textContent = selected.length + '/ 2 selected';
+    nextBtn.disabled = selected.length !== 2;
+    nextBtn.textContent = 'Submit →';
+  }
+  if(reviewMode){
+    prevBtn.disabled = reviewPos === 0;
+  } else {
+    prevBtn.disabled = current === 0;
+  }
+}
+
+function updateProgress(){
+  if(reviewMode){
+    const pct = Math.max(2, Math.round(((reviewPos) / reviewQueue.length) * 100));
+    progressFill.style.width = pct + '%';
+    return;
+  }
+  const pct = Math.max(2, Math.round(((current) / QUESTIONS.length) * 100));
+  progressFill.style.width = pct + '%';
+}
+
+function recomputeScore(){
+  score = 0;
+  answers.forEach(a => { if(a && a.isCorrect) score++; });
+  scoreVal.textContent = score;
+}
+
+nextBtn.addEventListener('click', () => {
+  if(!revealed){
+    const item = QUESTIONS[current];
+    const correctSet = new Set(item.correct);
+    const selSet = new Set(selected);
+    const isCorrect = correctSet.size === selSet.size && [...correctSet].every(x => selSet.has(x));
+    answers[current] = { selected: [...selected], isCorrect };
+    revealed = true;
+    recomputeScore();
+    advance();
+    return;
+  }
+  advance();
+});
+
+let autoTimer = null;
+function advance(){
+  clearTimeout(autoTimer);
+  if(!revealed) return;
+  if(reviewMode){
+    if(reviewPos === reviewQueue.length - 1){
+      finishReview();
+    } else {
+      reviewPos++;
+      current = reviewQueue[reviewPos];
+      renderQuestion();
+    }
+    return;
+  }
+  if(current === QUESTIONS.length - 1){
+    showFinal();
+  } else {
+    current++;
+    renderQuestion();
+  }
+}
+
+prevBtn.addEventListener('click', () => {
+  clearTimeout(autoTimer);
+  if(reviewMode){
+    if(reviewPos > 0){
+      reviewPos--;
+      current = reviewQueue[reviewPos];
+      renderQuestion();
+    }
+    return;
+  }
+  if(current > 0){
+    current--;
+    renderQuestion();
+  }
+});
+
+function showFinal(){
+  quizCard.style.display = 'none';
+  finalCard.style.display = 'block';
+  progressFill.style.width = '100%';'ringSingle').style.display = 'flex';'ringsDual').style.display = 'none';
+  const pct = Math.round((score / QUESTIONS.length) * 100);
+  document.getElementById('finalPct').textContent = pct + '%';'ring').style.setProperty('--pct', pct);'finalResultScore').textContent = score;'finalResultTotal').textContent = QUESTIONS.length;
+  document.getElementById('finalResultPct').textContent = pct;
+  const elapsedMs = startTime ? (Date.now() - startTime) : 0;
+  document.getElementById('finalTimeVal').textContent = formatDuration(elapsedMs);'finalStudent');'finalStudentName').textContent = studentName;
+    finalStudent.style.display = 'block';
+  } else {
+    finalStudent.style.display = 'none';
+  }
+  let title = 'Test completed';'finalTitle').textContent = title;
+  document.getElementById('finalSub').innerHTML = 'Your answer is correct <span id="finalScore">' + score + '</span> out of' + QUESTIONS.length + 'questions';
+
+  const mistakesCount = QUESTIONS.length - score;
+  attemptHistory.push({
+    number: attemptHistory.length + 1,
+    name: studentName,
+    score: score,
+    total: QUESTIONS.length,
+    pct: pct,
+    time: formatDuration(elapsedMs),
+    mistakes: mistakesCount
+  });
+  renderAttempts();
+  updateMistakesLink();
+}
+
+function updateMistakesLink(){
+  const mistakesLink = document.getElementById('mistakesLink');
+  const mistakesCount = answers.reduce((n,a) => n + (a && !a.isCorrect ? 1 : 0), 0);
+  if(mistakesCount > 0){
+    document.getElementById('mistakesCount').textContent = mistakesCount;
+    mistakesLink.style.display = 'block';
+  } else {
+    mistakesLink.style.display = 'none';
+  }
+}
+
+function renderAttempts(){
+  const block = document.getElementById('attemptsBlock');'attemptsList');
+  if(attemptHistory.length === 0){
+    block.style.display = 'none';
+    return;
+  }
+  block.style.display = 'block';
+  list.innerHTML = attemptHistory.map(a =>
+    '<div class="attempt-row"><span class="attempt-num">Attempt No.'+a.number+'</span>'+
+    '<span>'+(a.name ? a.name + ' · ' : '')+'correct'+a.score+'out of'+a.total+' ('+a.pct+'%)'+' · '+a.time+'</span></div>'
+  ).join('');'mistakesBtn').addEventListener('click', () => {
+  const wrongIndices = [];
+  answers.forEach((a, idx) => { if(a && !a.isCorrect) wrongIndices.push(idx); });
+  if(wrongIndices.length === 0) return;
+  firstAttemptScore = score;
+  firstAttemptTotal = QUESTIONS.length;
+  mistakesTotalCount = wrongIndices.length;
+  reviewQueue = wrongIndices;
+  reviewPos = 0;
+  reviewMode = true;
+  wrongIndices.forEach(idx => { answers[idx] = null; });
+  current = reviewQueue[0];
+  finalCard.style.display = 'none';
+  quizCard.style.display = 'block';
+  renderQuestion();
+});
+
+function finishReview(){
+  reviewMode = false;
+  let mistakesCorrectNow = 0;
+  reviewQueue.forEach(idx => {
+    if(answers[idx] && answers[idx].isCorrect) mistakesCorrectNow++;
+  });
+  recomputeScore();
+  quizCard.style.display = 'none';
+  finalCard.style.display = 'block';
+
+  const pct1 = firstAttemptTotal ? Math.round((firstAttemptScore / firstAttemptTotal) * 100) : 0;
+  const pct2 = mistakesTotalCount ? Math.round((mistakesCorrectNow / mistakesTotalCount) * 100) : 0;
+
+  document.getElementById('ringSingle').style.display = 'none';'ringsDual').style.display = 'flex';'finalPct1').textContent = pct1 + '%';'ring1').style.setProperty('--pct', pct1);'finalPct2').textContent = pct2 + '%';'ring2').style.setProperty('--pct', pct2);'finalTitle').textContent = 'Error review complete';'finalSub').textContent = 'Corrected' + mistakesCorrectNow + 'out of' + mistakesTotalCount + 'errors';
+
+  const pctOverall = Math.round((score / QUESTIONS.length) * 100);
+  document.getElementById('finalResultScore').textContent = score;'finalResultPct').textContent = pctOverall;
+  updateMistakesLink();
+}
+
+document.getElementById('restartBtn').addEventListener('click', () => {
+  current = 0;
+  answers = new Array(QUESTIONS.length).fill(null);
+  score = 0;
+  scoreVal.textContent = 0;
+  startTime = null;
+  reviewMode = false;
+  reviewQueue = [];
+  reviewPos = 0;
+  firstAttemptScore = null;
+  firstAttemptTotal = 0;
+  mistakesTotalCount = 0;
+  document.getElementById('ringSingle').style.display = 'flex';'ringsDual').style.display = 'none';
+  studentNameInput.value = studentName;
+  startCard.style.display = 'block';
+  quizCard.style.display = 'none';
+  finalCard.style.display = 'none';
+  renderQuestion();
+});
+
+renderQuestion();</script>
+</div>
+<section aria-label="List of tasks" class="seo-tasks" id="taskList"><h2>Test questions: Carbohydrates — chemical properties</h2><p>Total questions: 50. You can take the test above, with answer checking and a review of your mistakes.</p>
+<article class="seo-task"><h3>Task 1 · Classification</h3><div class="seo-q">Select the substances that are monosaccharides:</div><ol class="seo-opts"><li>sucrose</li><li>fructose</li><li>starch</li><li>lactose</li><li>cellulose</li><li>ribose</li></ol></article>
+<article class="seo-task"><h3>Task 2 · Classification</h3><div class="seo-q">Select the substances that are disaccharides:</div><ol class="seo-opts"><li>starch</li><li>lactose</li><li>ribose</li><li>cellulose</li><li>glucose</li><li>sucrose</li></ol></article>
+<article class="seo-task"><h3>Task 3 · Classification</h3><div class="seo-q">Choose the substances that are polysaccharides:</div><ol class="seo-opts"><li>fructose</li><li>starch</li><li>ribose</li><li>cellulose</li><li>lactose</li><li>sucrose</li></ol></article>
+<article class="seo-task"><h3>Task 4 · Classification</h3><div class="seo-q">Select the pentoses from the carbohydrates listed:</div><ol class="seo-opts"><li>glucose</li><li>ribose</li><li>sucrose</li><li>fructose</li><li>starch</li><li>deoxyribose</li></ol></article>
+<article class="seo-task"><h3>Task 5 · Classification</h3><div class="seo-q">From the carbohydrates listed, select the hexoses:</div><ol class="seo-opts"><li>ribose</li><li>fructose</li><li>sucrose</li><li>glucose</li><li>starch</li><li>cellulose</li></ol></article>
+<article class="seo-task"><h3>Task 6 · Classification</h3><div class="seo-q">Select the substances that are classified as aldoses (sugars containing an aldehyde group in the open-chain form):</div><ol class="seo-opts"><li>fructose</li><li>sucrose</li><li>starch</li><li>ribose</li><li>cellulose</li><li>glucose</li></ol></article>
+<article class="seo-task"><h3>Task 7 · Classification</h3><div class="seo-q">Select the correct molecular formulae of the given carbohydrates:</div><ol class="seo-opts"><li>cellulose — C₆H₁₂O₆</li><li>glucose — C₆H₁₂O₆</li><li>starch: C₁₂H₂₂O₁₁</li><li>ribose — C₆H₁₂O₆</li><li>sucrose — C₆H₁₂O₆</li><li>fructose — C₆H₁₂O₆</li></ol></article>
+<article class="seo-task"><h3>Task 8 · Classification</h3><div class="seo-q">Select the substances that are isomers with the molecular formula C₆H₁₂O₆:</div><ol class="seo-opts"><li>sucrose</li><li>starch</li><li>fructose</li><li>ribose</li><li>glucose</li><li>cellulose</li></ol></article>
+<article class="seo-task"><h3>Task 9 · Classification</h3><div class="seo-q">Choose two disaccharides that yield glucose on hydrolysis:</div><ol class="seo-opts"><li>fructose</li><li>starch</li><li>cellulose</li><li>lactose</li><li>ribose</li><li>sucrose</li></ol></article>
+<article class="seo-task"><h3>Task 10 · Classification</h3><div class="seo-q">Choose two polysaccharides that yield only glucose on hydrolysis:</div><ol class="seo-opts"><li>cellulose</li><li>sucrose</li><li>ribose</li><li>lactose</li><li>starch</li><li>fructose</li></ol></article>
+<article class="seo-task"><h3>Task 11 · Glucose</h3><div class="seo-q">When glucose reacts with ammoniacal silver oxide solution (the "silver mirror" test), the product formed is:</div><ol class="seo-opts"><li>acetic acid</li><li>ammonium gluconate</li><li>glucaric acid</li><li>gluconic acid</li><li>silver</li><li>ethanol</li></ol></article>
+<article class="seo-task"><h3>Task 12 · Glucose</h3><div class="seo-q">Select the correct statements about the reaction of glucose with copper(II) hydroxide:</div><ol class="seo-opts"><li>on heating, a brick-red precipitate of Cu₂O is formed (test for the aldehyde group)</li><li>The reaction is possible only in the presence of ammonia.</li><li>At room temperature, a bright blue solution forms (a test for polyhydric alcohols).</li><li>The reaction occurs only on heating.</li><li>Glucose does not behave as an alcohol in this case.</li><li>The product of the reaction is always acetic acid.</li></ol></article>
+<article class="seo-task"><h3>Task 13 · Glucose</h3><div class="seo-q">Products of the alcoholic fermentation of glucose:</div><ol class="seo-opts"><li>lactic acid</li><li>carbon dioxide</li><li>acetic acid</li><li>butyric acid</li><li>ethanol</li><li>sorbitol</li></ol></article>
+<article class="seo-task"><h3>Task 14 · Glucose</h3><div class="seo-q">Select the correct statements about the fermentation of glucose:</div><ol class="seo-opts"><li>Only polysaccharides undergo fermentation.</li><li>CH₃COOH is produced during alcoholic fermentation</li><li>The fermentation of glucose is catalysed by enzymes.</li><li>Fructose cannot undergo fermentation.</li><li>CH₃CH(OH)COOH is produced during lactic acid fermentation</li><li>any type of fermentation produces only water and CO₂</li></ol></article>
+<article class="seo-task"><h3>Task 15 · Glucose</h3><div class="seo-q">Select the correct statements about the hydrogenation of glucose (glucose + H₂, cat. Ni):</div><ol class="seo-opts"><li>The product of the reaction is sorbitol (a hexahydric alcohol).</li><li>The product of the reaction is glycerol.</li><li>The reaction is classified as an oxidation reaction.</li><li>The product of the reaction is gluconic acid.</li><li>The reaction takes place without a catalyst.</li><li>The aldehyde group is reduced to a primary alcohol group.</li></ol></article>
+<article class="seo-task"><h3>Task 16 · Glucose</h3><div class="seo-q">Select the correct statements about the reaction of glucose with bromine water:</div><ol class="seo-opts"><li>fructose does not decolorize bromine water</li><li>the reaction does not occur, as glucose is not oxidized by bromine water</li><li>glucose decolorizes bromine water and is oxidized to gluconic acid</li><li>the reaction product is glucaric acid</li><li>the reaction confirms the presence of a ketone group in the molecule</li><li>the reaction occurs only with fructose</li></ol></article>
+<article class="seo-task"><h3>Task 17 · Glucose</h3><div class="seo-q">Select the correct statements about the complete oxidation of glucose in the body, C₆H₁₂O₆ + 6O₂ → 6CO₂ + 6H₂O:</div><ol class="seo-opts"><li>the products of the reaction are ethanol and carbon dioxide</li><li>12 moles of carbon dioxide are produced per 1 mole of glucose</li><li>the process releases energy that the organism needs</li><li>6 mol of oxygen are consumed for every 1 mol of glucose</li><li>the process is endothermic</li><li>12 moles of oxygen are consumed per 1 mole of glucose</li></ol></article>
+<article class="seo-task"><h3>Task 18 · Glucose</h3><div class="seo-q">The esterification of glucose (by reaction with acetic anhydride) leads to the formation of:</div><ol class="seo-opts"><li>Gluconic acid</li><li>An ester: glucose pentaacetate</li><li>A product in which all five OH groups are retained</li><li>A substance in which the hydroxyl groups are etherified</li><li>An ether</li><li>Sorbitol</li></ol></article>
+<article class="seo-task"><h3>Task 19 · Glucose</h3><div class="seo-q">Select the features of the open-chain form of the glucose molecule:</div><ol class="seo-opts"><li>Five hydroxyl groups</li><li>Carboxyl group</li><li>Ketone group</li><li>Four hydroxyl groups</li><li>Six hydroxyl groups</li><li>Aldehyde group</li></ol></article>
+<article class="seo-task"><h3>Task 20 · Glucose</h3><div class="seo-q">The cyclic forms of glucose are called:</div><ol class="seo-opts"><li>para-glucose</li><li>β-glucose</li><li>meta-glucose</li><li>γ-glucose</li><li>ortho-glucose</li><li>α-glucose</li></ol></article>
+<article class="seo-task"><h3>Task 21 · Glucose</h3><div class="seo-q">Select the correct statements about the structure of the glucose molecule:</div><ol class="seo-opts"><li>glucose is insoluble in water</li><li>in solution, a dynamic equilibrium is established between the open-chain and cyclic forms</li><li>glucose is an aromatic compound</li><li>the glucose molecule has no asymmetric carbon atoms</li><li>the glucose molecule contains a benzene ring</li><li>in the crystalline state, glucose exists in the cyclic form</li></ol></article>
+<article class="seo-task"><h3>Task 22 · Glucose</h3><div class="seo-q">Select the correct physical properties of glucose:</div><ol class="seo-opts"><li>colorless crystalline solid</li><li>has a strong smell of ammonia</li><li>it does not form crystals</li><li>virtually insoluble in water</li><li>is a gas at STP</li><li>readily soluble in water</li></ol></article>
+<article class="seo-task"><h3>Task 23 · Fructose</h3><div class="seo-q">Select the correct statements about fructose:</div><ol class="seo-opts"><li>does not taste sweet</li><li>does not dissolve in water</li><li>is an isomer of glucose (has the same molecular formula)</li><li>is a disaccharide</li><li>contains an aldehyde group in its open-chain form</li><li>is classified as a ketose</li></ol></article>
+<article class="seo-task"><h3>Task 24 · Fructose</h3><div class="seo-q">Select the correct statements about the behavior of fructose in qualitative tests:</div><ol class="seo-opts"><li>Does not decolorize bromine water (unlike glucose).</li><li>immediately forms a precipitate with [Ag(NH₃)₂]OH, without heating or isomerization</li><li>Decolorizes bromine water faster than glucose does.</li><li>does not give a red precipitate of Cu₂O when heated with Cu(OH)₂</li><li>Does not react with any of these reagents under normal conditions.</li><li>does not react with Cu(OH)₂ because it contains no hydroxyl groups</li></ol></article>
+<article class="seo-task"><h3>Task 25 · Fructose</h3><div class="seo-q">In nature, fructose is found mainly in:</div><ol class="seo-opts"><li>natural gas.</li><li>fruit</li><li>oil</li><li>honey</li><li>wood</li><li>cotton</li></ol></article>
+<article class="seo-task"><h3>Task 26 · Fructose</h3><div class="seo-q">Select the correct statements about the structure of the fructose molecule:</div><ol class="seo-opts"><li>contains four hydroxyl groups</li><li>contains an aldehyde group at the first carbon atom</li><li>contains a ketone group at the second carbon atom</li><li>contains six hydroxyl groups</li><li>molecular formula: C₆H₁₂O₆</li><li>is an aldohexose</li></ol></article>
+<article class="seo-task"><h3>Task 27 · Fructose</h3><div class="seo-q">Select the correct statements comparing glucose and fructose:</div><ol class="seo-opts"><li>glucose is insoluble in water, whereas fructose is soluble</li><li>neither has a sweet taste</li><li>glucose and fructose are isomers</li><li>both contain an aldehyde group</li><li>both are disaccharides</li><li>both are classified as hexose monosaccharides</li></ol></article>
+<article class="seo-task"><h3>Task 28 · Ribose</h3><div class="seo-q">Select the correct statements about ribose:</div><ol class="seo-opts"><li>molecular formula C₆H₁₂O₆</li><li>is classified as a hexose</li><li>is classified as a pentose</li><li>it is a disaccharide</li><li>is a component of RNA molecules</li><li>does not contain hydroxyl groups</li></ol></article>
+<article class="seo-task"><h3>Task 29 · Ribose</h3><div class="seo-q">Select the correct statements about the chemical structure of ribose:</div><ol class="seo-opts"><li>is a disaccharide</li><li>molecular formula C₅H₁₀O₅</li><li>is classified as a ketopentose</li><li>is classified as an aldopentose (contains an aldehyde group)</li><li>cannot form a cyclic structure</li><li>molecular formula C₆H₁₂O₆</li></ol></article>
+<article class="seo-task"><h3>Task 30 · Ribose</h3><div class="seo-q">Select the correct statements describing the similarities in the properties of ribose and glucose:</div><ol class="seo-opts"><li>Unlike glucose, ribose is insoluble in water.</li><li>Ribose does not undergo oxidation reactions.</li><li>Like glucose, ribose contains an aldehyde group.</li><li>Unlike glucose, ribose does not form cyclic structures.</li><li>Ribose, like cellulose, is a polysaccharide.</li><li>Like glucose, ribose gives a positive "silver mirror" test.</li></ol></article>
+<article class="seo-task"><h3>Task 31 · Ribose</h3><div class="seo-q">Deoxyribose differs from ribose in that:</div><ol class="seo-opts"><li>it is a disaccharide</li><li>it does not contain any carbon atoms</li><li>it is found in DNA molecules but not in RNA molecules</li><li>it is a hexose, not a pentose</li><li>it contains one more oxygen atom</li><li>it has one fewer oxygen atom at the second carbon atom</li></ol></article>
+<article class="seo-task"><h3>Task 32 · Sucrose</h3><div class="seo-q">Select the correct statements about sucrose:</div><ol class="seo-opts"><li>does not undergo hydrolysis</li><li>is a disaccharide</li><li>is not found in plants</li><li>hydrolysis produces glucose and fructose</li><li>is a monosaccharide</li><li>does not dissolve in water</li></ol></article>
+<article class="seo-task"><h3>Task 33 · Sucrose</h3><div class="seo-q">Choose the correct statements about the reactivity of sucrose:</div><ol class="seo-opts"><li>is classified as a reducing disaccharide</li><li>contains a free aldehyde group</li><li>reacts with Cu(OH)₂ at room temperature, showing the properties of a polyhydric alcohol</li><li>readily gives a positive "silver mirror" test</li><li>does not give a "silver mirror" reaction, as it does not contain a free aldehyde group</li><li>reacts with Cu(OH)₂ on heating to form Cu₂O</li></ol></article>
+<article class="seo-task"><h3>Task 34 · Sucrose</h3><div class="seo-q">Products of sucrose hydrolysis:</div><ol class="seo-opts"><li>fructose</li><li>galactose</li><li>glucose</li><li>ribose</li><li>acetic acid</li><li>ethanol</li></ol></article>
+<article class="seo-task"><h3>Task 35 · Sucrose</h3><div class="seo-q">Select the correct statements about the structure of the sucrose molecule:</div><ol class="seo-opts"><li>is a polysaccharide</li><li>formed from α-glucose and β-fructose residues</li><li>does not contain hydroxyl groups</li><li>formed from three monosaccharide residues</li><li>molecular formula C₁₂H₂₂O₁₁</li><li>molecular formula C₆H₁₂O₆</li></ol></article>
+<article class="seo-task"><h3>Task 36 · Sucrose</h3><div class="seo-q">Select the reducing disaccharides:</div><ol class="seo-opts"><li>fructose</li><li>maltose</li><li>starch</li><li>lactose</li><li>sucrose</li><li>deoxyribose</li></ol></article>
+<article class="seo-task"><h3>Task 37 · Lactose</h3><div class="seo-q">Select the correct statements about lactose:</div><ol class="seo-opts"><li>is a monosaccharide</li><li>On hydrolysis, it yields glucose and galactose.</li><li>is a polysaccharide</li><li>It is found in wood.</li><li>is a disaccharide</li><li>It does not occur naturally.</li></ol></article>
+<article class="seo-task"><h3>Task 38 · Lactose</h3><div class="seo-q">Select the correct statements about the reactivity of lactose:</div><ol class="seo-opts"><li>It contains a free aldehyde group and is a reducing disaccharide.</li><li>does not undergo hydrolysis</li><li>does not react with ammoniacal silver nitrate solution (Tollens' reagent)</li><li>does not react with Cu(OH)₂</li><li>is a non-reducing disaccharide, like sucrose</li><li>gives the "silver mirror" reaction</li></ol></article>
+<article class="seo-task"><h3>Task 39 · Lactose</h3><div class="seo-q">Products of lactose hydrolysis:</div><ol class="seo-opts"><li>starch</li><li>ribose</li><li>glucose</li><li>cellulose</li><li>fructose</li><li>galactose</li></ol></article>
+<article class="seo-task"><h3>Task 40 · Lactose</h3><div class="seo-q">Choose the correct statements comparing lactose and sucrose:</div><ol class="seo-opts"><li>both are disaccharides</li><li>both consist of glucose and fructose residues</li><li>lactose is a reducing sugar, whereas sucrose is not</li><li>hydrolysis of sucrose yields galactose</li><li>both are polysaccharides</li><li>both are insoluble in water</li></ol></article>
+<article class="seo-task"><h3>Task 41 · Lactose</h3><div class="seo-q">Select the correct statements about the properties of lactose:</div><ol class="seo-opts"><li>it is found in the milk of mammals</li><li>it is sweeter than sucrose</li><li>it does not form crystals</li><li>it is sparingly soluble in water</li><li>it is poorly digested in the absence of the enzyme lactase</li><li>does not undergo fermentation</li></ol></article>
+<article class="seo-task"><h3>Task 42 · Starch</h3><div class="seo-q">Select the correct statements about starch:</div><ol class="seo-opts"><li>has the molecular formula (C₆H₁₀O₅)ₙ</li><li>is formed from fructose residues</li><li>dissolves readily in cold water</li><li>is a polysaccharide</li><li>does not occur in nature</li><li>is a monosaccharide</li></ol></article>
+<article class="seo-task"><h3>Task 43 · Starch</h3><div class="seo-q">Qualitative test for starch:</div><ol class="seo-opts"><li>the blue coloration disappears on heating and reappears on cooling</li><li>"Silver mirror" test</li><li>decolorization of bromine water</li><li>precipitation of AgCl</li><li>reaction with iodine solution (appearance of a blue colour)</li><li>reaction with Cu(OH)₂ on heating</li></ol></article>
+<article class="seo-task"><h3>Task 44 · Starch</h3><div class="seo-q">Select the correct statements about the structure of starch:</div><ol class="seo-opts"><li>Consists of amylose and amylopectin.</li><li>Does not contain glucose residues.</li><li>It is a pure chemical compound with a fixed composition.</li><li>Is not hydrolysed by enzymes.</li><li>Amylose has a linear structure, whereas amylopectin has a branched structure.</li><li>All starch molecules have the same relative molecular mass.</li></ol></article>
+<article class="seo-task"><h3>Task 45 · Starch</h3><div class="seo-q">Select the correct statements about the hydrolysis of starch:</div><ol class="seo-opts"><li>the product of complete hydrolysis is glucose</li><li>hydrolysis of starch does not occur</li><li>the hydrolysis product is fructose</li><li>hydrolysis is catalysed by acids or enzymes</li><li>the hydrolysis product is galactose</li><li>the hydrolysis product is cellulose</li></ol></article>
+<article class="seo-task"><h3>Task 46 · Starch</h3><div class="seo-q">Select the correct statements about the properties and uses of starch:</div><ol class="seo-opts"><li>is an aromatic compound</li><li>is not absorbed by the human body</li><li>forms a paste when heated with water</li><li>is the monomer that makes up cellulose</li><li>is used as a thickener in the food industry</li><li>does not take part in esterification reactions</li></ol></article>
+<article class="seo-task"><h3>Task 47 · Cellulose</h3><div class="seo-q">Select the correct statements about cellulose:</div><ol class="seo-opts"><li>Does not contain glucose residues.</li><li>is a polysaccharide</li><li>readily soluble in water</li><li>is a disaccharide</li><li>It has a linear molecular structure.</li><li>Each repeating unit contains five hydroxyl groups.</li></ol></article>
+<article class="seo-task"><h3>Task 48 · Cellulose</h3><div class="seo-q">Select the products formed in the esterification of cellulose:</div><ol class="seo-opts"><li>Cellulose trinitrate (guncotton) — formed in the reaction of cellulose with nitric acid.</li><li>Cellulose does not undergo esterification reactions.</li><li>sorbitol</li><li>glucose</li><li>cellulose triacetate (formed on reaction with acetic anhydride)</li><li>cellulose ether</li></ol></article>
+<article class="seo-task"><h3>Task 49 · Cellulose</h3><div class="seo-q">Select the correct statements about the hydrolysis and uses of cellulose:</div><ol class="seo-opts"><li>artificial fibers (acetate rayon) are made from esterification products</li><li>does not undergo hydrolysis</li><li>has a simpler composition than glucose</li><li>the human body can fully digest cellulose</li><li>forms glucose on hydrolysis</li><li>is not used in paper or textile production</li></ol></article>
+<article class="seo-task"><h3>Task 50 · Cellulose</h3><div class="seo-q">Select the correct statements that distinguish cellulose from starch:</div><ol class="seo-opts"><li>cellulose is more soluble in water than starch</li><li>cellulose and starch have the same molecular structure</li><li>has only a linear structure, whereas starch has both linear and branched (amylopectin) structures</li><li>starch is not hydrolyzed to glucose</li><li>cellulose, like starch, is easily digested by the human body</li><li>does not give a blue colour with iodine, unlike starch</li></ol></article>
+</section>
+<nav aria-label="Navigation through tasks" class="task-pagination">
+<a class="nav-btn" href="/organika/10-aldegidy-i-ketony">← 10. Aldehydes and Ketones</a>
+<a class="nav-btn topic-btn" href="/organika">All tests: Organic Chemistry Tests</a>
+<a class="nav-btn" href="/organika/12-karbonovye-kisloty">12. Carboxylic Acids →</a>
+</nav>
+</main>
+<script src="/assets/js/test-runtime.js?v=2"></script>
+<footer class="rx-footer"><div class="rx-fcols"><div><h4>Sections</h4><a href="/">Home</a><a href="/ege">Exam Practice</a><a href="/organika">Organic Chemistry</a><a href="/trenazhery">Practice Quizzes</a><a href="/itogovye-raboty">Final Tests</a></div><div><h4>Reference Materials</h4><a href="/tablitsa-rastvorimosti">Solubility table</a><a href="/periodicheskaya-sistema">Periodic Table</a><a href="/kalkulyator">Calculator</a></div><div><h4>Chemistry Tutor</h4><a href="/repetitor-oge-khimiya">IGCSE Chemistry</a><a href="/repetitor-ege-khimiya">A-Level &amp; AP Chemistry</a><a href="/khimiya-dlya-studentov">University &amp; Pre-Med Chemistry</a><a href="/igcse-chemistry">IGCSE Chemistry</a></div><div><h4>Contact</h4><a href="https://t.me/reactifff" rel="noopener" target="_blank">t.me/reactifff</a></div></div></footer>
+<div class="rx-legal" style="box-sizing:border-box;width:100%;max-width:820px;margin:24px auto 0;padding:14px 16px 20px;font:400 12px/1.55 system-ui,sans-serif;letter-spacing:normal;text-transform:none;text-align:center;color:#7c8794;position:relative;z-index:1"><p style="margin:0 0 6px;font:inherit;color:inherit;text-align:center">© 2026 REACTIFFF (reactifff.com). Course structure and problem sets by Dr. Osman Ablialimov &amp; Irina Proshina. All rights reserved.</p><p style="margin:0;font:inherit;text-align:center"><a href="/privacy" style="color:inherit;text-decoration:underline">Privacy Policy</a></p></div>
+</body>
+</html>

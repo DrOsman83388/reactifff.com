@@ -1,0 +1,831 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Dienes (Alkadienes) Test: A-Level / AP Chemistry 2027 with Answers — REACTIFFF</title>
+<meta content='Take the online test on organic chemistry "Alkadienes" (A-Level / AP Chemistry format 2027). Check your knowledge of properties, synthesis, and reactions for free with explanations.' name="description"/>
+<link href="https://reactifff.com/organic-chemistry/4-alkadienes" rel="canonical"/>
+<meta content="article" property="og:type"/>
+<meta content="REACTIFFF — A-Level / AP Chemistry" property="og:site_name"/>
+<meta content='Dienes (Alkadienes) Test: A-Level / AP Chemistry 2027 with Answers — REACTIFFF' property="og:title"/>
+<meta content='Take the online test on organic chemistry "Alkadienes" (A-Level / AP Chemistry format 2027). Check your knowledge of properties, synthesis, and reactions for free with explanations.' property="og:description"/>
+<meta content="https://reactifff.com/organic-chemistry/4-alkadienes" property="og:url"/>
+<meta content="en_US" property="og:locale"/>
+<link href="/assets/css/style.css?v=5" rel="stylesheet"/>
+<link href="/assets/css/test-unify.css?v=2" rel="stylesheet"/>
+<style>
+:root{
+  --ink-900:#ffffff;
+  --ink-800:#ffffff;
+  --ink-700:#f2f2f2;
+  --paper:#000000;
+  --paper-dim:#3a3a3a;
+  --iodine:#000000;
+  --iodine-dim:#000000;
+  --correct:#2f8f4e;
+  --correct-glow:rgba(47,143,78,.30);
+  --wrong:#c0392b;
+  --wrong-glow:rgba(192,57,43,.30);
+  --line:rgba(0,0,0,.18);
+}
+*{box-sizing:border-box; font-family:'Times New Roman', Times, serif;}
+html,body{margin:0;padding:0;}
+body{
+  background:#ffffff;
+  color:var(--paper);
+  font-family:'Times New Roman', Times, serif;
+  min-height:100vh;
+  display:flex;
+  flex-direction:column;
+  align-items:center;
+  padding:32px 16px 64px;
+}
+
+.wrap{ width:100%; max-width:760px; position:relative; z-index:1; }
+
+.link-corner{
+  width:100%;
+  text-align:right;
+  margin-bottom:6px;
+}
+.link-corner a{
+  font-style:italic;
+  font-size:17px;
+  color:#000000;
+  text-decoration:none;
+  border-bottom:1px solid rgba(0,0,0,.35);
+}
+.link-corner a:hover{ border-bottom-color:#000000; }
+
+
+header.top{
+  display:flex; align-items:baseline; justify-content:space-between;
+  margin-bottom:22px; gap:12px; flex-wrap:wrap;
+}
+.eyebrow{
+  font-family:'Times New Roman', Times, serif;
+  font-size:14px; letter-spacing:.14em; text-transform:uppercase;
+  color:var(--iodine); opacity:.9;
+}
+h1{
+  font-family:'Times New Roman', Times, serif;
+  font-weight:600;
+  font-size:clamp(34px,5.5vw,48px);
+  margin:2px 0 0;
+  letter-spacing:-.01em;
+}
+.score-pill{
+  font-family:'Times New Roman', Times, serif;
+  font-size:16px;
+  background:rgba(64,224,208,.105);
+  border:1px solid var(--line);
+  border-radius:100px;
+  padding:8px 16px;
+  display:flex; align-items:center; gap:8px;
+  white-space:nowrap;
+}
+.score-pill b{color:var(--correct); font-weight:600;}
+
+
+.progress-rail{
+  height:6px; width:100%;
+  background:rgba(0,0,0,.08);
+  border-radius:4px; overflow:hidden;
+  margin-bottom:28px;
+  border:1px solid var(--line);
+}
+.progress-fill{
+  height:100%;
+  background:linear-gradient(90deg,var(--iodine-dim),var(--iodine));
+  width:2%;
+  transition:width .4s cubic-bezier(.4,0,.2,1);
+}
+
+
+.card{
+  background:rgba(64,224,208,.105);
+  border:1px solid var(--line);
+  border-radius:18px;
+  padding:32px 28px 26px;
+  position:relative;
+  overflow:hidden;
+}
+.card::before{
+  content:"";
+  position:absolute; top:0; left:0; right:0; height:3px;
+  background:linear-gradient(90deg,var(--iodine),transparent 70%);
+}
+.qmeta{
+  display:flex; align-items:center; gap:12px; margin-bottom:14px;
+}
+.qnum{
+  font-family:'Times New Roman', Times, serif;
+  font-size:20.8px; color:var(--iodine);
+  background:rgba(64,224,208,.105);
+  border:1px solid rgba(0,0,0,.35);
+  border-radius:8px;
+  padding:4px 10px;
+}
+.qtopic{
+  font-family:'Times New Roman', Times, serif;
+  font-size:18.2px; letter-spacing:.06em; text-transform:uppercase;
+  color:var(--paper); opacity:.55;
+}
+.qtext{
+  font-family:'Times New Roman', Times, serif;
+  font-weight:500;
+  font-size:clamp(16.1px,2.17vw,19.6px);
+  line-height:1.38;
+  margin:0 0 24px;
+}
+#quizCard .qtext{font-size:calc(2 * (clamp(16.1px,2.17vw,19.6px)))}
+.hint{
+  font-family:'Times New Roman', Times, serif;
+  font-size:9.8px;
+  color:var(--paper-dim);
+  margin:-16px 0 20px;
+  opacity:.7;
+}
+#quizCard .hint{font-size:calc(2 * (9.8px))}
+
+
+.options{ display:flex; flex-direction:column; gap:10px; }
+.opt{
+  display:flex; align-items:center; gap:14px;
+  text-align:left;
+  background:rgba(64,224,208,.105);
+  border:1px solid var(--line);
+  border-radius:12px;
+  padding:14px 16px;
+  cursor:pointer;
+  font-size:22.8px;
+  line-height:1.45;
+  color:var(--paper);
+  transition:border-color .18s, background .18s, transform .12s;
+  font-family:'Times New Roman', Times, serif;
+}
+.opt:hover:not(.locked){
+  border-color:rgba(0,0,0,.5);
+  background:rgba(64,224,208,.14);
+}
+.opt:active:not(.locked){ transform:scale(.995); }
+.opt .letter{
+  font-family:'Times New Roman', Times, serif;
+  font-size:19.2px; font-weight:600;
+  color:var(--iodine);
+  width:28.8px; height:28.8px; flex:0 0 28.8px;
+  border:1px solid rgba(0,0,0,.4);
+  border-radius:50%;
+  display:flex; align-items:center; justify-content:center;
+  transition:all .18s;
+}
+.opt .status-icon{
+  margin-left:auto; flex:0 0 auto;
+  width:22px; height:22px;
+  display:flex; align-items:center; justify-content:center;
+  opacity:0; transform:scale(.5);
+  transition:all .25s cubic-bezier(.34,1.56,.64,1);
+}
+.opt.selected{ border-color:var(--iodine); background:rgba(64,224,208,.105); }
+.opt.selected .letter{ background:var(--iodine); color:var(--ink-900); border-color:var(--iodine); }
+
+.opt.reveal-correct{
+  border-color:var(--correct);
+  background:rgba(79,174,111,.10);
+  box-shadow:0 0 0 1px var(--correct-glow), 0 0 18px -4px var(--correct-glow);
+}
+.opt.reveal-correct .letter{ background:var(--correct); color:var(--ink-900); border-color:var(--correct); }
+.opt.reveal-correct .status-icon{ opacity:1; transform:scale(1); color:var(--correct); }
+
+.opt.reveal-wrong{
+  border-color:var(--wrong);
+  background:rgba(226,96,79,.08);
+}
+.opt.reveal-wrong .letter{ background:var(--wrong); color:#ffffff; border-color:var(--wrong); }
+.opt.reveal-wrong .status-icon{ opacity:1; transform:scale(1); color:var(--wrong); }
+
+.opt.locked{ cursor:default; }
+.opt.locked:not(.reveal-correct):not(.reveal-wrong){ opacity:.55; }
+
+
+.controls{
+  display:flex; align-items:center; justify-content:space-between;
+  gap:12px; margin-top:24px;
+}
+.btn{
+  font-family:'Times New Roman', Times, serif;
+  font-size:16px; letter-spacing:.03em;
+  border-radius:10px; padding:12px 20px;
+  border:1px solid var(--line);
+  background:rgba(64,224,208,.105);
+  color:var(--paper);
+  cursor:pointer;
+  transition:all .18s;
+}
+.btn:hover:not(:disabled){ border-color:rgba(0,0,0,.4); background:rgba(64,224,208,.14); }
+.btn:disabled{ opacity:.3; cursor:not-allowed; }
+.btn.primary{
+  background:var(--iodine); border-color:var(--iodine); color:var(--ink-900); font-weight:600;
+}
+.btn.primary:hover:not(:disabled){ background:var(--iodine-dim); border-color:var(--iodine-dim); }
+.selectcount{
+  font-family:'Times New Roman', Times, serif; font-size:14px; color:var(--paper-dim); opacity:.7;
+}
+
+
+.final{
+  text-align:center; padding:60px 24px;
+}
+.final .ring{
+  width:150px; height:150px; margin:0 auto 28px;
+  border-radius:50%;
+  display:flex; align-items:center; justify-content:center;
+  background:conic-gradient(var(--correct) calc(var(--pct,0)*1%), rgba(0,0,0,.08) 0);
+  position:relative;
+}
+.final .ring::before{
+  content:""; position:absolute; inset:10px; border-radius:50%;
+  background:var(--ink-800);
+}
+.final .ring span{ position:relative; font-family:'Times New Roman', Times, serif; font-size:38px; font-weight:600; }
+.rings-dual{
+  display:flex; justify-content:center; align-items:flex-start;
+  gap:36px; flex-wrap:wrap; margin-bottom:28px;
+}
+.ring-single{ display:flex; justify-content:center; }
+.ring-single .ring{ margin:0 auto 28px; }
+.ring-item{ display:flex; flex-direction:column; align-items:center; gap:12px; }
+.ring-item .ring{ margin:0; }
+.ring-label{
+  font-family:'Times New Roman', Times, serif; font-size:15px;
+  color:var(--paper-dim);
+}
+.final h2{ font-family:'Times New Roman', Times, serif; font-size:34px; margin:0 0 10px; }
+.final p{ color:var(--paper-dim); font-size:18px; margin:0 0 28px; }
+.final-result{
+  font-weight:600; color:var(--paper); font-size:18px;
+  margin:-14px 0 28px !important;
+}
+.final-theme{
+  text-align:center;
+  font-size:29px;
+  font-weight:600;
+  letter-spacing:.01em;
+  margin:0 0 22px;
+  padding-bottom:14px;
+  border-bottom:1px solid var(--line);
+}
+.mistakes-link{
+  margin:-14px 0 22px !important;
+}
+.mistakes-link a{
+  font-style:italic;
+  font-size:17px;
+  color:#000000;
+  text-decoration:none;
+  border-bottom:1px solid rgba(0,0,0,.4);
+  cursor:pointer;
+}
+.mistakes-link a:hover{ border-bottom-color:#000000; }
+.attempts-block{
+  margin-top:34px;
+  padding-top:22px;
+  border-top:1px solid var(--line);
+  text-align:left;
+}
+.attempts-title{
+  font-size:16px; font-weight:600; margin-bottom:12px; text-align:center;
+}
+.attempts-list{ display:flex; flex-direction:column; gap:8px; }
+.attempt-row{
+  display:flex; align-items:center; justify-content:space-between;
+  gap:10px;
+  font-size:15px;
+  padding:8px 12px;
+  border:1px solid var(--line);
+  border-radius:8px;
+  background:rgba(0,0,0,.02);
+}
+.attempt-row .attempt-num{ font-weight:600; }
+
+
+.name-input{
+  width:100%;
+  font-family:'Times New Roman', Times, serif;
+  font-size:19px;
+  padding:14px 16px;
+  border:1px solid var(--line);
+  border-radius:12px;
+  background:rgba(64,224,208,.105);
+  color:var(--paper);
+  margin-bottom:20px;
+}
+.name-input:focus{ outline:none; border-color:#000000; }
+.name-input::placeholder{ color:var(--paper-dim); opacity:.6; }
+
+footer.foot{
+  margin-top:30px; text-align:center;
+  font-family:'Times New Roman', Times, serif;
+  font-size:13px; color:var(--paper-dim); opacity:.45;
+}
+
+@media (max-width:480px){
+  .card{ padding:24px 18px 20px; }
+  .controls{ flex-wrap:wrap; }
+}
+
+#restartBtn{display:none!important}
+</style>
+<script type="application/ld+json">{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://reactifff.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Organic Chemistry Tests",
+          "item": "https://reactifff.com/organic-chemistry"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "4. Alkadienes",
+          "item": "https://reactifff.com/organic-chemistry/4-alkadienes"
+        }
+      ]
+    },
+    {
+      "@type": "Quiz",
+      "name": "Organic Chemistry Test: Dienes (Alkadienes)",
+      "description": "Take the online organic chemistry test on \"Alkadienes\" (A-Level / AP Chemistry 2027 format). Test your knowledge of their properties, preparation and reactions for free, with explanations.",
+      "educationalLevel": "A-Level / AP Grade 11",
+      "about": "Chemistry",
+      "isAccessibleForFree": true,
+      "provider": {
+        "@type": "Organization",
+        "name": "REACTIFFF",
+        "url": "https://reactifff.com/"
+      },
+      "url": "https://reactifff.com/organic-chemistry/4-alkadienes",
+      "inLanguage": "ru"
+    }
+  ]
+}</script>
+<style id="seo-tasks-css">
+.seo-tasks{max-width:1000px;margin:36px auto 0;padding:0 4px;content-visibility:auto;contain-intrinsic-size:auto 1200px;font-family:'Times New Roman',Times,serif;color:#202a37}
+.seo-tasks>h2{font-size:22px;margin:0 0 6px}.seo-tasks>p{margin:0 0 16px;font-style:italic;color:#64707f;font-size:15px}
+.seo-task{border-top:1px solid #d7e1ee;padding:12px 0}.seo-task h3{font-size:17px;margin:0 0 6px}
+.seo-q{margin:0 0 6px;line-height:1.45}.seo-items,.seo-opts{margin:4px 0 0;padding-left:22px;line-height:1.5}
+.seo-items{list-style:none;padding-left:4px}.seo-opts li,.seo-items li{margin:2px 0}
+</style>
+<meta content="Ablialimov Osman Kurtsaytovich, Proshina Irina Vasilievna, REACTIFFF" name="author"/>
+<meta content="REACTIFFF (reactifff.com)" name="copyright"/>
+<script defer="" src="/assets/js/vk-gate.js?v=2"></script>
+<link href="/assets/css/rx-nav.css?v=2" rel="stylesheet"/>
+</head>
+<body class="test-page">
+<header class="subpage-header">
+<div class="container">
+<a class="brand-link" href="/">REACTIFFF</a>
+<nav aria-label="Breadcrumbs" class="breadcrumbs">
+<a href="/">Home</a> <span class="bc-sep">→</span> <a href="/organic-chemistry">Organic Chemistry Tests</a> <span class="bc-sep">→</span> <span aria-current="page" class="bc-current">4. Alkadienes</span>
+</nav><div aria-label="Website Sections" class="rx-sitenav" role="navigation"><a href="/exams">Exam Practice</a><a href="/organic-chemistry">Organic Chemistry</a><a href="/practice-quizzes">Practice Quizzes</a><a href="/final-tests">Final Tests</a><details><summary>Reference Materials</summary><div><a href="/solubility-table">Solubility table</a><a href="/periodic-table">Periodic Table</a><a href="/calculator">Calculator</a></div></details><details><summary>Tutor</summary><div><a href="/igcse-chemistry-tutor">IGCSE Chemistry</a><a href="/a-level-chemistry-tutor">A-Level &amp; AP Chemistry</a><a href="/university-chemistry">University &amp; Pre-Med Chemistry</a><a href="/igcse-chemistry">IGCSE Chemistry</a></div></details><a class="rx-vk" href="https://t.me/reactifff" rel="noopener" target="_blank">Telegram</a></div>
+</div>
+</header>
+<main class="container test-wrapper">
+<h1 class="test-h1">Organic Chemistry Test: Dienes (Alkadienes)</h1>
+<section class="org-theory-box" id="konsp" style="max-width:760px;margin:0 auto 24px;padding:20px 24px;border-radius:16px;background:rgba(64,224,208,.105);border:1px solid rgba(0,0,0,.18);color:#000;font-family:'Times New Roman',Times,serif;line-height:1.55;"><h2 style="margin:0 0 12px;font-size:22px;color:#000;">Revision Summary: Dienes (Alkadienes)</h2><ul style="margin:0 0 14px;padding-left:22px;font-size:17px;"><li style="margin-bottom:6px;">General formula CₙH₂ₙ₋₂ (functional group isomers of alkynes and cycloalkenes); the important conjugated dienes for A-Level / AP Chemistry are buta-1,3-diene (butadiene) and 2-methylbuta-1,3-diene (isoprene).</li><li style="margin-bottom:6px;">The addition of halogens and hydrogen halides (1 mole of Br₂ or HBr) occurs both at positions 1,2 (at low temperatures) and at positions 1,4 (on heating, with the double bond shifting to the center of the molecule).</li><li style="margin-bottom:6px;">The polymerization of buta-1,3-diene and isoprene yields synthetic rubbers, which are then vulcanized with sulfur to give vulcanized rubber.</li></ul><p style="margin:0;padding:12px 14px;border-radius:10px;background:#fff;border-left:3px solid #000;font-size:16px;"><strong>Important for A-Level / AP Chemistry:</strong> Lebedev synthesis: obtaining butadiene-1,3 from ethanol in one stage over a catalyst (ZnO + Al₂O₃, t): 2C₂H₅OH → CH₂=CH−CH=CH₂ + 2H₂O + H₂.</p></section>
+<div id="testApp">
+<div class="wrap">
+<header class="top">
+<div></div>
+<div style="display:none"><b id="scoreVal">0</b><span id="scoreTotal">0</span></div>
+</header>
+<div class="progress-rail"><div class="progress-fill" id="progressFill"></div></div>
+<div class="card start" id="startCard">
+<div class="qmeta">
+<span class="qnum">Before you begin</span>
+</div>
+<div class="qtext" style="margin-bottom:16px;">Enter your first and last name</div>
+<input autocomplete="off" class="name-input" id="studentName" placeholder="For example: John Smith" type="text"/>
+<div class="controls" style="justify-content:flex-end;">
+<button class="btn primary" id="startBtn">Start test →</button>
+</div>
+</div>
+<div class="card" id="quizCard" style="display:none;">
+<div class="qmeta">
+<span class="qnum" id="qNum">No. 01 / 50</span>
+<span class="qtopic" id="qTopic">Structure</span>
+</div>
+<div class="qtext" id="qText"></div>
+<div class="hint" id="qHint">Choose two options.</div>
+<div class="options" id="optionsList"></div>
+<div class="controls">
+<button class="btn" id="prevBtn">← Back</button>
+<span class="selectcount" id="selectCount"></span>
+<button class="btn primary" disabled="" id="nextBtn">Submit →</button>
+</div>
+</div>
+<div class="card final" id="finalCard" style="display:none;">
+<p style="text-align:center;margin:0 0 14px;"></p>
+<div class="final-theme">Alkadienes — buta-1,3-diene and isoprene (2-methylbuta-1,3-diene): structure, isomerism and chemical properties</div>
+<div class="ring-single" id="ringSingle">
+<div class="ring" id="ring"><span id="finalPct">0%</span></div>
+</div>
+<div class="rings-dual" id="ringsDual" style="display:none;">
+<div class="ring-item">
+<div class="ring" id="ring1"><span id="finalPct1">0%</span></div>
+<div class="ring-label">First attempt</div>
+</div>
+<div class="ring-item">
+<div class="ring" id="ring2"><span id="finalPct2">0%</span></div>
+<div class="ring-label">Error review</div>
+</div>
+</div>
+<h2 id="finalTitle">Test completed</h2>
+<p id="finalSub">You answered correctly <span id="finalScore">0</span> out of 50 questions</p>
+<p class="final-result" id="finalResult">Result: <span id="finalResultScore">0</span> out of <span id="finalResultTotal">50</span> (<span id="finalResultPct">0</span>%)</p>
+<p class="final-result" id="finalStudent" style="display:none;">Student: <span id="finalStudentName"></span></p>
+<p class="final-result" id="finalTime">Time taken: <span id="finalTimeVal">00:00</span></p>
+<p class="mistakes-link" id="mistakesLink" style="display:none;"><a href="javascript:void(0)" id="mistakesBtn">Review mistakes (<span id="mistakesCount">0</span>)</a></p>
+<button class="btn primary" id="restartBtn">Start over</button>
+<div class="attempts-block" id="attemptsBlock" style="display:none;">
+<div class="attempts-title">Attempt history</div>
+<div class="attempts-list" id="attemptsList"></div>
+</div>
+</div>
+<footer class="foot">Alkadienes · buta-1,3-diene · isoprene (2-methylbuta-1,3-diene) · conjugation · 1,2- and 1,4-addition · polymerisation · rubber</footer>
+</div>
+<script>
+const QUESTIONS = [{"topic": "Structure", "q": "Select the correct statements about the structure of the buta-1,3-diene molecule:", "opts": ["Buta-1,3-diene is an aliphatic hydrocarbon.", "All the carbon atoms in the buta-1,3-diene molecule are sp³ hybridised.", "The buta-1,3-diene molecule contains two double bonds separated by one single bond.", "The buta-1,3-diene molecule contains a triple bond.", "All the carbon atoms in buta-1,3-diene are sp hybridised.", "The molecular formula of buta-1,3-diene is C₄H₆"], "correct": [2, 5]}, {"topic": "Structure", "q": "Select the correct statements about the hybridisation of carbon atoms in the buta-1,3-diene molecule:", "opts": ["the carbon atoms are sp³ hybridized", "The bond angle at sp²-hybridised carbon atoms is close to 120°.", "The molecule contains sp-hybridized carbon atoms.", "The buta-1,3-diene molecule has a tetrahedral structure.", "sp² hybridization rules out the formation of π bonds", "All four carbon atoms are sp² hybridised."], "correct": [1, 5]}, {"topic": "Structure", "q": "Select the correct statements about the conjugated system in the buta-1,3-diene molecule:", "opts": ["Due to conjugation, the C2-C3 bond is shorter than a typical C-C single bond.", "The C2-C3 bond is a pure single bond, and its length does not differ from that of a typical C-C bond in alkanes.", "The π-electrons of the C1=C2 and C3=C4 double bonds are delocalized over the four-carbon chain.", "Electron delocalisation is possible only in aromatic compounds.", "A conjugated system exists only in molecules with isolated double bonds.", "The buta-1,3-diene molecule does not contain delocalized π-electrons."], "correct": [0, 2]}, {"topic": "Structure", "q": "Select the correct statements about the spatial structure of buta-1,3-diene:", "opts": ["The buta-1,3-diene molecule is always bent at an angle of 109°28'.", "All the carbon atoms and the hydrogen atoms bonded to them lie in the same plane.", "The buta-1,3-diene molecule cannot have a planar structure because of sp³ hybridization.", "In its most stable conformation, the buta-1,3-diene molecule is planar.", "The buta-1,3-diene molecule is tetrahedral.", "The spatial structure of a molecule is unrelated to the conjugation of its π-electrons."], "correct": [1, 3]}, {"topic": "Structure", "q": "Select the correct statements about the structure of the isoprene (2-methylbuta-1,3-diene) molecule:", "opts": ["The isoprene (2-methylbuta-1,3-diene) molecule has only one double bond.", "Isoprene is 2-methylbuta-1,3-diene.", "The isoprene (2-methylbuta-1,3-diene) molecule does not contain a conjugated system of double bonds.", "Isoprene is an alkane.", "Isoprene has the molecular formula C₄H₆.", "Isoprene has the molecular formula C₅H₈."], "correct": [1, 5]}, {"topic": "Structure", "q": "Select the correct statements about the number of σ and π bonds in a molecule of buta-1,3-diene, CH₂=CH–CH=CH₂:", "opts": ["The molecule has three π-bonds.", "There are no π-bonds in the molecule.", "The molecule has eleven σ-bonds.", "The molecule has nine σ-bonds.", "The molecule has two π-bonds.", "The molecule has seven σ-bonds."], "correct": [3, 4]}, {"topic": "Classification", "q": "Select the correct statements about the classification of alkadienes according to the relative positions of their double bonds:", "opts": ["Dienes in which both double bonds are on the same carbon atom are called cumulated dienes.", "Buta-1,3-diene is a cumulated diene.", "Isolated dienes are not classed as alkadienes.", "Isoprene is a diene with isolated double bonds.", "Dienes in which the double bonds are separated by one single bond are called conjugated dienes.", "All dienes, regardless of their structure, show the same reactivity."], "correct": [0, 4]}, {"topic": "Classification", "q": "Select the conjugated dienes:", "opts": ["hexa-1,5-diene", "Propadiene (allene).", "penta-1,4-diene", "2-methylbuta-1,3-diene", "buta-1,3-diene", "penta-1,2-diene"], "correct": [3, 4]}, {"topic": "Classification", "q": "Select the correct statements about the general molecular formula of alkadienes:", "opts": ["The general formula of alkadienes is the same as that of alkanes, CₙH₂ₙ₊₂", "Alkadienes contain two more hydrogen atoms than alkenes with the same number of carbon atoms.", "The general formula of alkadienes, which contain two double bonds, is CₙH₂ₙ₋₂", "Alkadienes and cycloalkanes always have the same general formula.", "Alkadienes have the same general formula as alkynes.", "Isoprene, C₅H₈, does not fit the general formula of alkadienes, CₙH₂ₙ₋₂."], "correct": [2, 4]}, {"topic": "Classification", "q": "Select the correct statements about alkadienes as a class of compounds:", "opts": ["Alkadienes are named using the suffix -diene.", "Alkadienes and alkanes have the same chemical properties.", "Alkadienes cannot undergo addition reactions.", "Alkadienes are unsaturated hydrocarbons.", "Alkadienes are saturated hydrocarbons.", "The suffix -diene indicates the presence of three double bonds in the molecule."], "correct": [0, 3]}, {"topic": "Nomenclature", "q": "Select the correct IUPAC rules for naming alkadienes:", "opts": ["The main chain is numbered so that the double bonds receive the lowest possible locants.", "The name of an alkadiene does not include the numbers of the carbon atoms at which the double bonds begin.", "The name does not indicate the position of the double bonds.", "The suffix -diene is placed at the beginning of the name, before the root.", "Chain numbering always starts from the middle of the molecule.", "The main chain is chosen so that it contains both double bonds."], "correct": [0, 5]}, {"topic": "Nomenclature", "q": "Select the correct names for the compound CH₂=CH-CH=CH₂:", "opts": ["2-methylpropene", "Buta-1,3-diyne.", "buta-1,3-diene", "Buta-1,3-diene.", "isoprene", "buta-1,3-diene"], "correct": [2, 5]}, {"topic": "Nomenclature", "q": "Select the correct names for the compound CH₂=C(CH₃)-CH=CH₂:", "opts": ["2-methylbuta-1,3-diene", "From the list provided, select two substances that are homologues of 2,3-dimethylbutane.", "isobutylene", "penta-1,3-diene", "isoprene", "buta-1,3-diene"], "correct": [0, 4]}, {"topic": "Nomenclature", "q": "Select the correct statements about the name penta-1,3-diene (CH₂=CH-CH=CH-CH₃):", "opts": ["The molecular formula of the substance is C₅H₈", "the substance is a cumulated diene", "the double bonds are located between carbon atoms 2 and 3 and between carbon atoms 4 and 5", "penta-1,3-diene is not an unsaturated hydrocarbon", "the penta-1,3-diene molecule does not contain a conjugated system of double bonds", "the main chain contains five carbon atoms"], "correct": [0, 5]}, {"topic": "Nomenclature", "q": "Select the correct statements about the systematic name 2-methylbuta-1,3-diene:", "opts": ["there is only one double bond in the molecule", "a methyl substituent is attached to the second carbon atom", "the substance does not have a trivial name", "the main chain contains five carbon atoms", "the main chain contains four carbon atoms", "the methyl substituent is located on the first carbon atom"], "correct": [1, 4]}, {"topic": "Isomerism", "q": "Select the correct statements about structural isomerism in alkadienes:", "opts": ["Positional isomerism of multiple bonds is impossible in dienes.", "Alkadienes exhibit chain isomerism.", "Alkadienes do not exhibit functional group isomerism.", "Buta-1,3-diene has no structural isomers.", "Alkadienes cannot be isomers of alkynes.", "Alkadienes exhibit positional isomerism with respect to their double bonds."], "correct": [1, 5]}, {"topic": "Isomerism", "q": "Select the correct statements about functional group isomerism involving alkadienes:", "opts": ["Alkadienes and cycloalkenes never have the same molecular formula.", "Functional group isomerism is shown only by alkanes.", "Alkynes always have a higher molecular mass than dienes with the same number of carbon atoms.", "Buta-1,3-diene and but-1-yne are functional group isomers (both are C₄H₆).", "Buta-1,3-diene and butane are isomers.", "Alkadienes and alkynes with the same number of carbon atoms have the same general formula, CₙH₂ₙ₋₂."], "correct": [3, 5]}, {"topic": "Isomerism", "q": "Select the substances that are isomers of isoprene (C₅H₈):", "opts": ["pentane", "From the list provided, select two substances that are homologues of 2,3-dimethylbutane.", "pent-1-ene", "pent-1-ene", "buta-1,3-diene", "penta-1,3-diene"], "correct": [3, 5]}, {"topic": "Isomerism", "q": "Select the correct statements about the isomerism of dienes with the formula C₅H₈:", "opts": ["Isomeric dienes have different molecular formulae.", "Penta-1,3-diene and pentane are isomers.", "Isoprene and pent-1-yne are homologues.", "All dienes necessarily have cis–trans isomers.", "Penta-1,3-diene and penta-1,4-diene are position isomers that differ in the location of their double bonds.", "Isoprene and penta-1,3-diene are chain isomers."], "correct": [4, 5]}, {"topic": "Isomerism", "q": "Select the correct statements about the geometric isomers of polyisoprene:", "opts": ["Gutta-percha is trans-1,4-polyisoprene.", "The <i>cis</i> and <i>trans</i> isomers of polyisoprene do not differ in their physical properties.", "Natural rubber and gutta-percha are the same substance and have identical properties.", "Natural rubber is the <i>trans</i> isomer of polyisoprene.", "Gutta-percha has the same high elasticity as natural rubber.", "Natural rubber is cis-1,4-polyisoprene."], "correct": [0, 5]}, {"topic": "Physical properties", "q": "Select the correct statements about the physical properties of buta-1,3-diene:", "opts": ["At room temperature and pressure, 1,3-butadiene is a colorless gas.", "Buta-1,3-diene is a solid under normal conditions.", "Buta-1,3-diene does not burn.", "Buta-1,3-diene is insoluble in organic solvents such as ethanol.", "Buta-1,3-diene is readily soluble in water.", "Buta-1,3-diene has a characteristic pungent odour."], "correct": [0, 5]}, {"topic": "Physical properties", "q": "Select the correct statements about the physical states of dienes under standard conditions:", "opts": ["Buta-1,3-diene and isoprene are readily soluble in water.", "Buta-1,3-diene is a gas.", "Isoprene is a liquid.", "Isoprene is a solid.", "Buta-1,3-diene is a liquid.", "Buta-1,3-diene and isoprene are denser than water."], "correct": [1, 2]}, {"topic": "Physical properties", "q": "Select the correct statements about the solubility of alkadienes:", "opts": ["alkadienes form hydrogen bonds with water molecules", "alkadienes dissociate into ions in aqueous solution", "alkadienes are strong electrolytes and are readily soluble in water", "alkadienes are readily soluble in nonpolar organic solvents", "alkadienes are more soluble in water than alcohols are", "like other hydrocarbons, alkadienes are poorly soluble in water"], "correct": [3, 5]}, {"topic": "Physical properties", "q": "Select the correct statements about the trends in the physical properties of alkadienes with increasing relative molecular mass:", "opts": ["Isoprene (C₅H₈) has a higher boiling point than buta-1,3-diene (C₄H₆).", "buta-1,3-diene has a higher boiling point than isoprene", "all alkadienes have the same boiling point", "an increase in relative molecular mass always lowers the boiling point of hydrocarbons", "the boiling points of alkadienes generally increase as the number of carbon atoms increases", "Select the correct statements about qualitative tests for alkadienes:"], "correct": [0, 5]}, {"topic": "Chemical Properties", "q": "Select the correct statements about the chemical properties of alkadienes:", "opts": ["Conjugated dienes can undergo both 1,2- and 1,4-addition.", "Addition reactions of alkadienes occur at only one of the two double bonds and never involve the entire conjugated system.", "Alkadienes are less reactive than alkanes.", "Alkadienes react only with water.", "Alkadienes are chemically inert and do not undergo addition reactions.", "As unsaturated hydrocarbons, alkadienes readily undergo addition reactions."], "correct": [0, 5]}, {"topic": "Chemical Properties", "q": "Select the correct statements about the addition of bromine to buta-1,3-diene:", "opts": ["1,4-Addition of bromine to buta-1,3-diene is not possible.", "1,2-Addition of bromine gives 3,4-dibromobut-1-ene (CH₂Br-CHBr-CH=CH₂)", "Bromine water is not decolorized by buta-1,3-diene.", "1,4-Addition of bromine gives 1,4-dibromobut-2-ene (CH₂Br-CH=CH-CH₂Br)", "The reaction of buta-1,3-diene with bromine is classified as a substitution reaction.", "When 1,3-butadiene reacts with bromine, tetrabromobutane is always the only product."], "correct": [1, 3]}, {"topic": "Chemical Properties", "q": "Select the correct statements about the hydrogenation of isoprene (2-methylbuta-1,3-diene):", "opts": ["Complete hydrogenation of isoprene produces pentane.", "Complete hydrogenation of isoprene produces 2-methylbut-2-ene.", "2 moles of hydrogen are consumed per 1 mole of isoprene during complete hydrogenation.", "Complete hydrogenation of isoprene consumes 3 moles of hydrogen per mole of isoprene.", "1 mole of hydrogen is consumed per mole of isoprene during complete hydrogenation.", "Complete hydrogenation of isoprene produces 2-methylbutane."], "correct": [2, 5]}, {"topic": "Chemical Properties", "q": "Select the correct statements about the hydrogenation of buta-1,3-diene:", "opts": ["Complete hydrogenation of buta-1,3-diene in the presence of a catalyst (Ni, Pt) produces butane.", "The hydrogenation of buta-1,3-diene is classified as a substitution reaction.", "Dienes undergo hydrogenation without a catalyst.", "The hydrogenation of buta-1,3-diene is accompanied by the release of oxygen.", "The complete hydrogenation of buta-1,3-diene always gives only butyne.", "The hydrogenation of buta-1,3-diene can proceed in stages, with butene formed as an intermediate."], "correct": [0, 5]}, {"topic": "Chemical Properties", "q": "Select the correct statements about the reaction of buta-1,3-diene with hydrogen bromide:", "opts": ["The reaction can proceed via 1,4-addition, forming 1-bromobut-2-ene.", "Buta-1,3-diene does not react with hydrogen halides.", "The product of the reaction with hydrogen bromide contains no bromine atoms.", "The addition of HBr to buta-1,3-diene is classified as an elimination reaction.", "The reaction proceeds exclusively via a free-radical substitution mechanism.", "The reaction can proceed via 1,2-addition, forming 3-bromobut-1-ene."], "correct": [0, 5]}, {"topic": "Chemical Properties", "q": "Select the correct statements about the polymerisation of dienes (alkadienes):", "opts": ["The polymerization of alkadienes is classified as a substitution reaction.", "The polymerization of buta-1,3-diene produces a synthetic rubber (polybutadiene).", "The polymerization of dienes is possible only in the presence of acids.", "Alkadienes cannot undergo polymerisation.", "The product of the polymerization of butadiene is always a liquid of low molecular mass.", "The polymerization of dienes proceeds through the opening of double bonds and the formation of long-chain macromolecules."], "correct": [1, 5]}, {"topic": "Chemical Properties", "q": "Select the correct statements about the polymerisation of 2-methylbuta-1,3-diene (isoprene):", "opts": ["The polymerization of isoprene is the basis for the formation of natural rubber.", "Synthetic polyisoprene cannot be used in rubber production.", "The repeating unit of natural rubber is the cis-1,4-isoprene unit.", "Isoprene polymerises only by 1,2-addition.", "Isoprene cannot be polymerized because it lacks a conjugated system.", "The product of the polymerisation of isoprene is not elastic."], "correct": [0, 2]}, {"topic": "Chemical Properties", "q": "Select the correct statements about the reaction of buta-1,3-diene with excess bromine:", "opts": ["2 moles of bromine are consumed per 1 mole of buta-1,3-diene.", "The reaction is accompanied by the release of hydrogen bromide.", "1 mole of bromine is consumed per mole of buta-1,3-diene.", "1,2,3,4-tetrabromobutane is formed.", "Bromobutane is formed.", "1,4-Dibromobut-2-ene is formed."], "correct": [0, 3]}, {"topic": "Chemical Properties", "q": "Select the correct statements about the reaction of dienes (alkadienes) with chlorine:", "opts": ["the product of the reaction of chlorine with butadiene contains no chlorine atoms", "chlorine can add to 1,3-butadiene by both 1,2- and 1,4-addition", "the addition of chlorine to dienes is classified as an elimination reaction", "under ambient conditions, chlorine adds to dienes across the double bonds", "chlorine does not react with alkadienes under any conditions", "dienes can be chlorinated only in the absence of light and catalysts"], "correct": [1, 3]}, {"topic": "Chemical Properties", "q": "proves that there are no multiple bonds in the molecule", "opts": ["The reaction with KMnO₄ proves that there are no multiple bonds in the molecule", "unlike alkenes, alkadienes do not react with bromine water", "decolorization of bromine water indicates that the substance is saturated", "as unsaturated compounds, alkadienes decolorize bromine water", "alkadienes are chemically inert towards oxidizing agents", "Select the correct statements about natural rubber:"], "correct": [1, 4]}, {"topic": "Chemical Properties", "q": "Select the correct statements about the combustion of alkadienes:", "opts": ["Alkadienes do not burn.", "Oxygen is not consumed during the combustion of alkadienes.", "Complete combustion of alkadienes produces carbon dioxide and water.", "The product of the complete combustion of alkadienes is carbon monoxide, CO.", "The combustion of alkadienes is exothermic.", "The product of the combustion of alkadienes is methanol."], "correct": [2, 4]}, {"topic": "Chemical Properties", "q": "Select the correct statements about the equation for the combustion of buta-1,3-diene: C₄H₆ + 5.5O₂ → 4CO₂ + 3H₂O:", "opts": ["The complete combustion of one mole of buta-1,3-diene requires 5.5 moles of oxygen.", "No oxygen is consumed during the combustion of butadiene.", "The product of the reaction is ethanol.", "The reaction produces four moles of water.", "The reaction produces four moles of carbon dioxide.", "The combustion of butadiene does not release heat."], "correct": [0, 4]}, {"topic": "Chemical Properties", "q": "Select the correct statements comparing buta-1,3-diene with butane:", "opts": ["Buta-1,3-diene and butane have the same molecular formula", "Buta-1,3-diene decolourises bromine water, whereas butane does not", "Buta-1,3-diene undergoes polymerisation, whereas butane does not", "Both buta-1,3-diene and butane undergo addition reactions.", "Both buta-1,3-diene and butane decolorize potassium permanganate solution.", "The butane molecule contains π bonds."], "correct": [1, 2]}, {"topic": "Synthesis", "q": "Select the correct statements about the Lebedev process (S.V. Lebedev's method) for producing buta-1,3-diene:", "opts": ["The Lebedev process was of no industrial importance", "The reaction takes place at room temperature without a catalyst.", "The Lebedev process uses methane as its feedstock", "Overall equation for the reaction: 2C₂H₅OH → CH₂=CH-CH=CH₂ + 2H₂O + H₂", "The product of the reaction carried out by the Lebedev process is methane.", "The method is based on the catalytic conversion of ethanol"], "correct": [3, 5]}, {"topic": "Synthesis", "q": "Select the correct statements about the production of buta-1,3-diene by the dehydrogenation of butane:", "opts": ["Dehydrogenation of butane to butadiene occurs without heating.", "Dehydrogenation increases the number of hydrogen atoms in a molecule.", "The product of butane dehydrogenation is exclusively propane.", "Dehydrogenation of butane proceeds in two stages, with butene formed as an intermediate.", "Dehydrogenation of butane involves the addition of hydrogen.", "The dehydrogenation of butane to butadiene is carried out by heating in the presence of catalysts."], "correct": [3, 5]}, {"topic": "Synthesis", "q": "Select the correct statements about the industrial production of isoprene:", "opts": ["Isoprene is obtained by the catalytic dehydrogenation of 2-methylbutane (isopentane).", "Isopentane and isoprene have the same molecular formula.", "The production of isoprene by dehydrogenation is of no industrial importance.", "Dehydrogenation of isopentane is accompanied by the addition of hydrogen to the molecule.", "The dehydrogenation of isopentane proceeds with the elimination of hydrogen molecules.", "Isoprene is obtained exclusively from methane."], "correct": [0, 4]}, {"topic": "Synthesis", "q": "Select the correct statements about the industrial sources of alkadienes:", "opts": ["Dienes cannot be obtained from the products of petroleum pyrolysis.", "The feedstocks for the industrial production of dienes are products of oil and natural gas processing.", "In industry, alkadienes are obtained exclusively from water.", "Buta-1,3-diene and isoprene are obtained as by-products of oil refining and hydrocarbon pyrolysis.", "Alkadienes are obtained by the electrolysis of molten salts.", "Plant raw materials are the only source of dienes."], "correct": [1, 3]}, {"topic": "Synthesis", "q": "Select the correct statements about the preparation of dienes by dehydrohalogenation:", "opts": ["An alcoholic solution of alkali is used for the addition of a hydrogen halide.", "The elimination of a hydrogen halide is classed as an addition reaction.", "The product of the elimination of HBr from dibromobutane cannot be butadiene.", "Elimination (dehydrohalogenation) reactions result in the formation of multiple bonds.", "Elimination reactions increase the degree of unsaturation of a molecule.", "When dibromoalkanes are treated with an alcoholic solution of alkali, hydrogen bromide can be eliminated to form dienes."], "correct": [3, 5]}, {"topic": "Synthesis", "q": "Select the correct statements about the industrial importance of the methods used to produce dienes:", "opts": ["producing dienes from petroleum products is not economically viable", "dehydrogenation of hydrocarbons has no connection with the production of raw materials for rubber", "dehydrogenation of saturated hydrocarbons is one of the main industrial methods of producing dienes", "industrial methods of diene production are not used in rubber manufacture", "petroleum pyrolysis products are an important source of butadiene", "all industrial methods of producing dienes are based exclusively on electrolysis"], "correct": [2, 4]}, {"topic": "Rubber", "q": "the macromolecules of natural rubber consist of isoprene units joined in a cis-1,4 arrangement", "opts": ["natural rubber is obtained exclusively by synthetic methods", "natural rubber is found in the latex of the Pará rubber tree (Hevea brasiliensis)", "natural rubber consists of methane molecules", "natural rubber is a low-molecular-mass substance", "natural rubber does not contain any multiple bonds", "Select the correct statements about the dehydrogenation of alkanes as a method of producing alkynes:"], "correct": [0, 2]}, {"topic": "Rubber", "q": "Choose the correct statements about the vulcanisation of rubber:", "opts": ["Vulcanization forms cross-links (disulfide bridges) between polymer chains.", "Vulcanization is carried out using chlorine instead of sulfur.", "Vulcanization is the reaction of raw rubber with sulfur to form vulcanized rubber.", "Vulcanization reduces the strength and elasticity of rubber.", "Vulcanized rubber is obtained by dissolving raw rubber in water.", "The vulcanization process does not depend on the presence of double bonds in rubber."], "correct": [0, 2]}, {"topic": "Rubber", "q": "Select the correct statements about the differences between rubbers and elastomers:", "opts": ["Vulcanized rubber is less heat-resistant than unvulcanized rubber.", "Vulcanization reduces the number of cross-links between macromolecules.", "Vulcanized rubber has greater mechanical strength than unvulcanized rubber.", "Vulcanized rubber does not contain any sulfur atoms.", "Vulcanized rubber is formed by vulcanizing raw rubber with sulfur.", "Vulcanized rubber and raw rubber (elastomer) have the same chemical structure."], "correct": [2, 4]}, {"topic": "Rubber", "q": "synthetic rubbers can replace natural rubber in the manufacture of rubber goods", "opts": ["synthetic butadiene rubber is produced from methane by polymerization", "Synthetic butadiene rubber is produced by the hydration of butadiene", "synthetic butadiene rubber is produced by the polymerization of buta-1,3-diene", "the polymerization of butadiene does not produce high-molecular-mass compounds", "synthetic rubber cannot be vulcanized", "Choose the correct statements about the uses of buta-1,3-diene:"], "correct": [0, 3]}, {"topic": "Application", "q": "buta-1,3-diene is a feedstock for the production of synthetic rubbers", "opts": ["polyethylene is obtained from buta-1,3-diene", "buta-1,3-diene is used as an antifreeze", "polyvinyl chloride is obtained from buta-1,3-diene", "styrene–butadiene rubber is produced by the copolymerisation of buta-1,3-diene with styrene", "caprolactam is obtained from buta-1,3-diene", "Buta-1,3-diene is used to produce caprolactam"], "correct": [0, 4]}, {"topic": "Application", "q": "Select the correct statements about the practical importance of isoprene and its derivatives:", "opts": ["Rubber and elastomer products are made exclusively from alkanes.", "Vulcanized polyisoprene rubber is used in the manufacture of car tires.", "Isoprene has no practical importance in industry.", "Isoprene is used to produce ethanol.", "Isoprene is a raw material for the production of synthetic polyisoprene (isoprene rubber).", "Isoprene is used as a preservative in the food industry."], "correct": [1, 4]}, {"topic": "Application", "q": "Select the correct statements about the industrial importance of diene polymerisation reactions:", "opts": ["Synthetic rubber is no longer produced because of a shortage of raw materials.", "Diene polymerization is of no industrial importance.", "The polymerization of conjugated dienes is the basis for the large-scale production of synthetic rubbers.", "Diene polymerization reactions are used exclusively for laboratory purposes.", "Synthetic rubbers are used to manufacture tires, drive belts, insulating materials, and other rubber products.", "All rubber products are made exclusively from natural rubber."], "correct": [2, 4]}];
+
+const LETTERS = ["A","B","C","D","E","F"];
+const CHECK_SVG = '<svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>';
+const CROSS_SVG = '<svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line></svg>';
+
+let current = 0;
+let selected = [];
+let revealed = false;
+let answers = new Array(QUESTIONS.length).fill(null);
+let score = 0;
+let startTime = null;
+let studentName = '';
+let attemptHistory = [];
+let reviewMode = false;
+let reviewQueue = [];
+let reviewPos = 0;
+let firstAttemptScore = null;
+let firstAttemptTotal = 0;
+let mistakesTotalCount = 0;
+
+const qNum = document.getElementById('qNum');'qTopic');
+const qText = document.getElementById('qText');'qHint');
+const optionsList = document.getElementById('optionsList');'prevBtn');'nextBtn');'selectCount');'progressFill');
+const scoreVal = document.getElementById('scoreVal');
+const scoreTotal = document.getElementById('scoreTotal');'quizCard');'finalCard');'startCard');'studentName');'startBtn');
+
+function formatDuration(ms){
+  const totalSeconds = Math.max(0, Math.round(ms / 1000));
+  const m = Math.floor(totalSeconds / 60);
+  const s = totalSeconds % 60;
+  return String(m).padStart(2,'0') + ':' + String(s).padStart(2,'0');
+}
+
+startBtn.addEventListener('click', () => {
+  studentName = studentNameInput.value.trim();
+  startTime = Date.now();
+  startCard.style.display = 'none';
+  quizCard.style.display = 'block';
+});
+studentNameInput.addEventListener('keydown', (e) => {
+  if(e.key === 'Enter') startBtn.click();
+});
+
+scoreTotal.textContent = QUESTIONS.length;
+
+function renderQuestion(){
+  const item = QUESTIONS[current];
+  const saved = answers[current];
+  selected = saved ? [...saved.selected] : [];
+  revealed = !!saved;
+
+  if(reviewMode){
+    qNum.textContent = "Error" + (reviewPos+1) + " / " + reviewQueue.length;
+  } else {
+    qNum.textContent = "No. " + String(current+1).padStart(2,'0') + " / " + QUESTIONS.length;
+  }
+  qTopic.textContent = item.topic;
+  qText.textContent = item.q;
+  qHint.style.display = revealed ? 'none' : 'block';
+
+  optionsList.innerHTML = '';
+  item.opts.forEach((opt, i) => {
+    const div = document.createElement('div');
+    div.className = 'opt';
+    div.innerHTML = '<span class="letter">'+LETTERS[i]+'</span><span class="label">'+opt+'</span><span class="status-icon"></span>';
+    div.addEventListener('click', () => handleOptionClick(i));
+    optionsList.appendChild(div);
+  });
+
+  updateOptionVisuals();
+  updateControls();
+  updateProgress();
+}
+
+function handleOptionClick(i){
+  if(revealed) return;
+  const idx = selected.indexOf(i);
+  if(idx > -1){
+    selected.splice(idx,1);
+  } else {
+    if(selected.length >= 2){
+      selected.shift();
+    }
+    selected.push(i);
+  }
+  updateOptionVisuals();
+  updateControls();
+}
+
+function updateOptionVisuals(){
+  const opts = optionsList.querySelectorAll('.opt');
+  opts.forEach((el, i) => {
+    const icon = el.querySelector('.status-icon');
+    icon.innerHTML = '';
+    el.classList.toggle('selected', selected.includes(i));
+    el.classList.toggle('locked', revealed);
+  });
+}
+
+function updateControls(){
+  clearTimeout(autoTimer);
+  nextBtn.style.display = (revealed && reviewMode) ? 'none' : '';
+  if(revealed){
+    selectCount.textContent = 'Answer submitted';
+    nextBtn.disabled = false;
+    nextBtn.textContent = 'Submit →';
+    if(reviewMode) autoTimer = setTimeout(advance, 2500);
+  } else {
+    selectCount.textContent = selected.length + '/ 2 selected';
+    nextBtn.disabled = selected.length !== 2;
+    nextBtn.textContent = 'Submit →';
+  }
+  if(reviewMode){
+    prevBtn.disabled = reviewPos === 0;
+  } else {
+    prevBtn.disabled = current === 0;
+  }
+}
+
+function updateProgress(){
+  if(reviewMode){
+    const pct = Math.max(2, Math.round(((reviewPos) / reviewQueue.length) * 100));
+    progressFill.style.width = pct + '%';
+    return;
+  }
+  const pct = Math.max(2, Math.round(((current) / QUESTIONS.length) * 100));
+  progressFill.style.width = pct + '%';
+}
+
+function recomputeScore(){
+  score = 0;
+  answers.forEach(a => { if(a && a.isCorrect) score++; });
+  scoreVal.textContent = score;
+}
+
+nextBtn.addEventListener('click', () => {
+  if(!revealed){
+    const item = QUESTIONS[current];
+    const correctSet = new Set(item.correct);
+    const selSet = new Set(selected);
+    const isCorrect = correctSet.size === selSet.size && [...correctSet].every(x => selSet.has(x));
+    answers[current] = { selected: [...selected], isCorrect };
+    revealed = true;
+    recomputeScore();
+    advance();
+    return;
+  }
+  advance();
+});
+
+let autoTimer = null;
+function advance(){
+  clearTimeout(autoTimer);
+  if(!revealed) return;
+  if(reviewMode){
+    if(reviewPos === reviewQueue.length - 1){
+      finishReview();
+    } else {
+      reviewPos++;
+      current = reviewQueue[reviewPos];
+      renderQuestion();
+    }
+    return;
+  }
+  if(current === QUESTIONS.length - 1){
+    showFinal();
+  } else {
+    current++;
+    renderQuestion();
+  }
+}
+
+prevBtn.addEventListener('click', () => {
+  clearTimeout(autoTimer);
+  if(reviewMode){
+    if(reviewPos > 0){
+      reviewPos--;
+      current = reviewQueue[reviewPos];
+      renderQuestion();
+    }
+    return;
+  }
+  if(current > 0){
+    current--;
+    renderQuestion();
+  }
+});
+
+function showFinal(){
+  quizCard.style.display = 'none';
+  finalCard.style.display = 'block';
+  progressFill.style.width = '100%';'ringSingle').style.display = 'flex';'ringsDual').style.display = 'none';
+  const pct = Math.round((score / QUESTIONS.length) * 100);
+  document.getElementById('finalPct').textContent = pct + '%';'ring').style.setProperty('--pct', pct);'finalResultScore').textContent = score;'finalResultTotal').textContent = QUESTIONS.length;
+  document.getElementById('finalResultPct').textContent = pct;
+  const elapsedMs = startTime ? (Date.now() - startTime) : 0;
+  document.getElementById('finalTimeVal').textContent = formatDuration(elapsedMs);'finalStudent');'finalStudentName').textContent = studentName;
+    finalStudent.style.display = 'block';
+  } else {
+    finalStudent.style.display = 'none';
+  }
+  let title = 'Test completed';'finalTitle').textContent = title;
+  document.getElementById('finalSub').innerHTML = 'Your answer is correct <span id="finalScore">' + score + '</span> out of' + QUESTIONS.length + 'questions';
+
+  const mistakesCount = QUESTIONS.length - score;
+  attemptHistory.push({
+    number: attemptHistory.length + 1,
+    name: studentName,
+    score: score,
+    total: QUESTIONS.length,
+    pct: pct,
+    time: formatDuration(elapsedMs),
+    mistakes: mistakesCount
+  });
+  renderAttempts();
+  updateMistakesLink();
+}
+
+function updateMistakesLink(){
+  const mistakesLink = document.getElementById('mistakesLink');
+  const mistakesCount = answers.reduce((n,a) => n + (a && !a.isCorrect ? 1 : 0), 0);
+  if(mistakesCount > 0){
+    document.getElementById('mistakesCount').textContent = mistakesCount;
+    mistakesLink.style.display = 'block';
+  } else {
+    mistakesLink.style.display = 'none';
+  }
+}
+
+function renderAttempts(){
+  const block = document.getElementById('attemptsBlock');'attemptsList');
+  if(attemptHistory.length === 0){
+    block.style.display = 'none';
+    return;
+  }
+  block.style.display = 'block';
+  list.innerHTML = attemptHistory.map(a =>
+    '<div class="attempt-row"><span class="attempt-num">Attempt No.'+a.number+'</span>'+
+    '<span>'+(a.name ? a.name + ' · ' : '')+'correct'+a.score+'out of'+a.total+' ('+a.pct+'%)'+' · '+a.time+'</span></div>'
+  ).join('');'mistakesBtn').addEventListener('click', () => {
+  const wrongIndices = [];
+  answers.forEach((a, idx) => { if(a && !a.isCorrect) wrongIndices.push(idx); });
+  if(wrongIndices.length === 0) return;
+  firstAttemptScore = score;
+  firstAttemptTotal = QUESTIONS.length;
+  mistakesTotalCount = wrongIndices.length;
+  reviewQueue = wrongIndices;
+  reviewPos = 0;
+  reviewMode = true;
+  wrongIndices.forEach(idx => { answers[idx] = null; });
+  current = reviewQueue[0];
+  finalCard.style.display = 'none';
+  quizCard.style.display = 'block';
+  renderQuestion();
+});
+
+function finishReview(){
+  reviewMode = false;
+  let mistakesCorrectNow = 0;
+  reviewQueue.forEach(idx => {
+    if(answers[idx] && answers[idx].isCorrect) mistakesCorrectNow++;
+  });
+  recomputeScore();
+  quizCard.style.display = 'none';
+  finalCard.style.display = 'block';
+
+  const pct1 = firstAttemptTotal ? Math.round((firstAttemptScore / firstAttemptTotal) * 100) : 0;
+  const pct2 = mistakesTotalCount ? Math.round((mistakesCorrectNow / mistakesTotalCount) * 100) : 0;
+
+  document.getElementById('ringSingle').style.display = 'none';'ringsDual').style.display = 'flex';'finalPct1').textContent = pct1 + '%';'ring1').style.setProperty('--pct', pct1);'finalPct2').textContent = pct2 + '%';'ring2').style.setProperty('--pct', pct2);'finalTitle').textContent = 'Error review complete';'finalSub').textContent = 'Corrected' + mistakesCorrectNow + 'out of' + mistakesTotalCount + 'errors';
+
+  const pctOverall = Math.round((score / QUESTIONS.length) * 100);
+  document.getElementById('finalResultScore').textContent = score;'finalResultPct').textContent = pctOverall;
+  updateMistakesLink();
+}
+
+document.getElementById('restartBtn').addEventListener('click', () => {
+  current = 0;
+  answers = new Array(QUESTIONS.length).fill(null);
+  score = 0;
+  scoreVal.textContent = 0;
+  startTime = null;
+  reviewMode = false;
+  reviewQueue = [];
+  reviewPos = 0;
+  firstAttemptScore = null;
+  firstAttemptTotal = 0;
+  mistakesTotalCount = 0;
+  document.getElementById('ringSingle').style.display = 'flex';'ringsDual').style.display = 'none';
+  studentNameInput.value = studentName;
+  startCard.style.display = 'block';
+  quizCard.style.display = 'none';
+  finalCard.style.display = 'none';
+  renderQuestion();
+});
+
+renderQuestion();</script>
+</div>
+<section aria-label="List of tasks" class="seo-tasks" id="taskList"><h2>Test questions: Alkadienes — buta-1,3-diene and isoprene</h2><p>Total questions: 50. You can take the test above, with answer checking and a review of your mistakes.</p>
+<article class="seo-task"><h3>Task 1 · Structure</h3><div class="seo-q">Select the correct statements about the structure of the buta-1,3-diene molecule:</div><ol class="seo-opts"><li>Buta-1,3-diene is an aliphatic hydrocarbon.</li><li>All the carbon atoms in the buta-1,3-diene molecule are sp³ hybridised.</li><li>The buta-1,3-diene molecule contains two double bonds separated by one single bond.</li><li>The buta-1,3-diene molecule contains a triple bond.</li><li>All the carbon atoms in buta-1,3-diene are sp hybridised.</li><li>The molecular formula of buta-1,3-diene is C₄H₆</li></ol></article>
+<article class="seo-task"><h3>Task 2 · Structure</h3><div class="seo-q">Select the correct statements about the hybridisation of carbon atoms in the buta-1,3-diene molecule:</div><ol class="seo-opts"><li>the carbon atoms are sp³ hybridized</li><li>The bond angle at sp²-hybridised carbon atoms is close to 120°.</li><li>The molecule contains sp-hybridized carbon atoms.</li><li>The buta-1,3-diene molecule has a tetrahedral structure.</li><li>sp² hybridization rules out the formation of π bonds</li><li>All four carbon atoms are sp² hybridised.</li></ol></article>
+<article class="seo-task"><h3>Task 3 · Structure</h3><div class="seo-q">Select the correct statements about the conjugated system in the buta-1,3-diene molecule:</div><ol class="seo-opts"><li>Due to conjugation, the C2-C3 bond is shorter than a typical C-C single bond.</li><li>The C2-C3 bond is a pure single bond, and its length does not differ from that of a typical C-C bond in alkanes.</li><li>The π-electrons of the C1=C2 and C3=C4 double bonds are delocalized over the four-carbon chain.</li><li>Electron delocalisation is possible only in aromatic compounds.</li><li>A conjugated system exists only in molecules with isolated double bonds.</li><li>The buta-1,3-diene molecule does not contain delocalized π-electrons.</li></ol></article>
+<article class="seo-task"><h3>Task 4 · Structure</h3><div class="seo-q">Select the correct statements about the spatial structure of buta-1,3-diene:</div><ol class="seo-opts"><li>The buta-1,3-diene molecule is always bent at an angle of 109°28'.</li><li>All the carbon atoms and the hydrogen atoms bonded to them lie in the same plane.</li><li>The buta-1,3-diene molecule cannot have a planar structure because of sp³ hybridization.</li><li>In its most stable conformation, the buta-1,3-diene molecule is planar.</li><li>The buta-1,3-diene molecule is tetrahedral.</li><li>The spatial structure of a molecule is unrelated to the conjugation of its π-electrons.</li></ol></article>
+<article class="seo-task"><h3>Task 5 · Structure</h3><div class="seo-q">Select the correct statements about the structure of the isoprene (2-methylbuta-1,3-diene) molecule:</div><ol class="seo-opts"><li>The isoprene (2-methylbuta-1,3-diene) molecule has only one double bond.</li><li>Isoprene is 2-methylbuta-1,3-diene.</li><li>The isoprene (2-methylbuta-1,3-diene) molecule does not contain a conjugated system of double bonds.</li><li>Isoprene is an alkane.</li><li>Isoprene has the molecular formula C₄H₆.</li><li>Isoprene has the molecular formula C₅H₈.</li></ol></article>
+<article class="seo-task"><h3>Task 6 · Structure</h3><div class="seo-q">Select the correct statements about the number of σ and π bonds in a molecule of buta-1,3-diene, CH₂=CH–CH=CH₂:</div><ol class="seo-opts"><li>The molecule has three π-bonds.</li><li>There are no π-bonds in the molecule.</li><li>The molecule has eleven σ-bonds.</li><li>The molecule has nine σ-bonds.</li><li>The molecule has two π-bonds.</li><li>The molecule has seven σ-bonds.</li></ol></article>
+<article class="seo-task"><h3>Task 7 · Classification</h3><div class="seo-q">Select the correct statements about the classification of alkadienes according to the relative positions of their double bonds:</div><ol class="seo-opts"><li>Dienes in which both double bonds are on the same carbon atom are called cumulated dienes.</li><li>Buta-1,3-diene is a cumulated diene.</li><li>Isolated dienes are not classed as alkadienes.</li><li>Isoprene is a diene with isolated double bonds.</li><li>Dienes in which the double bonds are separated by one single bond are called conjugated dienes.</li><li>All dienes, regardless of their structure, show the same reactivity.</li></ol></article>
+<article class="seo-task"><h3>Task 8 · Classification</h3><div class="seo-q">Select the conjugated dienes:</div><ol class="seo-opts"><li>hexa-1,5-diene</li><li>Propadiene (allene).</li><li>penta-1,4-diene</li><li>2-methylbuta-1,3-diene</li><li>buta-1,3-diene</li><li>penta-1,2-diene</li></ol></article>
+<article class="seo-task"><h3>Task 9 · Classification</h3><div class="seo-q">Select the correct statements about the general molecular formula of alkadienes:</div><ol class="seo-opts"><li>The general formula of alkadienes is the same as that of alkanes, CₙH₂ₙ₊₂</li><li>Alkadienes contain two more hydrogen atoms than alkenes with the same number of carbon atoms.</li><li>The general formula of alkadienes, which contain two double bonds, is CₙH₂ₙ₋₂</li><li>Alkadienes and cycloalkanes always have the same general formula.</li><li>Alkadienes have the same general formula as alkynes.</li><li>Isoprene, C₅H₈, does not fit the general formula of alkadienes, CₙH₂ₙ₋₂.</li></ol></article>
+<article class="seo-task"><h3>Task 10 · Classification</h3><div class="seo-q">Select the correct statements about alkadienes as a class of compounds:</div><ol class="seo-opts"><li>Alkadienes are named using the suffix -diene.</li><li>Alkadienes and alkanes have the same chemical properties.</li><li>Alkadienes cannot undergo addition reactions.</li><li>Alkadienes are unsaturated hydrocarbons.</li><li>Alkadienes are saturated hydrocarbons.</li><li>The suffix -diene indicates the presence of three double bonds in the molecule.</li></ol></article>
+<article class="seo-task"><h3>Task 11 · Nomenclature</h3><div class="seo-q">Select the correct IUPAC rules for naming alkadienes:</div><ol class="seo-opts"><li>The main chain is numbered so that the double bonds receive the lowest possible locants.</li><li>The name of an alkadiene does not include the numbers of the carbon atoms at which the double bonds begin.</li><li>The name does not indicate the position of the double bonds.</li><li>The suffix -diene is placed at the beginning of the name, before the root.</li><li>Chain numbering always starts from the middle of the molecule.</li><li>The main chain is chosen so that it contains both double bonds.</li></ol></article>
+<article class="seo-task"><h3>Task 12 · Nomenclature</h3><div class="seo-q">Select the correct names for the compound CH₂=CH-CH=CH₂:</div><ol class="seo-opts"><li>2-methylpropene</li><li>Buta-1,3-diyne.</li><li>buta-1,3-diene</li><li>Buta-1,3-diene.</li><li>isoprene</li><li>buta-1,3-diene</li></ol></article>
+<article class="seo-task"><h3>Task 13 · Nomenclature</h3><div class="seo-q">Select the correct names for the compound CH₂=C(CH₃)-CH=CH₂:</div><ol class="seo-opts"><li>2-methylbuta-1,3-diene</li><li>From the list provided, select two substances that are homologues of 2,3-dimethylbutane.</li><li>isobutylene</li><li>penta-1,3-diene</li><li>isoprene</li><li>buta-1,3-diene</li></ol></article>
+<article class="seo-task"><h3>Task 14 · Nomenclature</h3><div class="seo-q">Select the correct statements about the name penta-1,3-diene (CH₂=CH-CH=CH-CH₃):</div><ol class="seo-opts"><li>The molecular formula of the substance is C₅H₈</li><li>the substance is a cumulated diene</li><li>the double bonds are located between carbon atoms 2 and 3 and between carbon atoms 4 and 5</li><li>penta-1,3-diene is not an unsaturated hydrocarbon</li><li>the penta-1,3-diene molecule does not contain a conjugated system of double bonds</li><li>the main chain contains five carbon atoms</li></ol></article>
+<article class="seo-task"><h3>Task 15 · Nomenclature</h3><div class="seo-q">Select the correct statements about the systematic name 2-methylbuta-1,3-diene:</div><ol class="seo-opts"><li>there is only one double bond in the molecule</li><li>a methyl substituent is attached to the second carbon atom</li><li>the substance does not have a trivial name</li><li>the main chain contains five carbon atoms</li><li>the main chain contains four carbon atoms</li><li>the methyl substituent is located on the first carbon atom</li></ol></article>
+<article class="seo-task"><h3>Task 16 · Isomerism</h3><div class="seo-q">Select the correct statements about structural isomerism in alkadienes:</div><ol class="seo-opts"><li>Positional isomerism of multiple bonds is impossible in dienes.</li><li>Alkadienes exhibit chain isomerism.</li><li>Alkadienes do not exhibit functional group isomerism.</li><li>Buta-1,3-diene has no structural isomers.</li><li>Alkadienes cannot be isomers of alkynes.</li><li>Alkadienes exhibit positional isomerism with respect to their double bonds.</li></ol></article>
+<article class="seo-task"><h3>Task 17 · Isomerism</h3><div class="seo-q">Select the correct statements about functional group isomerism involving alkadienes:</div><ol class="seo-opts"><li>Alkadienes and cycloalkenes never have the same molecular formula.</li><li>Functional group isomerism is shown only by alkanes.</li><li>Alkynes always have a higher molecular mass than dienes with the same number of carbon atoms.</li><li>Buta-1,3-diene and but-1-yne are functional group isomers (both are C₄H₆).</li><li>Buta-1,3-diene and butane are isomers.</li><li>Alkadienes and alkynes with the same number of carbon atoms have the same general formula, CₙH₂ₙ₋₂.</li></ol></article>
+<article class="seo-task"><h3>Task 18 · Isomerism</h3><div class="seo-q">Select the substances that are isomers of isoprene (C₅H₈):</div><ol class="seo-opts"><li>pentane</li><li>From the list provided, select two substances that are homologues of 2,3-dimethylbutane.</li><li>pent-1-ene</li><li>pent-1-ene</li><li>buta-1,3-diene</li><li>penta-1,3-diene</li></ol></article>
+<article class="seo-task"><h3>Task 19 · Isomerism</h3><div class="seo-q">Select the correct statements about the isomerism of dienes with the formula C₅H₈:</div><ol class="seo-opts"><li>Isomeric dienes have different molecular formulae.</li><li>Penta-1,3-diene and pentane are isomers.</li><li>Isoprene and pent-1-yne are homologues.</li><li>All dienes necessarily have cis–trans isomers.</li><li>Penta-1,3-diene and penta-1,4-diene are position isomers that differ in the location of their double bonds.</li><li>Isoprene and penta-1,3-diene are chain isomers.</li></ol></article>
+<article class="seo-task"><h3>Task 20 · Isomerism</h3><div class="seo-q">Select the correct statements about the geometric isomers of polyisoprene:</div><ol class="seo-opts"><li>Gutta-percha is trans-1,4-polyisoprene.</li><li>The <i>cis</i> and <i>trans</i> isomers of polyisoprene do not differ in their physical properties.</li><li>Natural rubber and gutta-percha are the same substance and have identical properties.</li><li>Natural rubber is the <i>trans</i> isomer of polyisoprene.</li><li>Gutta-percha has the same high elasticity as natural rubber.</li><li>Natural rubber is cis-1,4-polyisoprene.</li></ol></article>
+<article class="seo-task"><h3>Task 21 · Physical Properties</h3><div class="seo-q">Select the correct statements about the physical properties of buta-1,3-diene:</div><ol class="seo-opts"><li>At room temperature and pressure, 1,3-butadiene is a colorless gas.</li><li>Buta-1,3-diene is a solid under normal conditions.</li><li>Buta-1,3-diene does not burn.</li><li>Buta-1,3-diene is insoluble in organic solvents such as ethanol.</li><li>Buta-1,3-diene is readily soluble in water.</li><li>Buta-1,3-diene has a characteristic pungent odour.</li></ol></article>
+<article class="seo-task"><h3>Task 22 · Physical Properties</h3><div class="seo-q">Select the correct statements about the physical states of dienes under standard conditions:</div><ol class="seo-opts"><li>Buta-1,3-diene and isoprene are readily soluble in water.</li><li>Buta-1,3-diene is a gas.</li><li>Isoprene is a liquid.</li><li>Isoprene is a solid.</li><li>Buta-1,3-diene is a liquid.</li><li>Buta-1,3-diene and isoprene are denser than water.</li></ol></article>
+<article class="seo-task"><h3>Task 23 · Physical Properties</h3><div class="seo-q">Select the correct statements about the solubility of alkadienes:</div><ol class="seo-opts"><li>alkadienes form hydrogen bonds with water molecules</li><li>alkadienes dissociate into ions in aqueous solution</li><li>alkadienes are strong electrolytes and are readily soluble in water</li><li>alkadienes are readily soluble in nonpolar organic solvents</li><li>alkadienes are more soluble in water than alcohols are</li><li>like other hydrocarbons, alkadienes are poorly soluble in water</li></ol></article>
+<article class="seo-task"><h3>Task 24 · Physical Properties</h3><div class="seo-q">Select the correct statements about the trends in the physical properties of alkadienes with increasing relative molecular mass:</div><ol class="seo-opts"><li>Isoprene (C₅H₈) has a higher boiling point than buta-1,3-diene (C₄H₆).</li><li>buta-1,3-diene has a higher boiling point than isoprene</li><li>all alkadienes have the same boiling point</li><li>an increase in relative molecular mass always lowers the boiling point of hydrocarbons</li><li>the boiling points of alkadienes generally increase as the number of carbon atoms increases</li><li>Select the correct statements about qualitative tests for alkadienes:</li></ol></article>
+<article class="seo-task"><h3>Task 25 · Chemical Properties</h3><div class="seo-q">Select the correct statements about the chemical properties of alkadienes:</div><ol class="seo-opts"><li>Conjugated dienes can undergo both 1,2- and 1,4-addition.</li><li>Addition reactions of alkadienes occur at only one of the two double bonds and never involve the entire conjugated system.</li><li>Alkadienes are less reactive than alkanes.</li><li>Alkadienes react only with water.</li><li>Alkadienes are chemically inert and do not undergo addition reactions.</li><li>As unsaturated hydrocarbons, alkadienes readily undergo addition reactions.</li></ol></article>
+<article class="seo-task"><h3>Task 26 · Chemical Properties</h3><div class="seo-q">Select the correct statements about the addition of bromine to buta-1,3-diene:</div><ol class="seo-opts"><li>1,4-Addition of bromine to buta-1,3-diene is not possible.</li><li>1,2-Addition of bromine gives 3,4-dibromobut-1-ene (CH₂Br-CHBr-CH=CH₂)</li><li>Bromine water is not decolorized by buta-1,3-diene.</li><li>1,4-Addition of bromine gives 1,4-dibromobut-2-ene (CH₂Br-CH=CH-CH₂Br)</li><li>The reaction of buta-1,3-diene with bromine is classified as a substitution reaction.</li><li>When 1,3-butadiene reacts with bromine, tetrabromobutane is always the only product.</li></ol></article>
+<article class="seo-task"><h3>Task 27 · Chemical Properties</h3><div class="seo-q">Select the correct statements about the hydrogenation of isoprene (2-methylbuta-1,3-diene):</div><ol class="seo-opts"><li>Complete hydrogenation of isoprene produces pentane.</li><li>Complete hydrogenation of isoprene produces 2-methylbut-2-ene.</li><li>2 moles of hydrogen are consumed per 1 mole of isoprene during complete hydrogenation.</li><li>Complete hydrogenation of isoprene consumes 3 moles of hydrogen per mole of isoprene.</li><li>1 mole of hydrogen is consumed per mole of isoprene during complete hydrogenation.</li><li>Complete hydrogenation of isoprene produces 2-methylbutane.</li></ol></article>
+<article class="seo-task"><h3>Task 28 · Chemical Properties</h3><div class="seo-q">Select the correct statements about the hydrogenation of buta-1,3-diene:</div><ol class="seo-opts"><li>Complete hydrogenation of buta-1,3-diene in the presence of a catalyst (Ni, Pt) produces butane.</li><li>The hydrogenation of buta-1,3-diene is classified as a substitution reaction.</li><li>Dienes undergo hydrogenation without a catalyst.</li><li>The hydrogenation of buta-1,3-diene is accompanied by the release of oxygen.</li><li>The complete hydrogenation of buta-1,3-diene always gives only butyne.</li><li>The hydrogenation of buta-1,3-diene can proceed in stages, with butene formed as an intermediate.</li></ol></article>
+<article class="seo-task"><h3>Task 29 · Chemical Properties</h3><div class="seo-q">Select the correct statements about the reaction of buta-1,3-diene with hydrogen bromide:</div><ol class="seo-opts"><li>The reaction can proceed via 1,4-addition, forming 1-bromobut-2-ene.</li><li>Buta-1,3-diene does not react with hydrogen halides.</li><li>The product of the reaction with hydrogen bromide contains no bromine atoms.</li><li>The addition of HBr to buta-1,3-diene is classified as an elimination reaction.</li><li>The reaction proceeds exclusively via a free-radical substitution mechanism.</li><li>The reaction can proceed via 1,2-addition, forming 3-bromobut-1-ene.</li></ol></article>
+<article class="seo-task"><h3>Task 30 · Chemical Properties</h3><div class="seo-q">Select the correct statements about the polymerisation of dienes (alkadienes):</div><ol class="seo-opts"><li>The polymerization of alkadienes is classified as a substitution reaction.</li><li>The polymerization of buta-1,3-diene produces a synthetic rubber (polybutadiene).</li><li>The polymerization of dienes is possible only in the presence of acids.</li><li>Alkadienes cannot undergo polymerisation.</li><li>The product of the polymerization of butadiene is always a liquid of low molecular mass.</li><li>The polymerization of dienes proceeds through the opening of double bonds and the formation of long-chain macromolecules.</li></ol></article>
+<article class="seo-task"><h3>Task 31 · Chemical Properties</h3><div class="seo-q">Select the correct statements about the polymerisation of 2-methylbuta-1,3-diene (isoprene):</div><ol class="seo-opts"><li>The polymerization of isoprene is the basis for the formation of natural rubber.</li><li>Synthetic polyisoprene cannot be used in rubber production.</li><li>The repeating unit of natural rubber is the cis-1,4-isoprene unit.</li><li>Isoprene polymerises only by 1,2-addition.</li><li>Isoprene cannot be polymerized because it lacks a conjugated system.</li><li>The product of the polymerisation of isoprene is not elastic.</li></ol></article>
+<article class="seo-task"><h3>Task 32 · Chemical Properties</h3><div class="seo-q">Select the correct statements about the reaction of buta-1,3-diene with excess bromine:</div><ol class="seo-opts"><li>2 moles of bromine are consumed per 1 mole of buta-1,3-diene.</li><li>The reaction is accompanied by the release of hydrogen bromide.</li><li>1 mole of bromine is consumed per mole of buta-1,3-diene.</li><li>1,2,3,4-tetrabromobutane is formed.</li><li>Bromobutane is formed.</li><li>1,4-Dibromobut-2-ene is formed.</li></ol></article>
+<article class="seo-task"><h3>Task 33 · Chemical Properties</h3><div class="seo-q">Select the correct statements about the reaction of dienes (alkadienes) with chlorine:</div><ol class="seo-opts"><li>the product of the reaction of chlorine with butadiene contains no chlorine atoms</li><li>chlorine can add to 1,3-butadiene by both 1,2- and 1,4-addition</li><li>the addition of chlorine to dienes is classified as an elimination reaction</li><li>under ambient conditions, chlorine adds to dienes across the double bonds</li><li>chlorine does not react with alkadienes under any conditions</li><li>dienes can be chlorinated only in the absence of light and catalysts</li></ol></article>
+<article class="seo-task"><h3>Task 34 · Chemical Properties</h3><div class="seo-q">proves that there are no multiple bonds in the molecule</div><ol class="seo-opts"><li>The reaction with KMnO₄ proves that there are no multiple bonds in the molecule</li><li>unlike alkenes, alkadienes do not react with bromine water</li><li>decolorization of bromine water indicates that the substance is saturated</li><li>as unsaturated compounds, alkadienes decolorize bromine water</li><li>alkadienes are chemically inert towards oxidizing agents</li><li>Select the correct statements about natural rubber:</li></ol></article>
+<article class="seo-task"><h3>Task 35 · Chemical Properties</h3><div class="seo-q">Select the correct statements about the combustion of alkadienes:</div><ol class="seo-opts"><li>Alkadienes do not burn.</li><li>Oxygen is not consumed during the combustion of alkadienes.</li><li>Complete combustion of alkadienes produces carbon dioxide and water.</li><li>The product of the complete combustion of alkadienes is carbon monoxide, CO.</li><li>The combustion of alkadienes is exothermic.</li><li>The product of the combustion of alkadienes is methanol.</li></ol></article>
+<article class="seo-task"><h3>Task 36 · Chemical Properties</h3><div class="seo-q">Select the correct statements about the equation for the combustion of buta-1,3-diene: C₄H₆ + 5.5O₂ → 4CO₂ + 3H₂O:</div><ol class="seo-opts"><li>The complete combustion of one mole of buta-1,3-diene requires 5.5 moles of oxygen.</li><li>No oxygen is consumed during the combustion of butadiene.</li><li>The product of the reaction is ethanol.</li><li>The reaction produces four moles of water.</li><li>The reaction produces four moles of carbon dioxide.</li><li>The combustion of butadiene does not release heat.</li></ol></article>
+<article class="seo-task"><h3>Task 37 · Chemical Properties</h3><div class="seo-q">Select the correct statements comparing buta-1,3-diene with butane:</div><ol class="seo-opts"><li>Buta-1,3-diene and butane have the same molecular formula</li><li>Buta-1,3-diene decolourises bromine water, whereas butane does not</li><li>Buta-1,3-diene undergoes polymerisation, whereas butane does not</li><li>Both buta-1,3-diene and butane undergo addition reactions.</li><li>Both buta-1,3-diene and butane decolorize potassium permanganate solution.</li><li>The butane molecule contains π bonds.</li></ol></article>
+<article class="seo-task"><h3>Task 38 · Synthesis</h3><div class="seo-q">Select the correct statements about the Lebedev process (S.V. Lebedev's method) for producing buta-1,3-diene:</div><ol class="seo-opts"><li>The Lebedev process was of no industrial importance</li><li>The reaction takes place at room temperature without a catalyst.</li><li>The Lebedev process uses methane as its feedstock</li><li>Overall equation for the reaction: 2C₂H₅OH → CH₂=CH-CH=CH₂ + 2H₂O + H₂</li><li>The product of the reaction carried out by the Lebedev process is methane.</li><li>The method is based on the catalytic conversion of ethanol</li></ol></article>
+<article class="seo-task"><h3>Task 39 · Synthesis</h3><div class="seo-q">Select the correct statements about the production of buta-1,3-diene by the dehydrogenation of butane:</div><ol class="seo-opts"><li>Dehydrogenation of butane to butadiene occurs without heating.</li><li>Dehydrogenation increases the number of hydrogen atoms in a molecule.</li><li>The product of butane dehydrogenation is exclusively propane.</li><li>Dehydrogenation of butane proceeds in two stages, with butene formed as an intermediate.</li><li>Dehydrogenation of butane involves the addition of hydrogen.</li><li>The dehydrogenation of butane to butadiene is carried out by heating in the presence of catalysts.</li></ol></article>
+<article class="seo-task"><h3>Task 40 · Synthesis</h3><div class="seo-q">Select the correct statements about the industrial production of isoprene:</div><ol class="seo-opts"><li>Isoprene is obtained by the catalytic dehydrogenation of 2-methylbutane (isopentane).</li><li>Isopentane and isoprene have the same molecular formula.</li><li>The production of isoprene by dehydrogenation is of no industrial importance.</li><li>Dehydrogenation of isopentane is accompanied by the addition of hydrogen to the molecule.</li><li>The dehydrogenation of isopentane proceeds with the elimination of hydrogen molecules.</li><li>Isoprene is obtained exclusively from methane.</li></ol></article>
+<article class="seo-task"><h3>Task 41 · Synthesis</h3><div class="seo-q">Select the correct statements about the industrial sources of alkadienes:</div><ol class="seo-opts"><li>Dienes cannot be obtained from the products of petroleum pyrolysis.</li><li>The feedstocks for the industrial production of dienes are products of oil and natural gas processing.</li><li>In industry, alkadienes are obtained exclusively from water.</li><li>Buta-1,3-diene and isoprene are obtained as by-products of oil refining and hydrocarbon pyrolysis.</li><li>Alkadienes are obtained by the electrolysis of molten salts.</li><li>Plant raw materials are the only source of dienes.</li></ol></article>
+<article class="seo-task"><h3>Task 42 · Synthesis</h3><div class="seo-q">Select the correct statements about the preparation of dienes by dehydrohalogenation:</div><ol class="seo-opts"><li>An alcoholic solution of alkali is used for the addition of a hydrogen halide.</li><li>The elimination of a hydrogen halide is classed as an addition reaction.</li><li>The product of the elimination of HBr from dibromobutane cannot be butadiene.</li><li>Elimination (dehydrohalogenation) reactions result in the formation of multiple bonds.</li><li>Elimination reactions increase the degree of unsaturation of a molecule.</li><li>When dibromoalkanes are treated with an alcoholic solution of alkali, hydrogen bromide can be eliminated to form dienes.</li></ol></article>
+<article class="seo-task"><h3>Task 43 · Synthesis</h3><div class="seo-q">Select the correct statements about the industrial importance of the methods used to produce dienes:</div><ol class="seo-opts"><li>producing dienes from petroleum products is not economically viable</li><li>dehydrogenation of hydrocarbons has no connection with the production of raw materials for rubber</li><li>dehydrogenation of saturated hydrocarbons is one of the main industrial methods of producing dienes</li><li>industrial methods of diene production are not used in rubber manufacture</li><li>petroleum pyrolysis products are an important source of butadiene</li><li>all industrial methods of producing dienes are based exclusively on electrolysis</li></ol></article>
+<article class="seo-task"><h3>Task 44 · Rubber</h3><div class="seo-q">the macromolecules of natural rubber consist of isoprene units joined in a cis-1,4 arrangement</div><ol class="seo-opts"><li>natural rubber is obtained exclusively by synthetic methods</li><li>natural rubber is found in the latex of the Pará rubber tree (Hevea brasiliensis)</li><li>natural rubber consists of methane molecules</li><li>natural rubber is a low-molecular-mass substance</li><li>natural rubber does not contain any multiple bonds</li><li>Select the correct statements about the dehydrogenation of alkanes as a method of producing alkynes:</li></ol></article>
+<article class="seo-task"><h3>Task 45 · Rubber</h3><div class="seo-q">Choose the correct statements about the vulcanisation of rubber:</div><ol class="seo-opts"><li>Vulcanization forms cross-links (disulfide bridges) between polymer chains.</li><li>Vulcanization is carried out using chlorine instead of sulfur.</li><li>Vulcanization is the reaction of raw rubber with sulfur to form vulcanized rubber.</li><li>Vulcanization reduces the strength and elasticity of rubber.</li><li>Vulcanized rubber is obtained by dissolving raw rubber in water.</li><li>The vulcanization process does not depend on the presence of double bonds in rubber.</li></ol></article>
+<article class="seo-task"><h3>Task 46 · Rubber</h3><div class="seo-q">Select the correct statements about the differences between rubbers and elastomers:</div><ol class="seo-opts"><li>Vulcanized rubber is less heat-resistant than unvulcanized rubber.</li><li>Vulcanization reduces the number of cross-links between macromolecules.</li><li>Vulcanized rubber has greater mechanical strength than unvulcanized rubber.</li><li>Vulcanized rubber does not contain any sulfur atoms.</li><li>Vulcanized rubber is formed by vulcanizing raw rubber with sulfur.</li><li>Vulcanized rubber and raw rubber (elastomer) have the same chemical structure.</li></ol></article>
+<article class="seo-task"><h3>Task 47 · Rubber</h3><div class="seo-q">synthetic rubbers can replace natural rubber in the manufacture of rubber goods</div><ol class="seo-opts"><li>synthetic butadiene rubber is produced from methane by polymerization</li><li>Synthetic butadiene rubber is produced by the hydration of butadiene</li><li>synthetic butadiene rubber is produced by the polymerization of buta-1,3-diene</li><li>the polymerization of butadiene does not produce high-molecular-mass compounds</li><li>synthetic rubber cannot be vulcanized</li><li>Choose the correct statements about the uses of buta-1,3-diene:</li></ol></article>
+<article class="seo-task"><h3>Task 48 · Applications</h3><div class="seo-q">buta-1,3-diene is a feedstock for the production of synthetic rubbers</div><ol class="seo-opts"><li>polyethylene is obtained from buta-1,3-diene</li><li>buta-1,3-diene is used as an antifreeze</li><li>polyvinyl chloride is obtained from buta-1,3-diene</li><li>styrene–butadiene rubber is produced by the copolymerisation of buta-1,3-diene with styrene</li><li>caprolactam is obtained from buta-1,3-diene</li><li>Buta-1,3-diene is used to produce caprolactam</li></ol></article>
+<article class="seo-task"><h3>Task 49 · Applications</h3><div class="seo-q">Select the correct statements about the practical importance of isoprene and its derivatives:</div><ol class="seo-opts"><li>Rubber and elastomer products are made exclusively from alkanes.</li><li>Vulcanized polyisoprene rubber is used in the manufacture of car tires.</li><li>Isoprene has no practical importance in industry.</li><li>Isoprene is used to produce ethanol.</li><li>Isoprene is a raw material for the production of synthetic polyisoprene (isoprene rubber).</li><li>Isoprene is used as a preservative in the food industry.</li></ol></article>
+<article class="seo-task"><h3>Task 50 · Applications</h3><div class="seo-q">Select the correct statements about the industrial importance of diene polymerisation reactions:</div><ol class="seo-opts"><li>Synthetic rubber is no longer produced because of a shortage of raw materials.</li><li>Diene polymerization is of no industrial importance.</li><li>The polymerization of conjugated dienes is the basis for the large-scale production of synthetic rubbers.</li><li>Diene polymerization reactions are used exclusively for laboratory purposes.</li><li>Synthetic rubbers are used to manufacture tires, drive belts, insulating materials, and other rubber products.</li><li>All rubber products are made exclusively from natural rubber.</li></ol></article>
+</section>
+<nav aria-label="Navigation through tasks" class="task-pagination">
+<a class="nav-btn" href="/organic-chemistry/3-alkenes">← 3. Alkenes</a>
+<a class="nav-btn topic-btn" href="/organic-chemistry">All tests: Organic Chemistry Tests</a>
+<a class="nav-btn" href="/organic-chemistry/5-alkynes">5. Alkynes →</a>
+</nav>
+</main>
+<script src="/assets/js/test-runtime.js?v=2"></script>
+<footer class="rx-footer"><div class="rx-fcols"><div><h4>Sections</h4><a href="/">Home</a><a href="/exams">Exam Practice</a><a href="/organic-chemistry">Organic Chemistry</a><a href="/practice-quizzes">Practice Quizzes</a><a href="/final-tests">Final Tests</a></div><div><h4>Reference Materials</h4><a href="/solubility-table">Solubility table</a><a href="/periodic-table">Periodic Table</a><a href="/calculator">Calculator</a></div><div><h4>Chemistry Tutor</h4><a href="/igcse-chemistry-tutor">IGCSE Chemistry</a><a href="/a-level-chemistry-tutor">A-Level &amp; AP Chemistry</a><a href="/university-chemistry">University &amp; Pre-Med Chemistry</a><a href="/igcse-chemistry">IGCSE Chemistry</a></div><div><h4>Contact</h4><a href="https://t.me/reactifff" rel="noopener" target="_blank">t.me/reactifff</a></div></div></footer>
+<div class="rx-legal" style="box-sizing:border-box;width:100%;max-width:820px;margin:24px auto 0;padding:14px 16px 20px;font:400 12px/1.55 system-ui,sans-serif;letter-spacing:normal;text-transform:none;text-align:center;color:#7c8794;position:relative;z-index:1"><p style="margin:0 0 6px;font:inherit;color:inherit;text-align:center">© 2026 REACTIFFF (reactifff.com). Course structure and problem sets by Dr. Osman Ablialimov &amp; Irina Proshina. All rights reserved.</p><p style="margin:0;font:inherit;text-align:center"><a href="/privacy" style="color:inherit;text-decoration:underline">Privacy Policy</a></p></div>
+</body>
+</html>

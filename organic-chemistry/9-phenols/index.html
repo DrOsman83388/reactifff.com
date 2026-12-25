@@ -1,0 +1,844 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Phenols Test: A-Level / AP Chemistry 2027 with Answers — REACTIFFF</title>
+<meta content='Take the online test on organic chemistry "Phenols" (A-Level / AP Chemistry format 2027). Check your knowledge of properties, synthesis, and reactions for free with explanations.' name="description"/>
+<link href="https://reactifff.com/organic-chemistry/9-phenols" rel="canonical"/>
+<meta content="article" property="og:type"/>
+<meta content="REACTIFFF — A-Level / AP Chemistry" property="og:site_name"/>
+<meta content='Phenols Test: A-Level / AP Chemistry 2027 with Answers — REACTIFFF' property="og:title"/>
+<meta content='Take the online test on organic chemistry "Phenols" (A-Level / AP Chemistry format 2027). Check your knowledge of properties, synthesis, and reactions for free with explanations.' property="og:description"/>
+<meta content="https://reactifff.com/organic-chemistry/9-phenols" property="og:url"/>
+<meta content="en_US" property="og:locale"/>
+<link href="/assets/css/style.css?v=5" rel="stylesheet"/>
+<link href="/assets/css/test-unify.css?v=2" rel="stylesheet"/>
+<style>
+:root{
+  --ink-900:#ffffff;
+  --ink-800:#ffffff;
+  --ink-700:#f2f2f2;
+  --paper:#000000;
+  --paper-dim:#3a3a3a;
+  --iodine:#000000;
+  --iodine-dim:#000000;
+  --correct:#2f8f4e;
+  --correct-glow:rgba(47,143,78,.30);
+  --wrong:#c0392b;
+  --wrong-glow:rgba(192,57,43,.30);
+  --line:rgba(0,0,0,.18);
+}
+*{box-sizing:border-box; font-family:'Times New Roman', Times, serif;}
+html,body{margin:0;padding:0;}
+body{
+  background:#ffffff;
+  color:var(--paper);
+  font-family:'Times New Roman', Times, serif;
+  min-height:100vh;
+  display:flex;
+  flex-direction:column;
+  align-items:center;
+  padding:32px 16px 64px;
+}
+
+.wrap{ width:100%; max-width:760px; position:relative; z-index:1; }
+
+.link-corner{
+  width:100%;
+  text-align:right;
+  margin-bottom:6px;
+}
+.link-corner a{
+  font-style:italic;
+  font-size:17px;
+  color:#000000;
+  text-decoration:none;
+  border-bottom:1px solid rgba(0,0,0,.35);
+}
+.link-corner a:hover{ border-bottom-color:#000000; }
+
+
+header.top{
+  display:flex; align-items:baseline; justify-content:space-between;
+  margin-bottom:22px; gap:12px; flex-wrap:wrap;
+}
+.eyebrow{
+  font-family:'Times New Roman', Times, serif;
+  font-size:14px; letter-spacing:.14em; text-transform:uppercase;
+  color:var(--iodine); opacity:.9;
+}
+h1{
+  font-family:'Times New Roman', Times, serif;
+  font-weight:600;
+  font-size:clamp(34px,5.5vw,48px);
+  margin:2px 0 0;
+  letter-spacing:-.01em;
+}
+.score-pill{
+  font-family:'Times New Roman', Times, serif;
+  font-size:16px;
+  background:rgba(64,224,208,.105);
+  border:1px solid var(--line);
+  border-radius:100px;
+  padding:8px 16px;
+  display:flex; align-items:center; gap:8px;
+  white-space:nowrap;
+}
+.score-pill b{color:var(--correct); font-weight:600;}
+
+
+.progress-rail{
+  height:6px; width:100%;
+  background:rgba(0,0,0,.08);
+  border-radius:4px; overflow:hidden;
+  margin-bottom:28px;
+  border:1px solid var(--line);
+}
+.progress-fill{
+  height:100%;
+  background:linear-gradient(90deg,var(--iodine-dim),var(--iodine));
+  width:2%;
+  transition:width .4s cubic-bezier(.4,0,.2,1);
+}
+
+
+.card{
+  background:rgba(64,224,208,.105);
+  border:1px solid var(--line);
+  border-radius:18px;
+  padding:32px 28px 26px;
+  position:relative;
+  overflow:hidden;
+}
+.card::before{
+  content:"";
+  position:absolute; top:0; left:0; right:0; height:3px;
+  background:linear-gradient(90deg,var(--iodine),transparent 70%);
+}
+.qmeta{
+  display:flex; align-items:center; gap:12px; margin-bottom:14px;
+}
+.qnum{
+  font-family:'Times New Roman', Times, serif;
+  font-size:20.8px; color:var(--iodine);
+  background:rgba(64,224,208,.105);
+  border:1px solid rgba(0,0,0,.35);
+  border-radius:8px;
+  padding:4px 10px;
+}
+.qtopic{
+  font-family:'Times New Roman', Times, serif;
+  font-size:18.2px; letter-spacing:.06em; text-transform:uppercase;
+  color:var(--paper); opacity:.55;
+}
+.qtext{
+  font-family:'Times New Roman', Times, serif;
+  font-weight:500;
+  font-size:clamp(16.1px,2.17vw,19.6px);
+  line-height:1.38;
+  margin:0 0 24px;
+}
+#quizCard .qtext{font-size:calc(2 * (clamp(16.1px,2.17vw,19.6px)))}
+.hint{
+  font-family:'Times New Roman', Times, serif;
+  font-size:9.8px;
+  color:var(--paper-dim);
+  margin:-16px 0 20px;
+  opacity:.7;
+}
+#quizCard .hint{font-size:calc(2 * (9.8px))}
+
+
+.options{ display:flex; flex-direction:column; gap:10px; }
+.opt{
+  display:flex; align-items:center; gap:14px;
+  text-align:left;
+  background:rgba(64,224,208,.105);
+  border:1px solid var(--line);
+  border-radius:12px;
+  padding:14px 16px;
+  cursor:pointer;
+  font-size:22.8px;
+  line-height:1.45;
+  color:var(--paper);
+  transition:border-color .18s, background .18s, transform .12s;
+  font-family:'Times New Roman', Times, serif;
+}
+.opt:hover:not(.locked){
+  border-color:rgba(0,0,0,.5);
+  background:rgba(64,224,208,.14);
+}
+.opt:active:not(.locked){ transform:scale(.995); }
+.opt .letter{
+  font-family:'Times New Roman', Times, serif;
+  font-size:19.2px; font-weight:600;
+  color:var(--iodine);
+  width:28.8px; height:28.8px; flex:0 0 28.8px;
+  border:1px solid rgba(0,0,0,.4);
+  border-radius:50%;
+  display:flex; align-items:center; justify-content:center;
+  transition:all .18s;
+}
+.opt .status-icon{
+  margin-left:auto; flex:0 0 auto;
+  width:22px; height:22px;
+  display:flex; align-items:center; justify-content:center;
+  opacity:0; transform:scale(.5);
+  transition:all .25s cubic-bezier(.34,1.56,.64,1);
+}
+.opt.selected{ border-color:var(--iodine); background:rgba(64,224,208,.105); }
+.opt.selected .letter{ background:var(--iodine); color:var(--ink-900); border-color:var(--iodine); }
+
+.opt.reveal-correct{
+  border-color:var(--correct);
+  background:rgba(79,174,111,.10);
+  box-shadow:0 0 0 1px var(--correct-glow), 0 0 18px -4px var(--correct-glow);
+}
+.opt.reveal-correct .letter{ background:var(--correct); color:var(--ink-900); border-color:var(--correct); }
+.opt.reveal-correct .status-icon{ opacity:1; transform:scale(1); color:var(--correct); }
+
+.opt.reveal-wrong{
+  border-color:var(--wrong);
+  background:rgba(226,96,79,.08);
+}
+.opt.reveal-wrong .letter{ background:var(--wrong); color:#ffffff; border-color:var(--wrong); }
+.opt.reveal-wrong .status-icon{ opacity:1; transform:scale(1); color:var(--wrong); }
+
+.opt.locked{ cursor:default; }
+.opt.locked:not(.reveal-correct):not(.reveal-wrong){ opacity:.55; }
+
+
+.controls{
+  display:flex; align-items:center; justify-content:space-between;
+  gap:12px; margin-top:24px;
+}
+.btn{
+  font-family:'Times New Roman', Times, serif;
+  font-size:16px; letter-spacing:.03em;
+  border-radius:10px; padding:12px 20px;
+  border:1px solid var(--line);
+  background:rgba(64,224,208,.105);
+  color:var(--paper);
+  cursor:pointer;
+  transition:all .18s;
+}
+.btn:hover:not(:disabled){ border-color:rgba(0,0,0,.4); background:rgba(64,224,208,.14); }
+.btn:disabled{ opacity:.3; cursor:not-allowed; }
+.btn.primary{
+  background:var(--iodine); border-color:var(--iodine); color:var(--ink-900); font-weight:600;
+}
+.btn.primary:hover:not(:disabled){ background:var(--iodine-dim); border-color:var(--iodine-dim); }
+.selectcount{
+  font-family:'Times New Roman', Times, serif; font-size:14px; color:var(--paper-dim); opacity:.7;
+}
+
+
+.final{
+  text-align:center; padding:60px 24px;
+}
+.final .ring{
+  width:150px; height:150px; margin:0 auto 28px;
+  border-radius:50%;
+  display:flex; align-items:center; justify-content:center;
+  background:conic-gradient(var(--correct) calc(var(--pct,0)*1%), rgba(0,0,0,.08) 0);
+  position:relative;
+}
+.final .ring::before{
+  content:""; position:absolute; inset:10px; border-radius:50%;
+  background:var(--ink-800);
+}
+.final .ring span{ position:relative; font-family:'Times New Roman', Times, serif; font-size:38px; font-weight:600; }
+.rings-dual{
+  display:flex; justify-content:center; align-items:flex-start;
+  gap:36px; flex-wrap:wrap; margin-bottom:28px;
+}
+.ring-single{ display:flex; justify-content:center; }
+.ring-single .ring{ margin:0 auto 28px; }
+.ring-item{ display:flex; flex-direction:column; align-items:center; gap:12px; }
+.ring-item .ring{ margin:0; }
+.ring-label{
+  font-family:'Times New Roman', Times, serif; font-size:15px;
+  color:var(--paper-dim);
+}
+.final h2{ font-family:'Times New Roman', Times, serif; font-size:34px; margin:0 0 10px; }
+.final p{ color:var(--paper-dim); font-size:18px; margin:0 0 28px; }
+.final-result{
+  font-weight:600; color:var(--paper); font-size:18px;
+  margin:-14px 0 28px !important;
+}
+.final-theme{
+  text-align:center;
+  font-size:29px;
+  font-weight:600;
+  letter-spacing:.01em;
+  margin:0 0 22px;
+  padding-bottom:14px;
+  border-bottom:1px solid var(--line);
+}
+.mistakes-link{
+  margin:-14px 0 22px !important;
+}
+.mistakes-link a{
+  font-style:italic;
+  font-size:17px;
+  color:#000000;
+  text-decoration:none;
+  border-bottom:1px solid rgba(0,0,0,.4);
+  cursor:pointer;
+}
+.mistakes-link a:hover{ border-bottom-color:#000000; }
+.vk-link{
+  text-align:center;
+  margin:0 0 20px;
+}
+.vk-link a{
+  font-style:italic;
+  font-size:16px;
+  color:#000000;
+  text-decoration:none;
+  border-bottom:1px solid rgba(0,0,0,.4);
+  cursor:pointer;
+}
+.vk-link a:hover{ border-bottom-color:#000000; }
+.attempts-block{
+  margin-top:34px;
+  padding-top:22px;
+  border-top:1px solid var(--line);
+  text-align:left;
+}
+.attempts-title{
+  font-size:16px; font-weight:600; margin-bottom:12px; text-align:center;
+}
+.attempts-list{ display:flex; flex-direction:column; gap:8px; }
+.attempt-row{
+  display:flex; align-items:center; justify-content:space-between;
+  gap:10px;
+  font-size:15px;
+  padding:8px 12px;
+  border:1px solid var(--line);
+  border-radius:8px;
+  background:rgba(0,0,0,.02);
+}
+.attempt-row .attempt-num{ font-weight:600; }
+
+
+.name-input{
+  width:100%;
+  font-family:'Times New Roman', Times, serif;
+  font-size:19px;
+  padding:14px 16px;
+  border:1px solid var(--line);
+  border-radius:12px;
+  background:rgba(64,224,208,.105);
+  color:var(--paper);
+  margin-bottom:20px;
+}
+.name-input:focus{ outline:none; border-color:#000000; }
+.name-input::placeholder{ color:var(--paper-dim); opacity:.6; }
+
+footer.foot{
+  margin-top:30px; text-align:center;
+  font-family:'Times New Roman', Times, serif;
+  font-size:13px; color:var(--paper-dim); opacity:.45;
+}
+
+@media (max-width:480px){
+  .card{ padding:24px 18px 20px; }
+  .controls{ flex-wrap:wrap; }
+}
+
+#restartBtn{display:none!important}
+</style>
+<script type="application/ld+json">{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://reactifff.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Organic Chemistry Tests",
+          "item": "https://reactifff.com/organic-chemistry"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "9. Phenols",
+          "item": "https://reactifff.com/organic-chemistry/9-phenols"
+        }
+      ]
+    },
+    {
+      "@type": "Quiz",
+      "name": "Organic Chemistry Test: Phenols",
+      "description": "Take the online organic chemistry test on \"Phenols\" (A-Level / AP Chemistry 2027 format). Test your knowledge of their properties, preparation and reactions for free, with explanations.",
+      "educationalLevel": "A-Level / AP Grade 11",
+      "about": "Chemistry",
+      "isAccessibleForFree": true,
+      "provider": {
+        "@type": "Organization",
+        "name": "REACTIFFF",
+        "url": "https://reactifff.com/"
+      },
+      "url": "https://reactifff.com/organic-chemistry/9-phenols",
+      "inLanguage": "ru"
+    }
+  ]
+}</script>
+<style id="seo-tasks-css">
+.seo-tasks{max-width:1000px;margin:36px auto 0;padding:0 4px;content-visibility:auto;contain-intrinsic-size:auto 1200px;font-family:'Times New Roman',Times,serif;color:#202a37}
+.seo-tasks>h2{font-size:22px;margin:0 0 6px}.seo-tasks>p{margin:0 0 16px;font-style:italic;color:#64707f;font-size:15px}
+.seo-task{border-top:1px solid #d7e1ee;padding:12px 0}.seo-task h3{font-size:17px;margin:0 0 6px}
+.seo-q{margin:0 0 6px;line-height:1.45}.seo-items,.seo-opts{margin:4px 0 0;padding-left:22px;line-height:1.5}
+.seo-items{list-style:none;padding-left:4px}.seo-opts li,.seo-items li{margin:2px 0}
+</style>
+<meta content="Ablialimov Osman Kurtsaytovich, Proshina Irina Vasilievna, REACTIFFF" name="author"/>
+<meta content="REACTIFFF (reactifff.com)" name="copyright"/>
+<script defer="" src="/assets/js/vk-gate.js?v=2"></script>
+<link href="/assets/css/rx-nav.css?v=2" rel="stylesheet"/>
+</head>
+<body class="test-page">
+<header class="subpage-header">
+<div class="container">
+<a class="brand-link" href="/">REACTIFFF</a>
+<nav aria-label="Breadcrumbs" class="breadcrumbs">
+<a href="/">Home</a> <span class="bc-sep">→</span> <a href="/organic-chemistry">Organic Chemistry Tests</a> <span class="bc-sep">→</span> <span aria-current="page" class="bc-current">9. Phenols</span>
+</nav><div aria-label="Website Sections" class="rx-sitenav" role="navigation"><a href="/exams">Exam Practice</a><a href="/organic-chemistry">Organic Chemistry</a><a href="/practice-quizzes">Practice Quizzes</a><a href="/final-tests">Final Tests</a><details><summary>Reference Materials</summary><div><a href="/solubility-table">Solubility table</a><a href="/periodic-table">Periodic Table</a><a href="/calculator">Calculator</a></div></details><details><summary>Tutor</summary><div><a href="/igcse-chemistry-tutor">IGCSE Chemistry</a><a href="/a-level-chemistry-tutor">A-Level &amp; AP Chemistry</a><a href="/university-chemistry">University &amp; Pre-Med Chemistry</a><a href="/igcse-chemistry">IGCSE Chemistry</a></div></details><a class="rx-vk" href="https://t.me/reactifff" rel="noopener" target="_blank">Telegram</a></div>
+</div>
+</header>
+<main class="container test-wrapper">
+<h1 class="test-h1">Organic Chemistry Test: Phenols</h1>
+<section class="org-theory-box" id="konsp" style="max-width:760px;margin:0 auto 24px;padding:20px 24px;border-radius:16px;background:rgba(64,224,208,.105);border:1px solid rgba(0,0,0,.18);color:#000;font-family:'Times New Roman',Times,serif;line-height:1.55;"><h2 style="margin:0 0 12px;font-size:22px;color:#000;">Revision Summary: Phenols</h2><ul style="margin:0 0 14px;padding-left:22px;font-size:17px;"><li style="margin-bottom:6px;">The simplest representative is phenol C₆H₅OH (carbolic acid), in which the −OH group is directly attached to the benzene ring.</li><li style="margin-bottom:6px;">Phenol is more acidic than alcohols: it reacts with active metals (Na) and with alkalis (NaOH → sodium phenoxide C₆H₅ONa + H₂O), but it is a weaker acid than carbonic acid, so it does not react with NaHCO₃.</li><li style="margin-bottom:6px;">Qualitative tests for phenol: bromine water gives a white precipitate of 2,4,6-tribromophenol; iron(III) chloride, FeCl₃, solution gives a violet color.</li></ul><p style="margin:0;padding:12px 14px;border-radius:10px;background:#fff;border-left:3px solid #000;font-size:16px;"><strong>Important for A-Level / AP Chemistry:</strong> Sodium phenolate in aqueous solution decomposes even with weak carbonic acid (when CO₂ is bubbled through the solution, phenol precipitates and NaHCO₃ is formed).</p></section>
+<div id="testApp">
+<div class="wrap">
+<header class="top">
+<div></div>
+<div style="display:none"><b id="scoreVal">0</b><span id="scoreTotal">0</span></div>
+</header>
+<div class="progress-rail"><div class="progress-fill" id="progressFill"></div></div>
+<div class="card start" id="startCard">
+<div class="qmeta">
+<span class="qnum">Before you begin</span>
+</div>
+<div class="qtext" style="margin-bottom:16px;">Enter your first and last name</div>
+<input autocomplete="off" class="name-input" id="studentName" placeholder="For example: John Smith" type="text"/>
+<div class="controls" style="justify-content:flex-end;">
+<button class="btn primary" id="startBtn">Start test →</button>
+</div>
+</div>
+<div class="card" id="quizCard" style="display:none;">
+<div class="qmeta">
+<span class="qnum" id="qNum">No. 01 / 50</span>
+<span class="qtopic" id="qTopic">Classification</span>
+</div>
+<div class="qtext" id="qText"></div>
+<div class="hint" id="qHint">Choose two options.</div>
+<div class="options" id="optionsList"></div>
+<div class="controls">
+<button class="btn" id="prevBtn">← Back</button>
+<span class="selectcount" id="selectCount"></span>
+<button class="btn primary" disabled="" id="nextBtn">Submit →</button>
+</div>
+</div>
+<div class="card final" id="finalCard" style="display:none;">
+<p class="vk-link"></p>
+<div class="final-theme">Phenols: structure and chemical properties</div>
+<div class="ring-single" id="ringSingle">
+<div class="ring" id="ring"><span id="finalPct">0%</span></div>
+</div>
+<div class="rings-dual" id="ringsDual" style="display:none;">
+<div class="ring-item">
+<div class="ring" id="ring1"><span id="finalPct1">0%</span></div>
+<div class="ring-label">First attempt</div>
+</div>
+<div class="ring-item">
+<div class="ring" id="ring2"><span id="finalPct2">0%</span></div>
+<div class="ring-label">Error review</div>
+</div>
+</div>
+<h2 id="finalTitle">Test completed</h2>
+<p id="finalSub">You answered correctly <span id="finalScore">0</span> out of 50 questions</p>
+<p class="final-result" id="finalResult">Result: <span id="finalResultScore">0</span> out of <span id="finalResultTotal">50</span> (<span id="finalResultPct">0</span>%)</p>
+<p class="final-result" id="finalStudent" style="display:none;">Student: <span id="finalStudentName"></span></p>
+<p class="final-result" id="finalTime">Time taken: <span id="finalTimeVal">00:00</span></p>
+<p class="mistakes-link" id="mistakesLink" style="display:none;"><a href="javascript:void(0)" id="mistakesBtn">Review mistakes (<span id="mistakesCount">0</span>)</a></p>
+<button class="btn primary" id="restartBtn">Start over</button>
+<div class="attempts-block" id="attemptsBlock" style="display:none;">
+<div class="attempts-title">Attempt history</div>
+<div class="attempts-list" id="attemptsList"></div>
+</div>
+</div>
+<footer class="foot">Phenols · phenol · hydroxyl group · acidic properties · electrophilic substitution · reaction with FeCl₃ · cumene process</footer>
+</div>
+<script>
+const QUESTIONS = [{"topic": "Structure", "q": "Select the correct statements about phenol:", "opts": ["Cresol is the simplest member of the phenols.", "The hydroxyl group is bonded directly to a carbon atom of the aromatic (benzene) ring.", "The hydroxyl group in phenol is attached to a carbon atom that is not part of the aromatic ring.", "The molecular formula of phenol is C₆H₆O", "Phenol is classified as an alcohol.", "Phenol does not contain an aromatic ring."], "correct": [1, 3]}, {"topic": "Structure", "q": "Select the correct statements about the structural differences between phenol and aromatic alcohols (e.g., phenylmethanol, also known as benzyl alcohol):", "opts": ["In benzyl alcohol, the hydroxyl group is attached to a carbon atom in the side chain, not in the ring", "Phenol and benzyl alcohol are isomers with identical reactivity.", "Benzyl alcohol has distinctly acidic properties, whereas phenol shows the typical properties of an alcohol.", "In phenol, the hydroxyl group is bonded directly to a carbon atom of the benzene ring", "Phenol and benzyl alcohol belong to the same class of compounds and have identical properties.", "The position of the hydroxyl group in the molecule does not affect the properties of phenol."], "correct": [0, 3]}, {"topic": "Structure", "q": "Select the correct statements about the mutual influence of the hydroxyl group and the benzene ring in the phenol molecule:", "opts": ["the mutual influence of the -OH group and the ring makes phenol less reactive than benzene", "conjugation shifts electron density from the oxygen atom to the ring", "the lone pair of electrons on the oxygen atom is conjugated with the π-system of the benzene ring", "the shift of electron density into the ring hinders electrophilic substitution in the benzene ring of phenol", "this shift in electron density makes the hydrogen atom of the hydroxyl group more labile, so phenol is more acidic than alcohols", "conjugation does not affect the properties of phenol"], "correct": [2, 4]}, {"topic": "Nomenclature", "q": "Choose the correct names for the phenols:", "opts": ["propane-1,2-diol", "phenol", "toluene", "benzyl alcohol", "styrene", "Cresol (methylphenol)"], "correct": [1, 5]}, {"topic": "Classification", "q": "Select the correct statements about polyhydric phenols:", "opts": ["Polyhydric phenols do not occur naturally.", "All three of the dihydroxybenzenes mentioned are homologues, not isomers.", "Pyrocatechol (catechol), resorcinol, and hydroquinone are examples of dihydric phenols (dihydroxybenzenes).", "Polyhydric phenols belong to the class of polyhydric alcohols.", "Pyrogallol is an example of a monohydric phenol.", "Polyhydric phenols contain several hydroxyl groups bonded directly to carbon atoms of the aromatic ring."], "correct": [2, 5]}, {"topic": "Physical properties", "q": "Select the correct statements about the physical properties of phenol:", "opts": ["Phenol is a gas under normal conditions.", "Phenol is completely harmless on contact with the skin.", "Phenol is sparingly soluble in cold water but readily soluble in hot water.", "Phenol is miscible with water in all proportions at room temperature.", "Phenol is completely harmless to the human body.", "Phenol is a crystalline solid with a characteristic odour at room temperature and pressure."], "correct": [2, 5]}, {"topic": "Chemical Properties", "q": "Select the correct statements about the acidic properties of phenol:", "opts": ["Phenol is a stronger acid than ethanoic (acetic) acid.", "Unlike alcohols, phenol does not react with alkali solutions.", "Phenol reacts with aqueous alkalis to form phenoxides and water.", "Phenol is a stronger acid than carbonic acid.", "Phenol is more acidic than saturated monohydric alcohols.", "Phenol does not react with reactive metals."], "correct": [2, 4]}, {"topic": "Chemical Properties", "q": "Select the correct statements about the reaction of phenol with sodium hydroxide solution:", "opts": ["the reaction is classified as a neutralization reaction, which is characteristic of the acidic properties of phenol", "phenol does not react with sodium hydroxide", "the products of the reaction are sodium phenoxide and water", "primary monohydric alcohols, like phenol, react readily with aqueous alkali solutions", "alcohols (e.g., ethanol) react with alkalis in a similar way to phenol and just as readily", "this distinction is of no practical significance in the analysis of substances"], "correct": [0, 2]}, {"topic": "Chemical Properties", "q": "Choose the correct statements about the reaction of sodium phenoxide with carbonic acid (or CO₂ and water):", "opts": ["the products of the reaction are benzene and sodium carbonate", "sodium phenoxide does not react with carbonic acid", "the reaction confirms that phenol is a weaker acid than carbonic acid", "the reaction confirms that phenol is a stronger acid than carbonic acid", "this reaction illustrates the principle that a weaker acid displaces a stronger acid from its salt", "Bubbling CO₂ through sodium phenoxide solution liberates free phenol."], "correct": [2, 5]}, {"topic": "Chemical Properties", "q": "Select the correct statements comparing the acidity of phenol, alcohols and carboxylic acids:", "opts": ["phenol is the strongest acid of the three types of compounds listed", "all three classes of compounds are equally acidic", "phenol is a weaker acid than most carboxylic acids (e.g., acetic acid)", "phenol is a stronger acid than acetic acid but a weaker acid than carbonic acid", "phenol is a stronger acid than primary monohydric alcohols", "order of increasing acidity: alcohols < phenol < carboxylic acids"], "correct": [2, 4]}, {"topic": "Chemical Properties", "q": "Select the correct statements about the reaction of phenol with sodium metal:", "opts": ["Like alcohols, phenol reacts with sodium, releasing hydrogen.", "The product of the reaction of phenol with sodium is benzene.", "Phenol reacts with sodium more vigorously than carboxylic acids do.", "The reaction confirms that the hydroxyl group of phenol does not contain a labile hydrogen atom.", "Phenol does not react with reactive metals.", "The product of the reaction is sodium phenoxide."], "correct": [0, 5]}, {"topic": "Chemical Properties", "q": "Select the correct statements about the reaction of phenol with bromine water:", "opts": ["Phenol does not react with bromine water in the absence of a catalyst.", "Phenol reacts with bromine water at room temperature, without a catalyst, to form a white precipitate of 2,4,6-tribromophenol.", "No catalyst is required for the bromination of benzene, just as none is needed for the bromination of phenol.", "The reaction of phenol with bromine water has no analytical significance.", "Phenol reacts with bromine significantly more slowly than benzene does, despite the influence of the hydroxyl group.", "The reaction is classified as an electrophilic substitution reaction on the ring."], "correct": [1, 5]}, {"topic": "Qualitative tests", "q": "Select the correct observations for the bromine water test on phenol:", "opts": ["formation of a white precipitate of 2,4,6-tribromophenol", "the solution turns blue", "disappearance of the yellow-orange color of bromine water", "formation of a brick-red precipitate", "evolution of a pungent-smelling gas", "the reaction occurs only in the presence of a catalyst, just like the bromination of benzene"], "correct": [0, 2]}, {"topic": "Chemical Properties", "q": "Select the correct statements about the effect of the hydroxyl group on the reactivity of the benzene ring in phenol:", "opts": ["The activating effect of the -OH group is due to the withdrawal of electron density from the ring by the inductive effect.", "The hydroxyl group is an ortho/para-directing (type I) substituent that activates the ring towards electrophilic substitution.", "The hydroxyl group deactivates the ring, slowing down electrophilic substitution reactions.", "The hydroxyl group directs substitution exclusively to the meta position.", "The hydroxyl group directs electrophilic substitution mainly to the ortho and para positions.", "Phenol undergoes electrophilic substitution reactions (bromination, nitration) less readily than benzene does."], "correct": [1, 4]}, {"topic": "Chemical Properties", "q": "Select the correct statements about the nitration of phenol:", "opts": ["Picric acid has no industrial applications.", "Nitration of phenol with concentrated nitric acid (in a nitrating mixture) under more forcing conditions can produce 2,4,6-trinitrophenol (picric acid).", "Phenol is more difficult to nitrate than benzene.", "The nitration of phenol under mild conditions always gives exclusively 3-nitrophenol (*m*-nitrophenol).", "Phenol reacts with dilute nitric acid much more readily than benzene does.", "Phenol does not undergo nitration."], "correct": [1, 4]}, {"topic": "Chemical Properties", "q": "Select the correct statements about the sulfonation of phenol:", "opts": ["phenol reacts with concentrated sulfuric acid to form phenolsulfonic acid", "the sulfonation of phenol proceeds more slowly than that of benzene, despite the influence of the hydroxyl group", "sulfonation is classified as an addition reaction", "phenol does not react with sulfuric acid", "the product of the sulfonation of phenol is benzenesulfonic acid", "The reaction is classified as an electrophilic substitution reaction on the ring."], "correct": [0, 5]}, {"topic": "Qualitative tests", "q": "Select the correct statements about the chemical test for phenol using iron(III) chloride:", "opts": ["The intensity and shade of the colour never depend on the structure of the phenol.", "This reaction is a qualitative test for the presence of a phenolic hydroxyl group.", "Alcohols give exactly the same colour reaction with FeCl₃ as phenols do", "The reaction of phenol with FeCl₃ is accompanied by gas evolution.", "Phenol reacts with FeCl₃ solution to give a characteristic violet (or blue-violet) colour.", "All organic compounds give the same colour reaction with FeCl₃."], "correct": [1, 4]}, {"topic": "Chemical Properties", "q": "Select the correct statements about the hydrogenation of phenol:", "opts": ["The product of the hydrogenation of phenol is benzene.", "The hydrogenation reaction results in saturation of the aromatic ring.", "The hydrogenation of phenol is classified as a substitution reaction of the hydroxyl group.", "Phenol undergoes hydrogenation at room temperature and pressure without a catalyst.", "The hydrogenation of phenol in the presence of a catalyst (Ni, Pt) at elevated temperature and pressure gives cyclohexanol.", "In the hydrogenation of phenol, the product loses the hydroxyl group, but the ring remains aromatic."], "correct": [1, 4]}, {"topic": "Chemical Properties", "q": "Select the correct statements about the oxidation of phenol:", "opts": ["The product of the mild oxidation of phenol is methane.", "Phenol is readily oxidised in air, as shown by its gradual darkening during storage.", "Unlike alcohols, phenol is completely resistant to oxidation.", "Oxidation of phenol by strong oxidizing agents (e.g., K₂Cr₂O₇ in an acidic medium) can produce quinones", "Phenol is more difficult to oxidise than alkanes, despite having a hydroxyl group attached to the aromatic ring.", "Select the correct statements about the cumene process for the manufacture of phenol:"], "correct": [1, 3]}, {"topic": "Synthesis", "q": "The cumene process involves the oxidation of cumene (isopropylbenzene) by atmospheric oxygen to form cumene hydroperoxide.", "opts": ["Phenol is produced by the cumene process without the formation of any by-products.", "The cumene process is rarely used in modern industry.", "The only feedstock for the cumene process is natural gas.", "Cumene hydroperoxide decomposes in an acidic medium to give phenol and acetone.", "The cumene process is based on the direct chlorination of benzene.", "Choose the correct statements about the toxicity and hazards of phenol:"], "correct": [0, 4]}, {"topic": "Synthesis", "q": "Select the correct statements about the production of phenol from chlorobenzene:", "opts": ["Subsequent acidification of sodium phenoxide liberates free phenol.", "The reaction of chlorobenzene with an alkali is classified as an electrophilic addition reaction.", "The reaction of chlorobenzene with aqueous alkali at high temperature and pressure produces sodium phenoxide.", "Chlorobenzene reacts with alkali under ordinary conditions, without heating or increased pressure.", "This process takes place under significantly milder conditions than the hydrolysis of ordinary haloalkanes, as the chlorine atom in chlorobenzene is more reactive.", "Chlorobenzene cannot be used as a starting material for the production of phenol."], "correct": [0, 2]}, {"topic": "Synthesis", "q": "Select the correct statements about the production of phenol from coal tar:", "opts": ["Phenol is present in small amounts in coal tar and can be isolated by processing the tar.", "Coal tar contains only saturated hydrocarbons and no phenol.", "The extraction of phenol from natural sources is of greater industrial importance than its synthetic production", "In modern industry, phenol is obtained exclusively from coal tar.", "Coal tar does not contain any aromatic compounds.", "Coal processing was historically one of the first methods of obtaining phenol."], "correct": [0, 5]}, {"topic": "Application", "q": "Select the correct statements about the uses of phenol:", "opts": ["phenol is used exclusively in the food industry", "phenol is completely harmless and requires no special precautions during handling", "phenol is used as a raw material in the production of phenol-formaldehyde resins", "phenol has no applications in the petrochemical or chemical industries", "phenol is used in the production of certain pharmaceuticals and antiseptics", "phenol is not used in the production of dyes or pesticides"], "correct": [2, 4]}, {"topic": "Application", "q": "Select the correct statements about phenol–formaldehyde resins:", "opts": ["Phenol-formaldehyde resins are exclusively thermosetting polymers.", "Phenol–formaldehyde resins are produced by the polycondensation of phenol with formaldehyde.", "Phenol–formaldehyde resins are produced exclusively from benzene, without the involvement of phenol.", "Phenol–formaldehyde resins are not used to manufacture plastics or adhesives.", "Polycondensation is a polymer-forming reaction accompanied by the release of a low-molecular-mass by-product (such as water).", "The production of phenol–formaldehyde resins has no industrial significance."], "correct": [1, 4]}, {"topic": "Application", "q": "Select the correct statements about the uses of cresols (methylphenols) and other phenol derivatives:", "opts": ["Phenol derivatives are not used in the pharmaceutical industry.", "Phenol derivatives are never used in the manufacture of pesticides.", "Cresols are used as disinfectants.", "Cresols have no practical applications.", "Cresols are carboxylic acids.", "Cresols (methylphenols) are derivatives of phenol."], "correct": [2, 5]}, {"topic": "Application", "q": "Phenol is completely safe for humans, whatever the type of contact.", "opts": ["Phenol is toxic if its vapour is inhaled or if it is ingested.", "Phenol has no bactericidal properties.", "Phenol is harmless to the environment when it enters bodies of water.", "No safety precautions are required when working with phenol.", "Phenol causes chemical burns on contact with the skin.", "Choose the correct statements about the molecular formula and classification of phenol:"], "correct": [1, 5]}, {"topic": "Structure", "q": "Phenol does not show the aromatic properties associated with the benzene ring.", "opts": ["Phenol belongs to the same class of organic compounds as the alcohols.", "Phenol is classified as an aromatic compound in which a hydroxyl group is bonded directly to a carbon atom of the ring.", "Phenol is classified as a hydrocarbon.", "OH is not equivalent to the formula C<sub>6</sub>H<sub>5</sub>OH.", "The molecular formula of phenol is C₆H₆O", "The molecular formula of phenol, C₆H₅OH, is not equivalent to C₆H₆O"], "correct": [2, 4]}, {"topic": "Chemical Properties", "q": "Choose the correct statements about the reaction of phenol with sodium metal:", "opts": ["hydrochloric acid", "methane", "sodium chloride", "sodium bicarbonate", "bromine water", "sodium hydroxide"], "correct": [4, 5]}, {"topic": "Chemical Properties", "q": "The reaction produces benzene.", "opts": ["The reaction of 2 moles of phenol with excess sodium releases 2 moles of hydrogen.", "The reaction of 2 moles of phenol with excess sodium releases 1 mole of hydrogen.", "The reaction produces sodium hydroxide.", "Phenol does not react with sodium.", "The reaction produces sodium phenoxide.", "Select the correct statements comparing the reactivity of phenol and benzene in electrophilic substitution reactions:"], "correct": [2, 5]}, {"topic": "Chemical Properties", "q": "Phenol undergoes electrophilic substitution reactions much more readily than benzene does.", "opts": ["The difference in reactivity is explained by the electron-withdrawing effect of the hydroxyl group in phenol.", "The difference in reactivity is explained by the electron-withdrawing effect of the hydroxyl group of phenol.", "The bromination of benzene requires a catalyst, whereas phenol reacts with bromine water without one.", "Benzene undergoes electrophilic substitution more readily than phenol does.", "Phenol and benzene show exactly the same reactivity in these reactions.", "The nitration of phenol requires much harsher conditions than the nitration of benzene."], "correct": [0, 2]}, {"topic": "Structure", "q": "Select the correct statements about the three positional isomers (ortho-, meta- and para-) of monosubstituted phenols:", "opts": ["All three isomers of cresol have the same molecular formula.", "Cresols have no structural isomers.", "Ortho-cresol, meta-cresol, and para-cresol differ in the position of the methyl group relative to the hydroxyl group.", "The various isomers of cresol do not differ from one another in their physical properties.", "Substituted phenols do not exhibit positional isomerism of the substituents.", "The terms ortho, meta, and para have nothing to do with the positions of substituents on the benzene ring."], "correct": [0, 2]}, {"topic": "Chemical Properties", "q": "Select the correct statements about 2,4,6-trinitrophenol (picric acid):", "opts": ["It is a weaker acid than phenol", "It is an alcohol", "It is produced by the oxidation of benzene.", "it is obtained by the nitration of phenol", "is a base", "it is a stronger acid than phenol"], "correct": [3, 5]}, {"topic": "Chemical Properties", "q": "Select the correct statements about the ability of phenol to form hydrogen bonds:", "opts": ["phenol molecules can form intermolecular hydrogen bonds because the O-H bond is polar", "phenol cannot form hydrogen bonds with water molecules", "hydrogen bonding explains the relatively high melting point of phenol compared with that of benzene, which has a similar molecular mass", "phenol is incapable of forming hydrogen bonds", "the melting point of phenol is lower than that of benzene, despite the ability of phenol to form hydrogen bonds", "hydrogen bonding does not affect the solubility of phenol in water"], "correct": [0, 2]}, {"topic": "Chemical Properties", "q": "Choose the correct statements about the stoichiometry of the reaction of phenol with bromine water:", "opts": ["Hydrogen bromide is not formed in the reaction.", "Each mole of phenol consumes 3 moles of bromine.", "1 mole of bromine is consumed per mole of phenol.", "Each mole of phenol produces 3 moles of hydrogen bromide.", "2 moles of bromine are consumed per 1 mole of phenol.", "Bromobenzene is formed in the reaction."], "correct": [1, 3]}, {"topic": "Classification", "q": "Select the correct statements about how phenols are classified in relation to other classes of oxygen-containing organic compounds:", "opts": ["Phenols are more acidic than carboxylic acids.", "Unlike carboxylic acids, phenols do not exhibit any acidic properties at all.", "Phenols are classified separately from alcohols because of their distinctive structure and properties.", "Phenols are classed as hydrocarbons, not as oxygen-containing compounds.", "Phenols are defined by the presence of a hydroxyl group bonded directly to a carbon atom of the aromatic ring.", "The chemical properties of phenols are identical to those of alcohols."], "correct": [2, 4]}, {"topic": "Isomerism", "q": "Choose the correct statements about isomerism in cresols (methylphenols, C₇H₈O):", "opts": ["The various isomers of cresol have exactly the same physical properties.", "Cresols have no structural isomers.", "Cresol is not an isomer of either benzyl alcohol or anisole.", "All isomers of cresol have the same molecular formula, C₇H₈O.", "Cresols are carboxylic acids.", "Ortho-, meta-, and para-cresol are structural isomers of one another."], "correct": [3, 5]}, {"topic": "Chemical Properties", "q": "Select the correct statements about the reaction of phenol with formaldehyde in the presence of a catalyst:", "opts": ["Polycondensation occurs without the release of any by-products.", "The reaction is classified as a condensation polymerisation (polycondensation) reaction.", "the reaction product is an ether", "The reaction of phenol with formaldehyde is the basis for the production of phenol–formaldehyde resins.", "The reaction of phenol with formaldehyde has no practical significance.", "Only one type of polymer is ever obtained, regardless of the reaction conditions."], "correct": [1, 3]}, {"topic": "Chemical Properties", "q": "Select the correct statements comparing the properties of phenol and ethanol:", "opts": ["Phenol forms a white precipitate with bromine water, whereas ethanol does not react with bromine water.", "Ethanol is a stronger acid than phenol.", "Phenol reacts with sodium hydroxide solution, whereas ethanol does not.", "Both phenol and ethanol react with bromine water.", "Ethanol reacts with sodium hydroxide solution.", "Phenol and ethanol both give a violet color with iron(III) chloride."], "correct": [0, 2]}, {"topic": "Physical properties", "q": "Select the correct statements about the odor and appearance of phenol:", "opts": ["Phenol is odourless.", "Phenol has a characteristic pungent odour.", "Phenol is a gaseous substance at room temperature.", "At room temperature and pressure, phenol is a clear, colorless, odorless liquid that does not change during storage.", "The darkening of phenol during storage is not related to its oxidation in air.", "Phenol is a colourless or pale pink crystalline solid that darkens when stored in air."], "correct": [1, 5]}, {"topic": "Chemical Properties", "q": "Select the correct statements about the combustion of phenol:", "opts": ["Phenol does not burn.", "The complete combustion of 1 mole of phenol produces 6 moles of water.", "complete combustion produces carbon dioxide and water", "The complete combustion of 1 mole of phenol requires 7 moles of oxygen.", "The complete combustion of 1 mole of phenol requires 6 moles of oxygen.", "The products of complete combustion are CO and hydrogen."], "correct": [2, 3]}, {"topic": "Synthesis", "q": "Select the correct statements comparing the cumene process for producing phenol with older methods:", "opts": ["The cumene process is not used in modern industry.", "The cumene process was developed and introduced into industry in the 18th century.", "In modern industry, older methods of phenol production have completely replaced the cumene process.", "The cumene process is more economical than the chlorobenzene route.", "The cumene process yields only one reaction product: phenol.", "The cumene process allows two valuable products, phenol and acetone, to be produced simultaneously."], "correct": [3, 5]}, {"topic": "Chemical Properties", "q": "Select the correct statements about the reaction of phenol with sodium carbonate solution:", "opts": ["Phenol is a stronger acid than carbonic acid, so it readily displaces CO₂ from carbonates.", "phenol, being a weaker acid than carbonic acid, does not displace carbon dioxide from sodium carbonate", "phenol reacts with sodium carbonate solution to form a phenoxide and release carbon dioxide", "phenol reacts vigorously with sodium carbonate, releasing a large amount of gas", "phenol can react with stronger bases (alkalis), but it is not acidic enough to react with sodium carbonate", "this observation confirms the relative acid strengths: phenol is a stronger acid than carbonic acid"], "correct": [1, 4]}, {"topic": "Chemical Properties", "q": "Select the correct statements about the strength of the bond between the hydroxyl group and the aromatic ring in phenol compared with that of the corresponding C–O bond in benzyl alcohol:", "opts": ["benzyl alcohol, in which the -OH group is not directly attached to the ring, reacts with hydrogen halides in the same way as ordinary alcohols", "phenol and benzyl alcohol show identical reactivity towards hydrogen halides", "like alcohols, phenol readily undergoes replacement of its hydroxyl group by a halogen on reaction with ordinary hydrogen halides", "The stability of the C-OH bond in phenol is explained solely by the large mass of the oxygen atom.", "Like ordinary alcohols, phenol readily undergoes substitution of its hydroxyl group by a halogen.", "The C-OH bond in phenol is significantly stronger and more resistant to substitution than the corresponding bond in ordinary alcohols."], "correct": [0, 5]}, {"topic": "Application", "q": "Select the correct statements about phenol–formaldehyde resins:", "opts": ["Phenol–formaldehyde resins are produced from phenol and acetic acid.", "Phenol–formaldehyde resins are completely soluble in water.", "Phenol–formaldehyde resins are produced by the polymerization of styrene.", "Phenol–formaldehyde resins are used to make electrical components and instrument casings.", "Phenol-formaldehyde resins are classified as natural polymers.", "Phenol-formaldehyde resins are produced from phenol and formaldehyde."], "correct": [3, 5]}, {"topic": "Chemical Properties", "q": "Select the correct statements about the reaction of phenol with chlorine in the absence of a catalyst:", "opts": ["No catalyst is required for the analogous reaction with benzene, just as none is needed with phenol.", "Phenol reacts with chlorine much more readily than benzene does because of the activating effect of the hydroxyl group.", "The product of phenol chlorination is hexachlorocyclohexane.", "The reaction is classified as a nucleophilic substitution reaction.", "The reaction product may be a mixture of ortho- and para-chlorophenols.", "Unlike benzene, phenol does not react with chlorine at all without a special catalyst."], "correct": [1, 4]}, {"topic": "Structure", "q": "Select the correct statements about the geometry and electronic structure of the phenol molecule:", "opts": ["The oxygen atom of the hydroxyl group in phenol is conjugated with the aromatic π-system of the ring.", "The decreased electron density at the ortho and para positions explains why electrophilic substitution is directed specifically to the meta position.", "The electronic structure of phenol is identical to that of benzene.", "The ortho and para positions of the phenol ring have a reduced electron density due to conjugation with the oxygen atom.", "Conjugation in the phenol molecule does not affect the electron density distribution in the ring.", "In the phenol molecule, as in benzene, the aromatic ring is planar."], "correct": [0, 5]}, {"topic": "Chemical Properties", "q": "Select the reagents that can be used to distinguish between phenol and ethanol:", "opts": ["acetic acid", "bromine water", "Iron(III) chloride solution.", "sodium chloride solution", "sodium metal", "Litmus solution."], "correct": [1, 2]}, {"topic": "Chemical Properties", "q": "Select the correct statements about the quantitative relationships in the reaction of phenol with sodium hydroxide:", "opts": ["The reaction of 2 moles of phenol with excess sodium releases 2 moles of hydrogen.", "1 mole of phenol reacts with 1 mole of sodium hydroxide.", "The reaction produces 1 mole of sodium phenoxide and 1 mole of water.", "Hydrogen is released as a result of the reaction.", "1 mole of phenol reacts with 2 moles of sodium hydroxide.", "The reaction produces an ester."], "correct": [1, 2]}, {"topic": "Classification", "q": "Select the correct statements about the relationship between phenols and aromatic hydrocarbons:", "opts": ["Phenols, as a class of compounds, are completely unrelated in origin to arenes.", "The structural relationship between arenes and phenols does not give rise to any common chemical properties.", "Phenols do not belong to the class of aromatic hydrocarbons.", "Phenols can be regarded as hydroxy derivatives of arenes.", "None of the methods for preparing phenol uses benzene or its derivatives.", "Phenol can be obtained from benzene, among other starting materials, via intermediates (for example, by the cumene process)."], "correct": [3, 5]}, {"topic": "Structure", "q": "Select the correct statements about the number of σ and π bonds in a molecule of phenol, C₆H₅OH (Kekulé structure):", "opts": ["There are no π-bonds in the molecule.", "A phenol molecule contains 12 σ-bonds", "The Kekulé formula shows three π bonds.", "The Kekulé formula shows four π bonds.", "A phenol molecule contains 14 σ-bonds", "Select the correct statements about the fundamental differences in reactivity between aldehydes and ketones that are important for distinguishing between them in the laboratory:"], "correct": [1, 2]}];
+
+const LETTERS = ["A","B","C","D","E","F"];
+const CHECK_SVG = '<svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>';
+const CROSS_SVG = '<svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line></svg>';
+
+let current = 0;
+let selected = [];
+let revealed = false;
+let answers = new Array(QUESTIONS.length).fill(null);
+let score = 0;
+let startTime = null;
+let studentName = '';
+let attemptHistory = [];
+let reviewMode = false;
+let reviewQueue = [];
+let reviewPos = 0;
+let firstAttemptScore = null;
+let firstAttemptTotal = 0;
+let mistakesTotalCount = 0;
+
+const qNum = document.getElementById('qNum');'qTopic');
+const qText = document.getElementById('qText');'qHint');
+const optionsList = document.getElementById('optionsList');'prevBtn');'nextBtn');'selectCount');'progressFill');
+const scoreVal = document.getElementById('scoreVal');
+const scoreTotal = document.getElementById('scoreTotal');'quizCard');'finalCard');'startCard');'studentName');'startBtn');
+
+function formatDuration(ms){
+  const totalSeconds = Math.max(0, Math.round(ms / 1000));
+  const m = Math.floor(totalSeconds / 60);
+  const s = totalSeconds % 60;
+  return String(m).padStart(2,'0') + ':' + String(s).padStart(2,'0');
+}
+
+startBtn.addEventListener('click', () => {
+  studentName = studentNameInput.value.trim();
+  startTime = Date.now();
+  startCard.style.display = 'none';
+  quizCard.style.display = 'block';
+});
+studentNameInput.addEventListener('keydown', (e) => {
+  if(e.key === 'Enter') startBtn.click();
+});
+
+scoreTotal.textContent = QUESTIONS.length;
+
+function renderQuestion(){
+  const item = QUESTIONS[current];
+  const saved = answers[current];
+  selected = saved ? [...saved.selected] : [];
+  revealed = !!saved;
+
+  if(reviewMode){
+    qNum.textContent = "Error" + (reviewPos+1) + " / " + reviewQueue.length;
+  } else {
+    qNum.textContent = "No. " + String(current+1).padStart(2,'0') + " / " + QUESTIONS.length;
+  }
+  qTopic.textContent = item.topic;
+  qText.textContent = item.q;
+  qHint.style.display = revealed ? 'none' : 'block';
+
+  optionsList.innerHTML = '';
+  item.opts.forEach((opt, i) => {
+    const div = document.createElement('div');
+    div.className = 'opt';
+    div.innerHTML = '<span class="letter">'+LETTERS[i]+'</span><span class="label">'+opt+'</span><span class="status-icon"></span>';
+    div.addEventListener('click', () => handleOptionClick(i));
+    optionsList.appendChild(div);
+  });
+
+  updateOptionVisuals();
+  updateControls();
+  updateProgress();
+}
+
+function handleOptionClick(i){
+  if(revealed) return;
+  const idx = selected.indexOf(i);
+  if(idx > -1){
+    selected.splice(idx,1);
+  } else {
+    if(selected.length >= 2){
+      selected.shift();
+    }
+    selected.push(i);
+  }
+  updateOptionVisuals();
+  updateControls();
+}
+
+function updateOptionVisuals(){
+  const opts = optionsList.querySelectorAll('.opt');
+  opts.forEach((el, i) => {
+    const icon = el.querySelector('.status-icon');
+    icon.innerHTML = '';
+    el.classList.toggle('selected', selected.includes(i));
+    el.classList.toggle('locked', revealed);
+  });
+}
+
+function updateControls(){
+  clearTimeout(autoTimer);
+  nextBtn.style.display = (revealed && reviewMode) ? 'none' : '';
+  if(revealed){
+    selectCount.textContent = 'Answer submitted';
+    nextBtn.disabled = false;
+    nextBtn.textContent = 'Submit →';
+    if(reviewMode) autoTimer = setTimeout(advance, 2500);
+  } else {
+    selectCount.textContent = selected.length + '/ 2 selected';
+    nextBtn.disabled = selected.length !== 2;
+    nextBtn.textContent = 'Submit →';
+  }
+  if(reviewMode){
+    prevBtn.disabled = reviewPos === 0;
+  } else {
+    prevBtn.disabled = current === 0;
+  }
+}
+
+function updateProgress(){
+  if(reviewMode){
+    const pct = Math.max(2, Math.round(((reviewPos) / reviewQueue.length) * 100));
+    progressFill.style.width = pct + '%';
+    return;
+  }
+  const pct = Math.max(2, Math.round(((current) / QUESTIONS.length) * 100));
+  progressFill.style.width = pct + '%';
+}
+
+function recomputeScore(){
+  score = 0;
+  answers.forEach(a => { if(a && a.isCorrect) score++; });
+  scoreVal.textContent = score;
+}
+
+nextBtn.addEventListener('click', () => {
+  if(!revealed){
+    const item = QUESTIONS[current];
+    const correctSet = new Set(item.correct);
+    const selSet = new Set(selected);
+    const isCorrect = correctSet.size === selSet.size && [...correctSet].every(x => selSet.has(x));
+    answers[current] = { selected: [...selected], isCorrect };
+    revealed = true;
+    recomputeScore();
+    advance();
+    return;
+  }
+  advance();
+});
+
+let autoTimer = null;
+function advance(){
+  clearTimeout(autoTimer);
+  if(!revealed) return;
+  if(reviewMode){
+    if(reviewPos === reviewQueue.length - 1){
+      finishReview();
+    } else {
+      reviewPos++;
+      current = reviewQueue[reviewPos];
+      renderQuestion();
+    }
+    return;
+  }
+  if(current === QUESTIONS.length - 1){
+    showFinal();
+  } else {
+    current++;
+    renderQuestion();
+  }
+}
+
+prevBtn.addEventListener('click', () => {
+  clearTimeout(autoTimer);
+  if(reviewMode){
+    if(reviewPos > 0){
+      reviewPos--;
+      current = reviewQueue[reviewPos];
+      renderQuestion();
+    }
+    return;
+  }
+  if(current > 0){
+    current--;
+    renderQuestion();
+  }
+});
+
+function showFinal(){
+  quizCard.style.display = 'none';
+  finalCard.style.display = 'block';
+  progressFill.style.width = '100%';'ringSingle').style.display = 'flex';'ringsDual').style.display = 'none';
+  const pct = Math.round((score / QUESTIONS.length) * 100);
+  document.getElementById('finalPct').textContent = pct + '%';'ring').style.setProperty('--pct', pct);'finalResultScore').textContent = score;'finalResultTotal').textContent = QUESTIONS.length;
+  document.getElementById('finalResultPct').textContent = pct;
+  const elapsedMs = startTime ? (Date.now() - startTime) : 0;
+  document.getElementById('finalTimeVal').textContent = formatDuration(elapsedMs);'finalStudent');'finalStudentName').textContent = studentName;
+    finalStudent.style.display = 'block';
+  } else {
+    finalStudent.style.display = 'none';
+  }
+  let title = 'Test completed';'finalTitle').textContent = title;
+  document.getElementById('finalSub').innerHTML = 'Your answer is correct <span id="finalScore">' + score + '</span> out of' + QUESTIONS.length + 'questions';
+
+  const mistakesCount = QUESTIONS.length - score;
+  attemptHistory.push({
+    number: attemptHistory.length + 1,
+    name: studentName,
+    score: score,
+    total: QUESTIONS.length,
+    pct: pct,
+    time: formatDuration(elapsedMs),
+    mistakes: mistakesCount
+  });
+  renderAttempts();
+  updateMistakesLink();
+}
+
+function updateMistakesLink(){
+  const mistakesLink = document.getElementById('mistakesLink');
+  const mistakesCount = answers.reduce((n,a) => n + (a && !a.isCorrect ? 1 : 0), 0);
+  if(mistakesCount > 0){
+    document.getElementById('mistakesCount').textContent = mistakesCount;
+    mistakesLink.style.display = 'block';
+  } else {
+    mistakesLink.style.display = 'none';
+  }
+}
+
+function renderAttempts(){
+  const block = document.getElementById('attemptsBlock');'attemptsList');
+  if(attemptHistory.length === 0){
+    block.style.display = 'none';
+    return;
+  }
+  block.style.display = 'block';
+  list.innerHTML = attemptHistory.map(a =>
+    '<div class="attempt-row"><span class="attempt-num">Attempt No.'+a.number+'</span>'+
+    '<span>'+(a.name ? a.name + ' · ' : '')+'correct'+a.score+'out of'+a.total+' ('+a.pct+'%)'+' · '+a.time+'</span></div>'
+  ).join('');'mistakesBtn').addEventListener('click', () => {
+  const wrongIndices = [];
+  answers.forEach((a, idx) => { if(a && !a.isCorrect) wrongIndices.push(idx); });
+  if(wrongIndices.length === 0) return;
+  firstAttemptScore = score;
+  firstAttemptTotal = QUESTIONS.length;
+  mistakesTotalCount = wrongIndices.length;
+  reviewQueue = wrongIndices;
+  reviewPos = 0;
+  reviewMode = true;
+  wrongIndices.forEach(idx => { answers[idx] = null; });
+  current = reviewQueue[0];
+  finalCard.style.display = 'none';
+  quizCard.style.display = 'block';
+  renderQuestion();
+});
+
+function finishReview(){
+  reviewMode = false;
+  let mistakesCorrectNow = 0;
+  reviewQueue.forEach(idx => {
+    if(answers[idx] && answers[idx].isCorrect) mistakesCorrectNow++;
+  });
+  recomputeScore();
+  quizCard.style.display = 'none';
+  finalCard.style.display = 'block';
+
+  const pct1 = firstAttemptTotal ? Math.round((firstAttemptScore / firstAttemptTotal) * 100) : 0;
+  const pct2 = mistakesTotalCount ? Math.round((mistakesCorrectNow / mistakesTotalCount) * 100) : 0;
+
+  document.getElementById('ringSingle').style.display = 'none';'ringsDual').style.display = 'flex';'finalPct1').textContent = pct1 + '%';'ring1').style.setProperty('--pct', pct1);'finalPct2').textContent = pct2 + '%';'ring2').style.setProperty('--pct', pct2);'finalTitle').textContent = 'Error review complete';'finalSub').textContent = 'Corrected' + mistakesCorrectNow + 'out of' + mistakesTotalCount + 'errors';
+
+  const pctOverall = Math.round((score / QUESTIONS.length) * 100);
+  document.getElementById('finalResultScore').textContent = score;'finalResultPct').textContent = pctOverall;
+  updateMistakesLink();
+}
+
+document.getElementById('restartBtn').addEventListener('click', () => {
+  current = 0;
+  answers = new Array(QUESTIONS.length).fill(null);
+  score = 0;
+  scoreVal.textContent = 0;
+  startTime = null;
+  reviewMode = false;
+  reviewQueue = [];
+  reviewPos = 0;
+  firstAttemptScore = null;
+  firstAttemptTotal = 0;
+  mistakesTotalCount = 0;
+  document.getElementById('ringSingle').style.display = 'flex';'ringsDual').style.display = 'none';
+  studentNameInput.value = studentName;
+  startCard.style.display = 'block';
+  quizCard.style.display = 'none';
+  finalCard.style.display = 'none';
+  renderQuestion();
+});
+
+renderQuestion();</script>
+</div>
+<section aria-label="List of tasks" class="seo-tasks" id="taskList"><h2>Test questions: Phenols — chemical properties</h2><p>Total questions: 50. You can take the test above, with answer checking and a review of your mistakes.</p>
+<article class="seo-task"><h3>Task 1 · Structure</h3><div class="seo-q">Select the correct statements about phenol:</div><ol class="seo-opts"><li>Cresol is the simplest member of the phenols.</li><li>The hydroxyl group is bonded directly to a carbon atom of the aromatic (benzene) ring.</li><li>The hydroxyl group in phenol is attached to a carbon atom that is not part of the aromatic ring.</li><li>The molecular formula of phenol is C₆H₆O</li><li>Phenol is classified as an alcohol.</li><li>Phenol does not contain an aromatic ring.</li></ol></article>
+<article class="seo-task"><h3>Task 2 · Structure</h3><div class="seo-q">Select the correct statements about the structural differences between phenol and aromatic alcohols (e.g., phenylmethanol, also known as benzyl alcohol):</div><ol class="seo-opts"><li>In benzyl alcohol, the hydroxyl group is attached to a carbon atom in the side chain, not in the ring</li><li>Phenol and benzyl alcohol are isomers with identical reactivity.</li><li>Benzyl alcohol has distinctly acidic properties, whereas phenol shows the typical properties of an alcohol.</li><li>In phenol, the hydroxyl group is bonded directly to a carbon atom of the benzene ring</li><li>Phenol and benzyl alcohol belong to the same class of compounds and have identical properties.</li><li>The position of the hydroxyl group in the molecule does not affect the properties of phenol.</li></ol></article>
+<article class="seo-task"><h3>Task 3 · Structure</h3><div class="seo-q">Select the correct statements about the mutual influence of the hydroxyl group and the benzene ring in the phenol molecule:</div><ol class="seo-opts"><li>the mutual influence of the -OH group and the ring makes phenol less reactive than benzene</li><li>conjugation shifts electron density from the oxygen atom to the ring</li><li>the lone pair of electrons on the oxygen atom is conjugated with the π-system of the benzene ring</li><li>the shift of electron density into the ring hinders electrophilic substitution in the benzene ring of phenol</li><li>this shift in electron density makes the hydrogen atom of the hydroxyl group more labile, so phenol is more acidic than alcohols</li><li>conjugation does not affect the properties of phenol</li></ol></article>
+<article class="seo-task"><h3>Task 4 · Nomenclature</h3><div class="seo-q">Choose the correct names for the phenols:</div><ol class="seo-opts"><li>propane-1,2-diol</li><li>phenol</li><li>toluene</li><li>benzyl alcohol</li><li>styrene</li><li>Cresol (methylphenol)</li></ol></article>
+<article class="seo-task"><h3>Task 5 · Classification</h3><div class="seo-q">Select the correct statements about polyhydric phenols:</div><ol class="seo-opts"><li>Polyhydric phenols do not occur naturally.</li><li>All three of the dihydroxybenzenes mentioned are homologues, not isomers.</li><li>Pyrocatechol (catechol), resorcinol, and hydroquinone are examples of dihydric phenols (dihydroxybenzenes).</li><li>Polyhydric phenols belong to the class of polyhydric alcohols.</li><li>Pyrogallol is an example of a monohydric phenol.</li><li>Polyhydric phenols contain several hydroxyl groups bonded directly to carbon atoms of the aromatic ring.</li></ol></article>
+<article class="seo-task"><h3>Task 6 · Physical Properties</h3><div class="seo-q">Select the correct statements about the physical properties of phenol:</div><ol class="seo-opts"><li>Phenol is a gas under normal conditions.</li><li>Phenol is completely harmless on contact with the skin.</li><li>Phenol is sparingly soluble in cold water but readily soluble in hot water.</li><li>Phenol is miscible with water in all proportions at room temperature.</li><li>Phenol is completely harmless to the human body.</li><li>Phenol is a crystalline solid with a characteristic odour at room temperature and pressure.</li></ol></article>
+<article class="seo-task"><h3>Task 7 · Chemical properties</h3><div class="seo-q">Select the correct statements about the acidic properties of phenol:</div><ol class="seo-opts"><li>Phenol is a stronger acid than ethanoic (acetic) acid.</li><li>Unlike alcohols, phenol does not react with alkali solutions.</li><li>Phenol reacts with aqueous alkalis to form phenoxides and water.</li><li>Phenol is a stronger acid than carbonic acid.</li><li>Phenol is more acidic than saturated monohydric alcohols.</li><li>Phenol does not react with reactive metals.</li></ol></article>
+<article class="seo-task"><h3>Task 8 · Chemical Properties</h3><div class="seo-q">Select the correct statements about the reaction of phenol with sodium hydroxide solution:</div><ol class="seo-opts"><li>the reaction is classified as a neutralization reaction, which is characteristic of the acidic properties of phenol</li><li>phenol does not react with sodium hydroxide</li><li>the products of the reaction are sodium phenoxide and water</li><li>primary monohydric alcohols, like phenol, react readily with aqueous alkali solutions</li><li>alcohols (e.g., ethanol) react with alkalis in a similar way to phenol and just as readily</li><li>this distinction is of no practical significance in the analysis of substances</li></ol></article>
+<article class="seo-task"><h3>Task 9 · Chemical properties</h3><div class="seo-q">Choose the correct statements about the reaction of sodium phenoxide with carbonic acid (or CO₂ and water):</div><ol class="seo-opts"><li>the products of the reaction are benzene and sodium carbonate</li><li>sodium phenoxide does not react with carbonic acid</li><li>the reaction confirms that phenol is a weaker acid than carbonic acid</li><li>the reaction confirms that phenol is a stronger acid than carbonic acid</li><li>this reaction illustrates the principle that a weaker acid displaces a stronger acid from its salt</li><li>Bubbling CO₂ through sodium phenoxide solution liberates free phenol.</li></ol></article>
+<article class="seo-task"><h3>Task 10 · Chemical Properties</h3><div class="seo-q">Select the correct statements comparing the acidity of phenol, alcohols and carboxylic acids:</div><ol class="seo-opts"><li>phenol is the strongest acid of the three types of compounds listed</li><li>all three classes of compounds are equally acidic</li><li>phenol is a weaker acid than most carboxylic acids (e.g., acetic acid)</li><li>phenol is a stronger acid than acetic acid but a weaker acid than carbonic acid</li><li>phenol is a stronger acid than primary monohydric alcohols</li><li>order of increasing acidity: alcohols &lt; phenol &lt; carboxylic acids</li></ol></article>
+<article class="seo-task"><h3>Task 11 · Chemical Properties</h3><div class="seo-q">Select the correct statements about the reaction of phenol with sodium metal:</div><ol class="seo-opts"><li>Like alcohols, phenol reacts with sodium, releasing hydrogen.</li><li>The product of the reaction of phenol with sodium is benzene.</li><li>Phenol reacts with sodium more vigorously than carboxylic acids do.</li><li>The reaction confirms that the hydroxyl group of phenol does not contain a labile hydrogen atom.</li><li>Phenol does not react with reactive metals.</li><li>The product of the reaction is sodium phenoxide.</li></ol></article>
+<article class="seo-task"><h3>Task 12 · Chemical properties</h3><div class="seo-q">Select the correct statements about the reaction of phenol with bromine water:</div><ol class="seo-opts"><li>Phenol does not react with bromine water in the absence of a catalyst.</li><li>Phenol reacts with bromine water at room temperature, without a catalyst, to form a white precipitate of 2,4,6-tribromophenol.</li><li>No catalyst is required for the bromination of benzene, just as none is needed for the bromination of phenol.</li><li>The reaction of phenol with bromine water has no analytical significance.</li><li>Phenol reacts with bromine significantly more slowly than benzene does, despite the influence of the hydroxyl group.</li><li>The reaction is classified as an electrophilic substitution reaction on the ring.</li></ol></article>
+<article class="seo-task"><h3>Task 13 · Qualitative Tests</h3><div class="seo-q">Select the correct observations for the bromine water test on phenol:</div><ol class="seo-opts"><li>formation of a white precipitate of 2,4,6-tribromophenol</li><li>the solution turns blue</li><li>disappearance of the yellow-orange color of bromine water</li><li>formation of a brick-red precipitate</li><li>evolution of a pungent-smelling gas</li><li>the reaction occurs only in the presence of a catalyst, just like the bromination of benzene</li></ol></article>
+<article class="seo-task"><h3>Task 14 · Chemical properties</h3><div class="seo-q">Select the correct statements about the effect of the hydroxyl group on the reactivity of the benzene ring in phenol:</div><ol class="seo-opts"><li>The activating effect of the -OH group is due to the withdrawal of electron density from the ring by the inductive effect.</li><li>The hydroxyl group is an ortho/para-directing (type I) substituent that activates the ring towards electrophilic substitution.</li><li>The hydroxyl group deactivates the ring, slowing down electrophilic substitution reactions.</li><li>The hydroxyl group directs substitution exclusively to the meta position.</li><li>The hydroxyl group directs electrophilic substitution mainly to the ortho and para positions.</li><li>Phenol undergoes electrophilic substitution reactions (bromination, nitration) less readily than benzene does.</li></ol></article>
+<article class="seo-task"><h3>Task 15 · Chemical properties</h3><div class="seo-q">Select the correct statements about the nitration of phenol:</div><ol class="seo-opts"><li>Picric acid has no industrial applications.</li><li>Nitration of phenol with concentrated nitric acid (in a nitrating mixture) under more forcing conditions can produce 2,4,6-trinitrophenol (picric acid).</li><li>Phenol is more difficult to nitrate than benzene.</li><li>The nitration of phenol under mild conditions always gives exclusively 3-nitrophenol (*m*-nitrophenol).</li><li>Phenol reacts with dilute nitric acid much more readily than benzene does.</li><li>Phenol does not undergo nitration.</li></ol></article>
+<article class="seo-task"><h3>Task 16 · Chemical properties</h3><div class="seo-q">Select the correct statements about the sulfonation of phenol:</div><ol class="seo-opts"><li>phenol reacts with concentrated sulfuric acid to form phenolsulfonic acid</li><li>the sulfonation of phenol proceeds more slowly than that of benzene, despite the influence of the hydroxyl group</li><li>sulfonation is classified as an addition reaction</li><li>phenol does not react with sulfuric acid</li><li>the product of the sulfonation of phenol is benzenesulfonic acid</li><li>The reaction is classified as an electrophilic substitution reaction on the ring.</li></ol></article>
+<article class="seo-task"><h3>Task 17 · Qualitative Tests</h3><div class="seo-q">Select the correct statements about the chemical test for phenol using iron(III) chloride:</div><ol class="seo-opts"><li>The intensity and shade of the colour never depend on the structure of the phenol.</li><li>This reaction is a qualitative test for the presence of a phenolic hydroxyl group.</li><li>Alcohols give exactly the same colour reaction with FeCl₃ as phenols do</li><li>The reaction of phenol with FeCl₃ is accompanied by gas evolution.</li><li>Phenol reacts with FeCl₃ solution to give a characteristic violet (or blue-violet) colour.</li><li>All organic compounds give the same colour reaction with FeCl₃.</li></ol></article>
+<article class="seo-task"><h3>Task 18 · Chemical Properties</h3><div class="seo-q">Select the correct statements about the hydrogenation of phenol:</div><ol class="seo-opts"><li>The product of the hydrogenation of phenol is benzene.</li><li>The hydrogenation reaction results in saturation of the aromatic ring.</li><li>The hydrogenation of phenol is classified as a substitution reaction of the hydroxyl group.</li><li>Phenol undergoes hydrogenation at room temperature and pressure without a catalyst.</li><li>The hydrogenation of phenol in the presence of a catalyst (Ni, Pt) at elevated temperature and pressure gives cyclohexanol.</li><li>In the hydrogenation of phenol, the product loses the hydroxyl group, but the ring remains aromatic.</li></ol></article>
+<article class="seo-task"><h3>Task 19 · Chemical Properties</h3><div class="seo-q">Select the correct statements about the oxidation of phenol:</div><ol class="seo-opts"><li>The product of the mild oxidation of phenol is methane.</li><li>Phenol is readily oxidised in air, as shown by its gradual darkening during storage.</li><li>Unlike alcohols, phenol is completely resistant to oxidation.</li><li>Oxidation of phenol by strong oxidizing agents (e.g., K₂Cr₂O₇ in an acidic medium) can produce quinones</li><li>Phenol is more difficult to oxidise than alkanes, despite having a hydroxyl group attached to the aromatic ring.</li><li>Select the correct statements about the cumene process for the manufacture of phenol:</li></ol></article>
+<article class="seo-task"><h3>Task 20 · Synthesis</h3><div class="seo-q">The cumene process involves the oxidation of cumene (isopropylbenzene) by atmospheric oxygen to form cumene hydroperoxide.</div><ol class="seo-opts"><li>Phenol is produced by the cumene process without the formation of any by-products.</li><li>The cumene process is rarely used in modern industry.</li><li>The only feedstock for the cumene process is natural gas.</li><li>Cumene hydroperoxide decomposes in an acidic medium to give phenol and acetone.</li><li>The cumene process is based on the direct chlorination of benzene.</li><li>Choose the correct statements about the toxicity and hazards of phenol:</li></ol></article>
+<article class="seo-task"><h3>Task 21 · Synthesis</h3><div class="seo-q">Select the correct statements about the production of phenol from chlorobenzene:</div><ol class="seo-opts"><li>Subsequent acidification of sodium phenoxide liberates free phenol.</li><li>The reaction of chlorobenzene with an alkali is classified as an electrophilic addition reaction.</li><li>The reaction of chlorobenzene with aqueous alkali at high temperature and pressure produces sodium phenoxide.</li><li>Chlorobenzene reacts with alkali under ordinary conditions, without heating or increased pressure.</li><li>This process takes place under significantly milder conditions than the hydrolysis of ordinary haloalkanes, as the chlorine atom in chlorobenzene is more reactive.</li><li>Chlorobenzene cannot be used as a starting material for the production of phenol.</li></ol></article>
+<article class="seo-task"><h3>Task 22 · Synthesis</h3><div class="seo-q">Select the correct statements about the production of phenol from coal tar:</div><ol class="seo-opts"><li>Phenol is present in small amounts in coal tar and can be isolated by processing the tar.</li><li>Coal tar contains only saturated hydrocarbons and no phenol.</li><li>The extraction of phenol from natural sources is of greater industrial importance than its synthetic production</li><li>In modern industry, phenol is obtained exclusively from coal tar.</li><li>Coal tar does not contain any aromatic compounds.</li><li>Coal processing was historically one of the first methods of obtaining phenol.</li></ol></article>
+<article class="seo-task"><h3>Task 23 · Applications</h3><div class="seo-q">Select the correct statements about the uses of phenol:</div><ol class="seo-opts"><li>phenol is used exclusively in the food industry</li><li>phenol is completely harmless and requires no special precautions during handling</li><li>phenol is used as a raw material in the production of phenol-formaldehyde resins</li><li>phenol has no applications in the petrochemical or chemical industries</li><li>phenol is used in the production of certain pharmaceuticals and antiseptics</li><li>phenol is not used in the production of dyes or pesticides</li></ol></article>
+<article class="seo-task"><h3>Task 24 · Applications</h3><div class="seo-q">Select the correct statements about phenol–formaldehyde resins:</div><ol class="seo-opts"><li>Phenol-formaldehyde resins are exclusively thermosetting polymers.</li><li>Phenol–formaldehyde resins are produced by the polycondensation of phenol with formaldehyde.</li><li>Phenol–formaldehyde resins are produced exclusively from benzene, without the involvement of phenol.</li><li>Phenol–formaldehyde resins are not used to manufacture plastics or adhesives.</li><li>Polycondensation is a polymer-forming reaction accompanied by the release of a low-molecular-mass by-product (such as water).</li><li>The production of phenol–formaldehyde resins has no industrial significance.</li></ol></article>
+<article class="seo-task"><h3>Task 25 · Applications</h3><div class="seo-q">Select the correct statements about the uses of cresols (methylphenols) and other phenol derivatives:</div><ol class="seo-opts"><li>Phenol derivatives are not used in the pharmaceutical industry.</li><li>Phenol derivatives are never used in the manufacture of pesticides.</li><li>Cresols are used as disinfectants.</li><li>Cresols have no practical applications.</li><li>Cresols are carboxylic acids.</li><li>Cresols (methylphenols) are derivatives of phenol.</li></ol></article>
+<article class="seo-task"><h3>Task 26 · Applications</h3><div class="seo-q">Phenol is completely safe for humans, whatever the type of contact.</div><ol class="seo-opts"><li>Phenol is toxic if its vapour is inhaled or if it is ingested.</li><li>Phenol has no bactericidal properties.</li><li>Phenol is harmless to the environment when it enters bodies of water.</li><li>No safety precautions are required when working with phenol.</li><li>Phenol causes chemical burns on contact with the skin.</li><li>Choose the correct statements about the molecular formula and classification of phenol:</li></ol></article>
+<article class="seo-task"><h3>Task 27 · Structure</h3><div class="seo-q">Phenol does not show the aromatic properties associated with the benzene ring.</div><ol class="seo-opts"><li>Phenol belongs to the same class of organic compounds as the alcohols.</li><li>Phenol is classified as an aromatic compound in which a hydroxyl group is bonded directly to a carbon atom of the ring.</li><li>Phenol is classified as a hydrocarbon.</li><li>OH is not equivalent to the notation C<sub>6</sub>H<sub>5</sub>OH.</li><li>The molecular formula of phenol is C₆H₆O</li><li>The molecular formula of phenol, C₆H₅OH, is not equivalent to C₆H₆O</li></ol></article>
+<article class="seo-task"><h3>Task 28 · Chemical Properties</h3><div class="seo-q">Choose the correct statements about the reaction of phenol with sodium metal:</div><ol class="seo-opts"><li>hydrochloric acid</li><li>methane</li><li>sodium chloride</li><li>sodium bicarbonate</li><li>bromine water</li><li>sodium hydroxide</li></ol></article>
+<article class="seo-task"><h3>Task 29 · Chemical Properties</h3><div class="seo-q">The reaction produces benzene.</div><ol class="seo-opts"><li>The reaction of 2 moles of phenol with excess sodium releases 2 moles of hydrogen.</li><li>The reaction of 2 moles of phenol with excess sodium releases 1 mole of hydrogen.</li><li>The reaction produces sodium hydroxide.</li><li>Phenol does not react with sodium.</li><li>The reaction produces sodium phenoxide.</li><li>Select the correct statements comparing the reactivity of phenol and benzene in electrophilic substitution reactions:</li></ol></article>
+<article class="seo-task"><h3>Task 30 · Chemical Properties</h3><div class="seo-q">Phenol undergoes electrophilic substitution reactions much more readily than benzene does.</div><ol class="seo-opts"><li>The difference in reactivity is explained by the electron-withdrawing effect of the hydroxyl group in phenol.</li><li>The difference in reactivity is explained by the electron-withdrawing effect of the hydroxyl group of phenol.</li><li>The bromination of benzene requires a catalyst, whereas phenol reacts with bromine water without one.</li><li>Benzene undergoes electrophilic substitution more readily than phenol does.</li><li>Phenol and benzene show exactly the same reactivity in these reactions.</li><li>The nitration of phenol requires much harsher conditions than the nitration of benzene.</li></ol></article>
+<article class="seo-task"><h3>Task 31 · Structure</h3><div class="seo-q">Select the correct statements about the three positional isomers (ortho-, meta- and para-) of monosubstituted phenols:</div><ol class="seo-opts"><li>All three isomers of cresol have the same molecular formula.</li><li>Cresols have no structural isomers.</li><li>Ortho-cresol, meta-cresol, and para-cresol differ in the position of the methyl group relative to the hydroxyl group.</li><li>The various isomers of cresol do not differ from one another in their physical properties.</li><li>Substituted phenols do not exhibit positional isomerism of the substituents.</li><li>The terms ortho, meta, and para have nothing to do with the positions of substituents on the benzene ring.</li></ol></article>
+<article class="seo-task"><h3>Task 32 · Chemical Properties</h3><div class="seo-q">Select the correct statements about 2,4,6-trinitrophenol (picric acid):</div><ol class="seo-opts"><li>It is a weaker acid than phenol</li><li>It is an alcohol</li><li>It is produced by the oxidation of benzene.</li><li>it is obtained by the nitration of phenol</li><li>is a base</li><li>it is a stronger acid than phenol</li></ol></article>
+<article class="seo-task"><h3>Task 33 · Chemical Properties</h3><div class="seo-q">Select the correct statements about the ability of phenol to form hydrogen bonds:</div><ol class="seo-opts"><li>phenol molecules can form intermolecular hydrogen bonds because the O-H bond is polar</li><li>phenol cannot form hydrogen bonds with water molecules</li><li>hydrogen bonding explains the relatively high melting point of phenol compared with that of benzene, which has a similar molecular mass</li><li>phenol is incapable of forming hydrogen bonds</li><li>the melting point of phenol is lower than that of benzene, despite the ability of phenol to form hydrogen bonds</li><li>hydrogen bonding does not affect the solubility of phenol in water</li></ol></article>
+<article class="seo-task"><h3>Task 34 · Chemical Properties</h3><div class="seo-q">Choose the correct statements about the stoichiometry of the reaction of phenol with bromine water:</div><ol class="seo-opts"><li>Hydrogen bromide is not formed in the reaction.</li><li>Each mole of phenol consumes 3 moles of bromine.</li><li>1 mole of bromine is consumed per mole of phenol.</li><li>Each mole of phenol produces 3 moles of hydrogen bromide.</li><li>2 moles of bromine are consumed per 1 mole of phenol.</li><li>Bromobenzene is formed in the reaction.</li></ol></article>
+<article class="seo-task"><h3>Task 35 · Classification</h3><div class="seo-q">Select the correct statements about how phenols are classified in relation to other classes of oxygen-containing organic compounds:</div><ol class="seo-opts"><li>Phenols are more acidic than carboxylic acids.</li><li>Unlike carboxylic acids, phenols do not exhibit any acidic properties at all.</li><li>Phenols are classified separately from alcohols because of their distinctive structure and properties.</li><li>Phenols are classed as hydrocarbons, not as oxygen-containing compounds.</li><li>Phenols are defined by the presence of a hydroxyl group bonded directly to a carbon atom of the aromatic ring.</li><li>The chemical properties of phenols are identical to those of alcohols.</li></ol></article>
+<article class="seo-task"><h3>Task 36 · Isomerism</h3><div class="seo-q">Choose the correct statements about isomerism in cresols (methylphenols, C₇H₈O):</div><ol class="seo-opts"><li>The various isomers of cresol have exactly the same physical properties.</li><li>Cresols have no structural isomers.</li><li>Cresol is not an isomer of either benzyl alcohol or anisole.</li><li>All isomers of cresol have the same molecular formula, C₇H₈O.</li><li>Cresols are carboxylic acids.</li><li>Ortho-, meta-, and para-cresol are structural isomers of one another.</li></ol></article>
+<article class="seo-task"><h3>Task 37 · Chemical Properties</h3><div class="seo-q">Select the correct statements about the reaction of phenol with formaldehyde in the presence of a catalyst:</div><ol class="seo-opts"><li>Polycondensation occurs without the release of any by-products.</li><li>The reaction is classified as a condensation polymerisation (polycondensation) reaction.</li><li>the reaction product is an ether</li><li>The reaction of phenol with formaldehyde is the basis for the production of phenol–formaldehyde resins.</li><li>The reaction of phenol with formaldehyde has no practical significance.</li><li>Only one type of polymer is ever obtained, regardless of the reaction conditions.</li></ol></article>
+<article class="seo-task"><h3>Task 38 · Chemical Properties</h3><div class="seo-q">Select the correct statements comparing the properties of phenol and ethanol:</div><ol class="seo-opts"><li>Phenol forms a white precipitate with bromine water, whereas ethanol does not react with bromine water.</li><li>Ethanol is a stronger acid than phenol.</li><li>Phenol reacts with sodium hydroxide solution, whereas ethanol does not.</li><li>Both phenol and ethanol react with bromine water.</li><li>Ethanol reacts with sodium hydroxide solution.</li><li>Phenol and ethanol both give a violet color with iron(III) chloride.</li></ol></article>
+<article class="seo-task"><h3>Task 39 · Physical Properties</h3><div class="seo-q">Select the correct statements about the odor and appearance of phenol:</div><ol class="seo-opts"><li>Phenol is odourless.</li><li>Phenol has a characteristic pungent odour.</li><li>Phenol is a gaseous substance at room temperature.</li><li>At room temperature and pressure, phenol is a clear, colorless, odorless liquid that does not change during storage.</li><li>The darkening of phenol during storage is not related to its oxidation in air.</li><li>Phenol is a colourless or pale pink crystalline solid that darkens when stored in air.</li></ol></article>
+<article class="seo-task"><h3>Task 40 · Chemical Properties</h3><div class="seo-q">Select the correct statements about the combustion of phenol:</div><ol class="seo-opts"><li>Phenol does not burn.</li><li>The complete combustion of 1 mole of phenol produces 6 moles of water.</li><li>complete combustion produces carbon dioxide and water</li><li>The complete combustion of 1 mole of phenol requires 7 moles of oxygen.</li><li>The complete combustion of 1 mole of phenol requires 6 moles of oxygen.</li><li>The products of complete combustion are CO and hydrogen.</li></ol></article>
+<article class="seo-task"><h3>Task 41 · Synthesis</h3><div class="seo-q">Select the correct statements comparing the cumene process for producing phenol with older methods:</div><ol class="seo-opts"><li>The cumene process is not used in modern industry.</li><li>The cumene process was developed and introduced into industry in the 18th century.</li><li>In modern industry, older methods of phenol production have completely replaced the cumene process.</li><li>The cumene process is more economical than the chlorobenzene route.</li><li>The cumene process yields only one reaction product: phenol.</li><li>The cumene process allows two valuable products, phenol and acetone, to be produced simultaneously.</li></ol></article>
+<article class="seo-task"><h3>Task 42 · Chemical Properties</h3><div class="seo-q">Select the correct statements about the reaction of phenol with sodium carbonate solution:</div><ol class="seo-opts"><li>Phenol is a stronger acid than carbonic acid, so it readily displaces CO₂ from carbonates.</li><li>phenol, being a weaker acid than carbonic acid, does not displace carbon dioxide from sodium carbonate</li><li>phenol reacts with sodium carbonate solution to form a phenoxide and release carbon dioxide</li><li>phenol reacts vigorously with sodium carbonate, releasing a large amount of gas</li><li>phenol can react with stronger bases (alkalis), but it is not acidic enough to react with sodium carbonate</li><li>this observation confirms the relative acid strengths: phenol is a stronger acid than carbonic acid</li></ol></article>
+<article class="seo-task"><h3>Task 43 · Chemical Properties</h3><div class="seo-q">Select the correct statements about the strength of the bond between the hydroxyl group and the aromatic ring in phenol compared with that of the corresponding C–O bond in benzyl alcohol:</div><ol class="seo-opts"><li>benzyl alcohol, in which the -OH group is not directly attached to the ring, reacts with hydrogen halides in the same way as ordinary alcohols</li><li>phenol and benzyl alcohol show identical reactivity towards hydrogen halides</li><li>like alcohols, phenol readily undergoes replacement of its hydroxyl group by a halogen on reaction with ordinary hydrogen halides</li><li>The stability of the C-OH bond in phenol is explained solely by the large mass of the oxygen atom.</li><li>Like ordinary alcohols, phenol readily undergoes substitution of its hydroxyl group by a halogen.</li><li>The C-OH bond in phenol is significantly stronger and more resistant to substitution than the corresponding bond in ordinary alcohols.</li></ol></article>
+<article class="seo-task"><h3>Task 44 · Uses</h3><div class="seo-q">Select the correct statements about phenol–formaldehyde resins:</div><ol class="seo-opts"><li>Phenol–formaldehyde resins are produced from phenol and acetic acid.</li><li>Phenol–formaldehyde resins are completely soluble in water.</li><li>Phenol–formaldehyde resins are produced by the polymerization of styrene.</li><li>Phenol–formaldehyde resins are used to make electrical components and instrument casings.</li><li>Phenol-formaldehyde resins are classified as natural polymers.</li><li>Phenol-formaldehyde resins are produced from phenol and formaldehyde.</li></ol></article>
+<article class="seo-task"><h3>Task 45 · Chemical Properties</h3><div class="seo-q">Select the correct statements about the reaction of phenol with chlorine in the absence of a catalyst:</div><ol class="seo-opts"><li>No catalyst is required for the analogous reaction with benzene, just as none is needed with phenol.</li><li>Phenol reacts with chlorine much more readily than benzene does because of the activating effect of the hydroxyl group.</li><li>The product of phenol chlorination is hexachlorocyclohexane.</li><li>The reaction is classified as a nucleophilic substitution reaction.</li><li>The reaction product may be a mixture of ortho- and para-chlorophenols.</li><li>Unlike benzene, phenol does not react with chlorine at all without a special catalyst.</li></ol></article>
+<article class="seo-task"><h3>Task 46 · Structure</h3><div class="seo-q">Select the correct statements about the geometry and electronic structure of the phenol molecule:</div><ol class="seo-opts"><li>The oxygen atom of the hydroxyl group in phenol is conjugated with the aromatic π-system of the ring.</li><li>The decreased electron density at the ortho and para positions explains why electrophilic substitution is directed specifically to the meta position.</li><li>The electronic structure of phenol is identical to that of benzene.</li><li>The ortho and para positions of the phenol ring have a reduced electron density due to conjugation with the oxygen atom.</li><li>Conjugation in the phenol molecule does not affect the electron density distribution in the ring.</li><li>In the phenol molecule, as in benzene, the aromatic ring is planar.</li></ol></article>
+<article class="seo-task"><h3>Task 47 · Chemical Properties</h3><div class="seo-q">Select the reagents that can be used to distinguish between phenol and ethanol:</div><ol class="seo-opts"><li>acetic acid</li><li>bromine water</li><li>Iron(III) chloride solution.</li><li>sodium chloride solution</li><li>sodium metal</li><li>Litmus solution.</li></ol></article>
+<article class="seo-task"><h3>Task 48 · Chemical Properties</h3><div class="seo-q">Select the correct statements about the quantitative relationships in the reaction of phenol with sodium hydroxide:</div><ol class="seo-opts"><li>The reaction of 2 moles of phenol with excess sodium releases 2 moles of hydrogen.</li><li>1 mole of phenol reacts with 1 mole of sodium hydroxide.</li><li>The reaction produces 1 mole of sodium phenoxide and 1 mole of water.</li><li>Hydrogen is released as a result of the reaction.</li><li>1 mole of phenol reacts with 2 moles of sodium hydroxide.</li><li>The reaction produces an ester.</li></ol></article>
+<article class="seo-task"><h3>Task 49 · Classification</h3><div class="seo-q">Select the correct statements about the relationship between phenols and aromatic hydrocarbons:</div><ol class="seo-opts"><li>Phenols, as a class of compounds, are completely unrelated in origin to arenes.</li><li>The structural relationship between arenes and phenols does not give rise to any common chemical properties.</li><li>Phenols do not belong to the class of aromatic hydrocarbons.</li><li>Phenols can be regarded as hydroxy derivatives of arenes.</li><li>None of the methods for preparing phenol uses benzene or its derivatives.</li><li>Phenol can be obtained from benzene, among other starting materials, via intermediates (for example, by the cumene process).</li></ol></article>
+<article class="seo-task"><h3>Task 50 · Structure</h3><div class="seo-q">Select the correct statements about the number of σ and π bonds in a molecule of phenol, C₆H₅OH (Kekulé structure):</div><ol class="seo-opts"><li>There are no π-bonds in the molecule.</li><li>A phenol molecule contains 12 σ-bonds</li><li>The Kekulé formula shows three π bonds.</li><li>The Kekulé formula shows four π bonds.</li><li>A phenol molecule contains 14 σ-bonds</li><li>Select the correct statements about the fundamental differences in reactivity between aldehydes and ketones that are important for distinguishing between them in the laboratory:</li></ol></article>
+</section>
+<nav aria-label="Navigation through tasks" class="task-pagination">
+<a class="nav-btn" href="/organic-chemistry/8-polyhydric-alcohols">← 8. Polyhydric Alcohols</a>
+<a class="nav-btn topic-btn" href="/organic-chemistry">All tests: Organic Chemistry Tests</a>
+<a class="nav-btn" href="/organic-chemistry/10-aldehydes-and-ketones">10. Aldehydes and Ketones →</a>
+</nav>
+</main>
+<script src="/assets/js/test-runtime.js?v=2"></script>
+<footer class="rx-footer"><div class="rx-fcols"><div><h4>Sections</h4><a href="/">Home</a><a href="/exams">Exam Practice</a><a href="/organic-chemistry">Organic Chemistry</a><a href="/practice-quizzes">Practice Quizzes</a><a href="/final-tests">Final Tests</a></div><div><h4>Reference Materials</h4><a href="/solubility-table">Solubility table</a><a href="/periodic-table">Periodic Table</a><a href="/calculator">Calculator</a></div><div><h4>Chemistry Tutor</h4><a href="/igcse-chemistry-tutor">IGCSE Chemistry</a><a href="/a-level-chemistry-tutor">A-Level &amp; AP Chemistry</a><a href="/university-chemistry">University &amp; Pre-Med Chemistry</a><a href="/igcse-chemistry">IGCSE Chemistry</a></div><div><h4>Contact</h4><a href="https://t.me/reactifff" rel="noopener" target="_blank">t.me/reactifff</a></div></div></footer>
+<div class="rx-legal" style="box-sizing:border-box;width:100%;max-width:820px;margin:24px auto 0;padding:14px 16px 20px;font:400 12px/1.55 system-ui,sans-serif;letter-spacing:normal;text-transform:none;text-align:center;color:#7c8794;position:relative;z-index:1"><p style="margin:0 0 6px;font:inherit;color:inherit;text-align:center">© 2026 REACTIFFF (reactifff.com). Course structure and problem sets by Dr. Osman Ablialimov &amp; Irina Proshina. All rights reserved.</p><p style="margin:0;font:inherit;text-align:center"><a href="/privacy" style="color:inherit;text-decoration:underline">Privacy Policy</a></p></div>
+</body>
+</html>

@@ -1,0 +1,584 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Task 1 A-Level / AP Chemistry 2027, test No. 4: Structure of the Atom — REACTIFFF</title>
+<meta content="Take Practice Test No. 4 for Task 1 of A-Level / AP Chemistry 2027 (“Atomic Structure”). Check your answers instantly and review your mistakes online for free." name="description"/>
+<link href="https://reactifff.com/exams/1/test-4" rel="canonical"/>
+<meta content="article" property="og:type"/>
+<meta content="REACTIFFF — A-Level / AP Chemistry" property="og:site_name"/>
+<meta content="Task 1 A-Level / AP Chemistry 2027, test No. 4: Structure of the Atom — REACTIFFF" property="og:title"/>
+<meta content="Take Practice Test No. 4 for Task 1 of A-Level / AP Chemistry 2027 (“Atomic Structure”). Check your answers instantly and review your mistakes online for free." property="og:description"/>
+<meta content="https://reactifff.com/exams/1/test-4" property="og:url"/>
+<meta content="en_US" property="og:locale"/>
+<link href="/assets/css/style.css?v=5" rel="stylesheet"/>
+<link href="/assets/css/test-unify.css?v=2" rel="stylesheet"/>
+<style>
+:root{
+  --ink-900:#ffffff;
+  --ink-800:#ffffff;
+  --ink-700:#f2f2f2;
+  --paper:#000000;
+  --paper-dim:#3a3a3a;
+  --iodine:#000000;
+  --iodine-dim:#000000;
+  --correct:#2f8f4e;
+  --correct-glow:rgba(47,143,78,.30);
+  --wrong:#c0392b;
+  --wrong-glow:rgba(192,57,43,.30);
+  --line:rgba(0,0,0,.18);
+}
+*{box-sizing:border-box; font-family:'Times New Roman', Times, serif;}
+html,body{margin:0;padding:0;}
+body{
+  background:#ffffff;
+  color:var(--paper);
+  font-family:'Times New Roman', Times, serif;
+  min-height:100vh;
+  display:flex;
+  flex-direction:column;
+  align-items:center;
+  padding:32px 16px 64px;
+}
+
+.wrap{ width:100%; max-width:840px; position:relative; z-index:1; }
+
+.link-corner{
+  width:100%;
+  text-align:right;
+  margin-bottom:6px;
+}
+.link-corner a{
+  font-style:italic;
+  font-size:17px;
+  color:#000000;
+  text-decoration:none;
+  border-bottom:1px solid rgba(0,0,0,.35);
+}
+.link-corner a:hover{ border-bottom-color:#000000; }
+
+
+header.top{
+  display:flex; align-items:baseline; justify-content:space-between;
+  margin-bottom:22px; gap:12px; flex-wrap:wrap;
+}
+h1{
+  font-family:'Times New Roman', Times, serif;
+  font-weight:600;
+  font-size:clamp(30px,5vw,42px);
+  margin:2px 0 0;
+  letter-spacing:-.01em;
+}
+.score-pill{
+  font-family:'Times New Roman', Times, serif;
+  font-size:16px;
+  background:rgba(64,224,208,.105);
+  border:1px solid var(--line);
+  border-radius:100px;
+  padding:8px 16px;
+  display:flex; align-items:center; gap:8px;
+  white-space:nowrap;
+}
+.score-pill b{color:var(--correct); font-weight:600;}
+
+
+.progress-rail{
+  height:6px; width:100%;
+  background:rgba(0,0,0,.08);
+  border-radius:4px; overflow:hidden;
+  margin-bottom:28px;
+  border:1px solid var(--line);
+}
+.progress-fill{
+  height:100%;
+  background:linear-gradient(90deg,var(--iodine-dim),var(--iodine));
+  width:2%;
+  transition:width .4s cubic-bezier(.4,0,.2,1);
+}
+
+
+.card{
+  background:rgba(64,224,208,.105);
+  border:1px solid var(--line);
+  border-radius:18px;
+  padding:32px 28px 26px;
+  position:relative;
+  overflow:hidden;
+}
+.card::before{
+  content:"";
+  position:absolute; top:0; left:0; right:0; height:3px;
+  background:linear-gradient(90deg,var(--iodine),transparent 70%);
+}
+.qmeta{
+  display:flex; align-items:center; gap:12px; margin-bottom:14px;
+}
+.qnum{
+  font-family:'Times New Roman', Times, serif;
+  font-size:20.8px; color:var(--iodine);
+  background:rgba(64,224,208,.105);
+  border:1px solid rgba(0,0,0,.35);
+  border-radius:8px;
+  padding:4px 10px;
+}
+.qtopic{
+  font-family:'Times New Roman', Times, serif;
+  font-size:18.2px; letter-spacing:.06em; text-transform:uppercase;
+  color:var(--paper); opacity:.55;
+}
+.hint{
+  font-family:'Times New Roman', Times, serif;
+  font-size:9.8px;
+  color:var(--paper-dim);
+  margin:0 0 20px;
+  opacity:.75;
+}
+#quizCard .hint{font-size:calc(2 * (9.8px))}
+.arrow-wrap{ display:inline-block; position:relative; text-align:center; vertical-align:middle; margin:0 8px; }
+.arrow-wrap .arrow-label{ position:absolute; left:50%; top:-16px; transform:translateX(-50%); font-size:12px; white-space:nowrap; }
+.arrow-wrap .arrow-symbol{ font-size:1em; }
+
+
+.match-wrap{ display:flex; gap:22px; flex-wrap:wrap; align-items:flex-start; }
+.match-col{ flex:1 1 260px; min-width:240px; }
+.col-label{
+  font-family:'Times New Roman', Times, serif;
+  font-size:13px; letter-spacing:.08em; text-transform:uppercase;
+  color:var(--paper-dim); opacity:.75; margin-bottom:10px;
+}
+.rxn-list{ display:flex; flex-direction:column; gap:10px; }
+.rxn-row{
+  display:flex; align-items:center; gap:12px;
+  background:rgba(64,224,208,.105);
+  border:1px solid var(--line);
+  border-radius:12px;
+  padding:14px 14px;
+  cursor:pointer;
+  transition:border-color .18s, background .18s;
+}
+.rxn-row:hover:not(.locked){ border-color:rgba(0,0,0,.5); background:rgba(64,224,208,.14); }
+.rxn-row .rxn-num{
+  font-weight:600; font-size:19.2px; color:var(--iodine);
+  width:28.8px; height:28.8px; flex:0 0 28.8px;
+  border:1px solid rgba(0,0,0,.4); border-radius:50%;
+  display:flex; align-items:center; justify-content:center;
+}
+.rxn-row .rxn-eq{ flex:1 1 auto; font-size:21.6px; line-height:1.4; }
+.rxn-row .rxn-answer{
+  flex:0 0 auto; min-width:31.2px; height:31.2px; padding:0 6px;
+  border:1px solid rgba(0,0,0,.4); border-radius:8px;
+  display:flex; align-items:center; justify-content:center;
+  font-weight:600; font-size:18px; color:var(--paper-dim);
+}
+.rxn-row.active{ border-color:var(--iodine); background:rgba(64,224,208,.14); box-shadow:0 0 0 1px rgba(0,0,0,.15); }
+.rxn-row.assigned .rxn-answer{ color:var(--iodine); border-color:var(--iodine); background:rgba(64,224,208,.105); }
+.rxn-row.locked{ cursor:default; }
+.rxn-row.reveal-correct{ border-color:var(--correct); background:rgba(79,174,111,.10); }
+.rxn-row.reveal-correct .rxn-answer{ background:var(--correct); color:#fff; border-color:var(--correct); }
+.rxn-row.reveal-wrong{ border-color:var(--wrong); background:rgba(226,96,79,.08); }
+.rxn-row.reveal-wrong .rxn-answer{ background:var(--wrong); color:#fff; border-color:var(--wrong); }
+.rxn-row .rxn-correct-note{ font-size:13px; color:var(--correct); margin-left:6px; white-space:nowrap; }
+
+.opt-list{ display:flex; flex-direction:column; gap:10px; }
+.opt{
+  display:flex; align-items:center; gap:14px;
+  background:rgba(64,224,208,.105);
+  border:1px solid var(--line);
+  border-radius:12px;
+  padding:12px 14px;
+  cursor:pointer;
+  font-size:20.4px; line-height:1.4;
+  transition:border-color .18s, background .18s, opacity .18s;
+}
+.opt:hover:not(.locked){ border-color:rgba(0,0,0,.5); background:rgba(64,224,208,.14); }
+.opt .letter{
+  font-weight:600; font-size:18px; color:var(--iodine);
+  width:28.8px; height:28.8px; flex:0 0 28.8px;
+  border:1px solid rgba(0,0,0,.4); border-radius:50%;
+  display:flex; align-items:center; justify-content:center;
+}
+.opt.used-somewhere{ opacity:.55; }
+.opt.locked{ cursor:default; }
+.opt.reveal-good{ border-color:var(--correct); background:rgba(79,174,111,.10); opacity:1; }
+.opt.reveal-good .letter{ background:var(--correct); color:#fff; border-color:var(--correct); }
+.opt.reveal-unused{ opacity:.4; }
+
+
+.controls{
+  display:flex; align-items:center; justify-content:space-between;
+  gap:12px; margin-top:26px;
+}
+.btn{
+  font-family:'Times New Roman', Times, serif;
+  font-size:16px; letter-spacing:.03em;
+  border-radius:10px; padding:12px 20px;
+  border:1px solid var(--line);
+  background:rgba(64,224,208,.105);
+  color:var(--paper);
+  cursor:pointer;
+  transition:all .18s;
+}
+.btn:hover:not(:disabled){ border-color:rgba(0,0,0,.4); background:rgba(64,224,208,.14); }
+.btn:disabled{ opacity:.3; cursor:not-allowed; }
+.btn.primary{
+  background:var(--iodine); border-color:var(--iodine); color:var(--ink-900); font-weight:600;
+}
+.btn.primary:hover:not(:disabled){ background:var(--iodine-dim); border-color:var(--iodine-dim); }
+.selectcount{
+  font-family:'Times New Roman', Times, serif; font-size:14px; color:var(--paper-dim); opacity:.7;
+}
+
+
+.final{ text-align:center; padding:60px 24px; }
+.final .ring{
+  width:150px; height:150px; margin:0 auto 28px;
+  border-radius:50%;
+  display:flex; align-items:center; justify-content:center;
+  background:conic-gradient(var(--correct) calc(var(--pct,0)*1%), rgba(0,0,0,.08) 0);
+  position:relative;
+}
+.final .ring::before{ content:""; position:absolute; inset:10px; border-radius:50%; background:var(--ink-800); }
+.final .ring span{ position:relative; font-family:'Times New Roman', Times, serif; font-size:38px; font-weight:600; }
+.rings-dual{ display:flex; justify-content:center; align-items:flex-start; gap:36px; flex-wrap:wrap; margin-bottom:28px; }
+.ring-single{ display:flex; justify-content:center; }
+.ring-single .ring{ margin:0 auto 28px; }
+.ring-item{ display:flex; flex-direction:column; align-items:center; gap:12px; }
+.ring-item .ring{ margin:0; }
+.ring-label{ font-family:'Times New Roman', Times, serif; font-size:15px; color:var(--paper-dim); }
+.final h2{ font-family:'Times New Roman', Times, serif; font-size:34px; margin:0 0 10px; }
+.final p{ color:var(--paper-dim); font-size:18px; margin:0 0 28px; }
+.final-result{ font-weight:600; color:var(--paper); font-size:18px; margin:-14px 0 28px !important; }
+.final-theme{
+  text-align:center; font-size:27px; font-weight:600; letter-spacing:.01em;
+  margin:0 0 22px; padding-bottom:14px; border-bottom:1px solid var(--line);
+}
+.mistakes-link{ margin:-14px 0 22px !important; }
+.mistakes-link a{
+  font-style:italic; font-size:17px; color:#000000; text-decoration:none;
+  border-bottom:1px solid rgba(0,0,0,.4); cursor:pointer;
+}
+.mistakes-link a:hover{ border-bottom-color:#000000; }
+.attempts-block{ margin-top:34px; padding-top:22px; border-top:1px solid var(--line); text-align:left; }
+.attempts-title{ font-size:16px; font-weight:600; margin-bottom:12px; text-align:center; }
+.attempts-list{ display:flex; flex-direction:column; gap:8px; }
+.attempt-row{
+  display:flex; align-items:center; justify-content:space-between; gap:10px;
+  font-size:15px; padding:8px 12px; border:1px solid var(--line); border-radius:8px;
+  background:rgba(0,0,0,.02);
+}
+.attempt-row .attempt-num{ font-weight:600; }
+
+
+.name-input{
+  width:100%;
+  font-family:'Times New Roman', Times, serif;
+  font-size:19px;
+  padding:14px 16px;
+  border:1px solid var(--line);
+  border-radius:12px;
+  background:rgba(64,224,208,.105);
+  color:var(--paper);
+  margin-bottom:20px;
+}
+.name-input:focus{ outline:none; border-color:#000000; }
+.name-input::placeholder{ color:var(--paper-dim); opacity:.6; }
+.qtext{ font-family:'Times New Roman', Times, serif; font-weight:500; font-size:clamp(14.7px,2.1vw,18.2px); line-height:1.38; margin:0 0 24px; }
+#quizCard .qtext{font-size:calc(2 * (clamp(14.7px,2.1vw,18.2px)))}
+
+footer.foot{
+  margin-top:30px; text-align:center;
+  font-family:'Times New Roman', Times, serif;
+  font-size:13px; color:var(--paper-dim); opacity:.45;
+}
+
+@media (max-width:480px){
+  .card{ padding:24px 18px 20px; }
+  .controls{ flex-wrap:wrap; }
+  .match-wrap{ flex-direction:column; }
+}
+
+.opt.selected{ border-color:#000; background:rgba(64,224,208,.105); }
+.opt.selected .letter{ background:#000; color:#fff; border-color:#000; }
+.opt.reveal-bad{ border-color:var(--wrong); background:rgba(192,57,43,.08); opacity:1; }
+.opt.reveal-bad .letter{ background:var(--wrong); color:#fff; border-color:var(--wrong); }
+.opt .status-icon{ margin-left:auto; display:flex; }
+.opt .label{ flex:1 1 auto; }
+.eq{ font-size:21px; text-align:center; margin:-8px 0 22px; line-height:1.6; }
+.feedback{ margin-top:18px; font-size:17px; min-height:24px; }
+.feedback.ok{ color:var(--correct); font-weight:600; }
+.feedback.bad{ color:var(--wrong); font-weight:600; }
+.qtext sub,.eq sub,.label sub{ font-size:.7em; } 
+
+.arrow-wrap {
+  display: inline-flex !important;
+  flex-direction: column !important;
+  align-items: center !important;
+  flex-shrink: 0 !important;
+  margin: 0 8px !important;
+  vertical-align: middle !important;
+}
+.arrow-wrap .arrow-label {
+  position: static !important;
+  transform: none !important;
+  font-size: 13px !important;
+  line-height: 1.15 !important;
+  padding: 0 6px 3px !important;
+  white-space: nowrap !important;
+}
+.arrow-wrap .arrow-symbol {
+  display: block !important;
+  width: 100% !important;
+  min-width: 32px !important;
+  height: 1.5px !important;
+  background: currentColor !important;
+  position: relative !important;
+  font-size: 0 !important;
+  color: inherit !important;
+  margin-bottom: 6px !important;
+}
+.arrow-wrap .arrow-symbol::after {
+  content: "" !important;
+  position: absolute !important;
+  right: 0 !important;
+  top: -3.5px !important;
+  border-top: 4px solid transparent !important;
+  border-bottom: 4px solid transparent !important;
+  border-left: 7px solid currentColor !important;
+}
+
+
+*,*::before,*::after{box-sizing:border-box}html,body{width:100%!important;max-width:100%!important;overflow-x:hidden!important;-webkit-text-size-adjust:100%}body{padding:clamp(12px,3vw,36px) clamp(10px,3vw,24px) calc(56px + env(safe-area-inset-bottom,0px))!important;margin:0 auto!important}.wrap,.container{width:100%!important;max-width:min(860px,100%)!important;margin:0 auto!important}header.top,.header{display:flex!important;flex-wrap:wrap!important;justify-content:space-between!important;align-items:center!important;width:100%!important;gap:10px!important;margin-bottom:18px!important}h1{font-size:clamp(19px,3vw,27px)!important;line-height:1.25!important;overflow-wrap:break-word!important;margin:0!important}.score-pill{font-size:clamp(14px,1.6vw,16px)!important;padding:6px 14px!important;white-space:nowrap!important}.card,.panel,.modal-card{width:100%!important;max-width:100%!important;padding:clamp(16px,3vw,28px) clamp(14px,3vw,26px)!important;border-radius:16px!important;overflow-x:auto!important}.qmeta{display:flex!important;flex-wrap:wrap!important;justify-content:space-between!important;width:100%!important;gap:8px!important;margin-bottom:12px!important}p,.qtext,.question,.task-text,.desc,.explanation,.note{display:block!important;width:100%!important;text-align:justify!important;hyphens:auto!important;overflow-wrap:break-word!important;font-size:clamp(11.2px,1.47vw,14px)!important;line-height:1.45!important}
+#quizCard .qtext{font-size:calc(2 * (clamp(11.2px,1.47vw,14px))) !important}sub,sup{line-height:0!important;font-size:75%!important}.card img,.qtext img,svg{max-width:100%!important;height:auto!important;display:block!important;margin:12px auto!important}.opt{width:100%!important;padding:12px 14px!important;gap:10px!important;font-size:clamp(18px,2.16vw,20.4px)!important}.opt .label{flex:1 1 auto!important;min-width:0!important;text-align:justify!important;hyphens:auto!important;overflow-wrap:break-word!important}input,select{width:100%!important;max-width:100%!important;font-size:16px!important;padding:10px 14px!important}.controls,.actions,.btn-row{display:flex!important;flex-wrap:wrap!important;gap:10px!important;margin-top:18px!important;width:100%!important}.btn,button{padding:10px 16px!important;font-size:15px!important;flex:1 1 auto!important;min-width:130px!important;text-align:center!important}.stats,.summary,.grid,.kpi-row{display:grid!important;grid-template-columns:repeat(auto-fit,minmax(min(100%,190px),1fr))!important;gap:12px!important}table{display:block!important;width:100%!important;overflow-x:auto!important}footer{font-size:13px!important;text-align:center!important;margin-top:24px!important}
+</style>
+<style id="tnr-font">*,*::before,*::after{font-family:'Times New Roman',Times,'Liberation Serif',serif!important}
+#restartBtn{display:none!important}
+</style>
+<script type="application/ld+json">{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://reactifff.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Exam Practice",
+          "item": "https://reactifff.com/exams"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "No. 1. Atomic Structure",
+          "item": "https://reactifff.com/exams/1"
+        },
+        {
+          "@type": "ListItem",
+          "position": 4,
+          "name": "Test 4",
+          "item": "https://reactifff.com/exams/1/test-4"
+        }
+      ]
+    },
+    {
+      "@type": "Quiz",
+      "name": "Task No. 1 A-Level / AP Chemistry — Test No. 4: Atomic Structure. Electron Configurations of Atoms and Ions",
+      "description": "Take Practice Test No. 4 for Task 1 of A-Level / AP Chemistry 2027 (“Atomic Structure”). Check your answers instantly and review your mistakes online for free.",
+      "educationalLevel": "A-Level / AP Grade 11",
+      "about": "Chemistry",
+      "isAccessibleForFree": true,
+      "provider": {
+        "@type": "Organization",
+        "name": "REACTIFFF",
+        "url": "https://reactifff.com/"
+      },
+      "url": "https://reactifff.com/exams/1/test-4",
+      "inLanguage": "ru"
+    }
+  ]
+}</script>
+<style id="seo-tasks-css">
+.seo-tasks{max-width:1000px;margin:36px auto 0;padding:0 4px;content-visibility:auto;contain-intrinsic-size:auto 1200px;font-family:'Times New Roman',Times,serif;color:#202a37}
+.seo-tasks>h2{font-size:22px;margin:0 0 6px}.seo-tasks>p{margin:0 0 16px;font-style:italic;color:#64707f;font-size:15px}
+.seo-task{border-top:1px solid #d7e1ee;padding:12px 0}.seo-task h3{font-size:17px;margin:0 0 6px}
+.seo-q{margin:0 0 6px;line-height:1.45}.seo-items,.seo-opts{margin:4px 0 0;padding-left:22px;line-height:1.5}
+.seo-items{list-style:none;padding-left:4px}.seo-opts li,.seo-items li{margin:2px 0}
+</style>
+<meta content="Ablialimov Osman Kurtsaytovich, Proshina Irina Vasilievna, REACTIFFF" name="author"/>
+<meta content="REACTIFFF (reactifff.com)" name="copyright"/>
+<script defer="" src="/assets/js/vk-gate.js?v=2"></script>
+<link href="/assets/css/rx-nav.css?v=2" rel="stylesheet"/>
+</head>
+<body class="test-page">
+<header class="subpage-header">
+<div class="container">
+<a class="brand-link" href="/">REACTIFFF</a>
+<nav aria-label="Breadcrumbs" class="breadcrumbs">
+<a href="/">Home</a> <span class="bc-sep">→</span> <a href="/exams">Exam Practice</a> <span class="bc-sep">→</span> <a href="/exams/1">No. 1. Atomic Structure</a> <span class="bc-sep">→</span> <span aria-current="page" class="bc-current">Test 4</span>
+</nav><div aria-label="Website Sections" class="rx-sitenav" role="navigation"><a href="/exams">Exam Practice</a><a href="/organic-chemistry">Organic Chemistry</a><a href="/practice-quizzes">Practice Quizzes</a><a href="/final-tests">Final Tests</a><details><summary>Reference Materials</summary><div><a href="/solubility-table">Solubility table</a><a href="/periodic-table">Periodic Table</a><a href="/calculator">Calculator</a></div></details><details><summary>Tutor</summary><div><a href="/igcse-chemistry-tutor">IGCSE Chemistry</a><a href="/a-level-chemistry-tutor">A-Level &amp; AP Chemistry</a><a href="/university-chemistry">University &amp; Pre-Med Chemistry</a><a href="/igcse-chemistry">IGCSE Chemistry</a></div></details><a class="rx-vk" href="https://t.me/reactifff" rel="noopener" target="_blank">Telegram</a></div>
+</div>
+</header>
+<main class="container test-wrapper">
+<h1 class="test-h1">Task No. 1 A-Level / AP Chemistry — Test No. 4: Atomic Structure. Electron Configurations of Atoms and Ions</h1>
+<div id="testApp">
+<div class="wrap">
+<header class="top"><div></div><div class="score-pill" id="scorePill" style="display:none">Correct: <b id="scoreVal">0</b> / <span id="scoreTotal">20</span></div></header>
+<div class="progress-rail"><div class="progress-fill" id="progressFill"></div></div>
+<div class="card start" id="startCard">
+<div class="qmeta"><span class="qnum">Before you begin</span><span class="qtopic">Test 4</span></div>
+<div class="qtext" style="margin-bottom:16px;">Enter your first and last name</div>
+<input autocomplete="off" class="name-input" id="studentName" placeholder="For example: John Smith" type="text"/>
+<div class="controls" style="justify-content:flex-end;"><button class="btn primary" id="startBtn">Start test →</button></div>
+</div>
+<div class="card" id="quizCard" style="display:none;">
+<div class="qmeta"><span class="qnum" id="qNum"></span><span class="qtopic">Atomic Structure. Electron Configurations of Atoms and Ions</span></div>
+<div class="hint" id="hintEl"></div>
+<div class="qtext" id="qText"></div>
+<div class="eq" id="qEq"></div>
+<div class="opt-list" id="optionsList"></div>
+<div class="feedback" id="feedback"></div>
+<div class="controls">
+<button class="btn" id="prevBtn">← Back</button>
+<span class="selectcount" id="selectCount"></span>
+<button class="btn primary" disabled="" id="nextBtn">Submit →</button>
+</div>
+</div>
+<div class="card final" id="finalCard" style="display:none;">
+<div class="final-theme">Structure of the Atom. Electronic Configurations of Atoms and Ions. Test 4</div>
+<div class="ring-single" id="ringSingle"><div class="ring" id="ring"><span id="finalPct">0%</span></div></div>
+<div class="rings-dual" id="ringsDual" style="display:none;">
+<div class="ring-item"><div class="ring" id="ring1"><span id="finalPct1">0%</span></div><div class="ring-label">First attempt</div></div>
+<div class="ring-item"><div class="ring" id="ring2"><span id="finalPct2">0%</span></div><div class="ring-label">Error review</div></div>
+</div>
+<h2 id="finalTitle">Test completed</h2>
+<p id="finalSub"></p>
+<p class="final-result">Result: <span id="finalResultScore">0</span> out of <span id="finalResultTotal">20</span> (<span id="finalResultPct">0</span>%)</p>
+<p class="final-result" id="finalStudent" style="display:none;">Student: <span id="finalStudentName"></span></p>
+<p class="final-result">Time taken: <span id="finalTimeVal">00:00</span></p>
+<p class="mistakes-link" id="mistakesLink" style="display:none;"><button class="btn" id="mistakesBtn" style="margin:6px 0 14px;">Error analysis (<span id="mistakesCount">0</span>)</button></p>
+<button class="btn primary" id="restartBtn">Start over</button>
+<div class="attempts-block" id="attemptsBlock" style="display:none;"><div class="attempts-title">Attempt history</div><div class="attempts-list" id="attemptsList"></div></div>
+</div>
+<footer class="foot">Structure of the Atom. Electronic Configurations of Atoms and Ions · Test 4 · 20 tasks</footer>
+</div>
+<script>
+const Q = [{"q": "From the elements listed, identify those that form a stable anion with the electron configuration of xenon.", "eq": "", "opts": ["I", "Cr", "Mn", "Br", "Te"], "ans": [1, 5], "n": 1}, {"q": "From the elements listed, identify those that form stable anions with the electron configuration of krypton.", "eq": "", "opts": ["Se", "F", "Br", "Cl", "Rb"], "ans": [1, 3], "n": 2}, {"q": "From the list, select the elements whose atoms form stable anions with the outer-shell electron configuration 2<i>s</i><sup>2</sup>2<i>p</i><sup>6</sup>.", "eq": "", "opts": ["F", "He", "Cs", "O", "Mg"], "ans": [1, 4], "n": 3}, {"q": "From the list, select the elements whose atoms form stable cations with the electron configuration of xenon.", "eq": "", "opts": ["Ne", "Ba", "P", "Cs", "S"], "ans": [4, 2], "n": 4}, {"q": "Identify which of the elements in the series form stable cations with the outer-shell electron configuration 4<i>s</i><sup>2</sup>4<i>p</i><sup>6</sup>.", "eq": "", "opts": ["Sc", "Ag", "Rb", "As", "Sr"], "ans": [3, 5], "n": 5}, {"q": "From the elements listed, identify those that form a stable cation with the electron configuration of neon.", "eq": "", "opts": ["Mg", "I", "Na", "Cd", "Co"], "ans": [3, 1], "n": 6}, {"q": "From the list, select the elements whose atoms form a stable ion containing two electrons.", "eq": "", "opts": ["Sr", "Li", "S", "Be", "Te"], "ans": [2, 4], "n": 7}, {"q": "Identify which of the elements in the series form a stable ion containing twenty-eight electrons.", "eq": "", "opts": ["Ca", "Li", "Zn", "Mg", "Ga"], "ans": [3, 5], "n": 8}, {"q": "From the list, select the elements whose atoms form a stable ion containing forty-six electrons.", "eq": "", "opts": ["Cd", "Br", "Cu", "Ca", "Ag"], "ans": [5, 1], "n": 9}, {"q": "Identify which of the listed elements form a stable ion containing fifty-four electrons.", "eq": "", "opts": ["Cs", "He", "Co", "Cu", "Ba"], "ans": [5, 1], "n": 10}, {"q": "Identify which of the listed elements form stable ions with the same number of electrons.", "eq": "", "opts": ["P", "Be", "O", "I", "Ca"], "ans": [5, 1], "n": 11}, {"q": "From the elements listed, identify those that form stable ions with the same number of electrons as a CH<sub>4</sub> molecule.", "eq": "", "opts": ["N", "S", "F", "He", "K"], "ans": [3, 1], "n": 12}, {"q": "From the list, select the elements whose atoms form a stable ion with the same number of electrons as the Te<sup>2−</sup> ion.", "eq": "", "opts": ["Ca", "I", "Ag", "In", "Cs"], "ans": [5, 2], "n": 13}, {"q": "From the elements listed, identify those whose atoms are one electron short of a full outer shell.", "eq": "", "opts": ["Br", "Cs", "F", "S", "O"], "ans": [3, 1], "n": 14}, {"q": "Identify which of the elements in the series have atoms that are two electrons short of a full outer shell.", "eq": "", "opts": ["Se", "Si", "C", "O", "Cs"], "ans": [1, 4], "n": 15}, {"q": "Identify which of the listed elements have atoms that need three more electrons to complete their outer electron shell.", "eq": "", "opts": ["Na", "Sb", "S", "C", "P"], "ans": [5, 2], "n": 16}, {"q": "Identify which of the listed elements have atoms that need four more electrons to complete their outer electron shell.", "eq": "", "opts": ["Sn", "Ca", "Ge", "Rb", "Cl"], "ans": [1, 3], "n": 17}, {"q": "Identify which of the listed elements have atoms that need to lose one electron to achieve a noble gas electron configuration.", "eq": "", "opts": ["Cs", "He", "Cd", "F", "Rb"], "ans": [5, 1], "n": 18}, {"q": "Identify which of the elements in the series have atoms that need to lose two electrons to attain a noble gas electron configuration.", "eq": "", "opts": ["Ar", "Ca", "In", "Be", "Co"], "ans": [4, 2], "n": 19}, {"q": "From the elements listed, identify those whose atoms need to gain two electrons to achieve a noble gas electron configuration.", "eq": "", "opts": ["P", "Te", "Sr", "As", "Se"], "ans": [2, 5], "n": 20}];
+const CHECK='<svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>';
+const XS='<svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"><line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line></svg>';
+const $=id=>document.getElementById(id);
+const HINT_ORD="",HINT_SET="Each question may have more than one correct answer – select all that apply.";
+let order=[],pos=0,sel=new Set(),revealed=false,answers=new Array(Q.length).fill(null),score=0,startTime=null,studentName='',history=[];
+let reviewMode=false,reviewIdxs=[],firstScore=0,mistakesTotal=0;
+const fmt=ms=>{const t=Math.max(0,Math.round(ms/1000));return String(Math.floor(t/60)).padStart(2,'0')+':'+String(t%60).padStart(2,'0');};
+const sameQ=(q,a)=>q.ord?(a.length===q.ans.length&&a.every((x,i)=>x===q.ans[i])):(a.length===q.ans.length&&a.every(x=>q.ans.includes(x)));
+$('startBtn').onclick=()=>{studentName=$('studentName').value.trim();startTime=Date.now();$('startCard').style.display='none';$('quizCard').style.display='block';order=Q.map((_,i)=>i);pos=0;render();};
+$('studentName').onkeydown=e=>{if(e.key==='Enter')$('startBtn').click();};
+function render(){
+  const idx=order[pos],q=Q[idx],a=answers[idx];
+  revealed=false; sel=new Set(a?a.sel:[]);
+  $('qNum').textContent=(reviewMode?'Errors: task'+(pos+1)+' / '+order.length:'Task'+(pos+1)+' / '+order.length);
+  $('qText').innerHTML=q.q;$('hintEl').textContent=q.ord?HINT_ORD:HINT_SET; $('qEq').innerHTML=q.eq; $('qEq').style.display=q.eq?'block':'none';
+  const L=$('optionsList'); L.innerHTML='';
+  q.opts.forEach((t,i)=>{const d=document.createElement('div');d.className='opt';d.innerHTML='<span class="letter">'+(i+1)+'</span><span class="label">'+t+'</span><span class="status-icon"></span>';d.onclick=()=>{if(revealed)return;sel.has(i+1)?sel.delete(i+1):sel.add(i+1);paint();};L.appendChild(d);});
+  paint(); $('progressFill').style.width=Math.max(2,Math.round(pos/order.length*100))+'%';
+}
+function paint(){
+  const idx=order[pos],q=Q[idx],last=pos===order.length-1;
+  $('optionsList').querySelectorAll('.opt').forEach((el,i)=>{
+    const n=i+1,ic=el.querySelector('.status-icon'); ic.innerHTML='';
+    el.className='opt'+(sel.has(n)?' selected':'');
+    if(q.ord&&sel.has(n))ic.innerHTML='<span style="font-size:14px">'+([...sel].indexOf(n)+1)+'-th</span>';
+  });
+  const fb=$('feedback');fb.className='feedback';fb.textContent='';
+  $('selectCount').textContent='Selected:'+sel.size+(q.ord?'out of'+q.ans.length:'');
+  $('nextBtn').disabled=q.ord?sel.size!==q.ans.length:sel.size===0;
+  $('nextBtn').textContent=last?(reviewMode?'Submit →':'Submit →'):'Submit →';
+  $('prevBtn').disabled=pos===0;
+}
+function recompute(){score=0;answers.forEach(a=>{if(a&&a.ok)score++;});$('scoreVal').textContent=score;}
+$('nextBtn').onclick=()=>{
+  const idx=order[pos],q=Q[idx],a=[...sel];
+  answers[idx]={sel:q.ord?a:a.slice().sort((x,y)=>x-y),ok:sameQ(q,a)};
+  if(pos===order.length-1){recompute();reviewMode?finishReview():showFinal();}else{pos++;render();}
+};
+$('prevBtn').onclick=()=>{if(pos>0){pos--;render();}};
+function showFinal(){
+  $('quizCard').style.display='none';$('finalCard').style.display='block';$('progressFill').style.width='100%';
+  $('ringSingle').style.display='flex';$('ringsDual').style.display='none';
+  const pct=Math.round(score/Q.length*100);
+  $('finalPct').textContent=pct+'%';$('ring').style.setProperty('--pct',pct);
+  $('finalResultScore').textContent=score;$('finalResultPct').textContent=pct;
+  const el=startTime?Date.now()-startTime:0;$('finalTimeVal').textContent=fmt(el);
+  const fs=$('finalStudent');if(studentName){$('finalStudentName').textContent=studentName;fs.style.display='block';}else fs.style.display='none';
+  $('finalTitle').textContent='Test completed';
+  $('finalSub').textContent='You correctly answered'+score+'out of'+Q.length+'tasks';
+  history.push({n:history.length+1,name:studentName,score,pct,time:fmt(el)});
+  renderHistory();updateMistakes();
+}
+function updateMistakes(){const n=answers.filter(a=>a&&!a.ok).length;if(n>0){$('mistakesCount').textContent=n;$('mistakesLink').style.display='block';}else $('mistakesLink').style.display='none';}
+function renderHistory(){
+  $('attemptsBlock').style.display=history.length?'block':'none';
+  $('attemptsList').innerHTML=history.map(a=>'<div class="attempt-row"><span class="attempt-num">Attempt No.'+a.n+'</span><span>'+(a.name?a.name+' · ':'')+'correct'+a.score+'out of'+Q.length+' ('+a.pct+'%) · '+a.time+'</span></div>').join('');
+}
+$('mistakesBtn').onclick=()=>{
+  const w=[];answers.forEach((a,i)=>{if(a&&!a.ok)w.push(i);});if(!w.length)return;
+  firstScore=score;mistakesTotal=w.length;w.forEach(i=>answers[i]=null);reviewIdxs=w.slice();order=w;pos=0;reviewMode=true;
+  $('finalCard').style.display='none';$('quizCard').style.display='block';render();
+};
+function finishReview(){
+  reviewMode=false;recompute();$('quizCard').style.display='none';$('finalCard').style.display='block';
+  const p1=Math.round(firstScore/Q.length*100),fixed=reviewIdxs.filter(i=>answers[i]&&answers[i].ok).length,p2=Math.round(fixed/mistakesTotal*100);
+  $('ringSingle').style.display='none';$('ringsDual').style.display='flex';
+  $('finalPct1').textContent=p1+'%';$('ring1').style.setProperty('--pct',p1);
+  $('finalPct2').textContent=p2+'%';$('ring2').style.setProperty('--pct',p2);
+  $('finalTitle').textContent='Error review complete';
+  $('finalSub').textContent='Corrected'+fixed+'out of'+mistakesTotal+'errors';
+  $('finalResultScore').textContent=score;$('finalResultPct').textContent=Math.round(score/Q.length*100);
+  updateMistakes();
+}
+$('restartBtn').onclick=()=>{
+  answers=new Array(Q.length).fill(null);score=0;$('scoreVal').textContent=0;startTime=null;reviewMode=false;pos=0;
+  $('ringSingle').style.display='flex';$('ringsDual').style.display='none';
+  $('studentName').value=studentName;$('startCard').style.display='block';$('quizCard').style.display='none';$('finalCard').style.display='none';$('progressFill').style.width='2%';
+};</script>
+</div>
+<section aria-label="List of tasks" class="seo-tasks" id="taskList"><h2>Test tasks: No. 1. Structure of the Atom. Electronic Configurations of Atoms and Ions — Test 4</h2><p>Total tasks: 20. You can take the test above — with answer checking and error analysis.</p>
+<article class="seo-task"><h3>Task 1</h3><div class="seo-q">From the elements listed, identify those that form a stable anion with the electron configuration of xenon.</div><ol class="seo-opts"><li>I</li><li>Cr</li><li>Mn</li><li>Br</li><li>Te</li></ol></article>
+<article class="seo-task"><h3>Task 2</h3><div class="seo-q">From the elements listed, identify those that form stable anions with the electron configuration of krypton.</div><ol class="seo-opts"><li>Se</li><li>F</li><li>Br</li><li>Cl</li><li>Rb</li></ol></article>
+<article class="seo-task"><h3>Task 3</h3><div class="seo-q">From the list, select the elements whose atoms form stable anions with the outer-shell electron configuration 2<i>s</i><sup>2</sup>2<i>p</i><sup>6</sup>.</div><ol class="seo-opts"><li>F</li><li>He</li><li>Cs</li><li>O</li><li>Mg</li></ol></article>
+<article class="seo-task"><h3>Task 4</h3><div class="seo-q">From the list, select the elements whose atoms form stable cations with the electron configuration of xenon.</div><ol class="seo-opts"><li>Ne</li><li>Ba</li><li>P</li><li>Cs</li><li>S</li></ol></article>
+<article class="seo-task"><h3>Task 5</h3><div class="seo-q">Identify which of the elements in the series form stable cations with the outer-shell electron configuration 4<i>s</i><sup>2</sup>4<i>p</i><sup>6</sup>.</div><ol class="seo-opts"><li>Sc</li><li>Ag</li><li>Rb</li><li>As</li><li>Sr</li></ol></article>
+<article class="seo-task"><h3>Task 6</h3><div class="seo-q">From the elements listed, identify those that form a stable cation with the electron configuration of neon.</div><ol class="seo-opts"><li>Mg</li><li>I</li><li>Na</li><li>Cd</li><li>Co</li></ol></article>
+<article class="seo-task"><h3>Task 7</h3><div class="seo-q">From the list, select the elements whose atoms form a stable ion containing two electrons.</div><ol class="seo-opts"><li>Sr</li><li>Li</li><li>S</li><li>Be</li><li>Te</li></ol></article>
+<article class="seo-task"><h3>Task 8</h3><div class="seo-q">Identify which of the elements in the series form a stable ion containing twenty-eight electrons.</div><ol class="seo-opts"><li>Ca</li><li>Li</li><li>Zn</li><li>Mg</li><li>Ga</li></ol></article>
+<article class="seo-task"><h3>Task 9</h3><div class="seo-q">From the list, select the elements whose atoms form a stable ion containing forty-six electrons.</div><ol class="seo-opts"><li>Cd</li><li>Br</li><li>Cu</li><li>Ca</li><li>Ag</li></ol></article>
+<article class="seo-task"><h3>Task 10</h3><div class="seo-q">Identify which of the listed elements form a stable ion containing fifty-four electrons.</div><ol class="seo-opts"><li>Cs</li><li>He</li><li>Co</li><li>Cu</li><li>Ba</li></ol></article>
+<article class="seo-task"><h3>Task 11</h3><div class="seo-q">Identify which of the listed elements form stable ions with the same number of electrons.</div><ol class="seo-opts"><li>P</li><li>Be</li><li>O</li><li>I</li><li>Ca</li></ol></article>
+<article class="seo-task"><h3>Task 12</h3><div class="seo-q">From the elements listed, identify those that form stable ions with the same number of electrons as a CH<sub>4</sub> molecule.</div><ol class="seo-opts"><li>N</li><li>S</li><li>F</li><li>He</li><li>K</li></ol></article>
+<article class="seo-task"><h3>Task 13</h3><div class="seo-q">From the list, select the elements whose atoms form a stable ion with the same number of electrons as the Te<sup>2−</sup> ion.</div><ol class="seo-opts"><li>Ca</li><li>I</li><li>Ag</li><li>In</li><li>Cs</li></ol></article>
+<article class="seo-task"><h3>Task 14</h3><div class="seo-q">From the elements listed, identify those whose atoms are one electron short of a full outer shell.</div><ol class="seo-opts"><li>Br</li><li>Cs</li><li>F</li><li>S</li><li>O</li></ol></article>
+<article class="seo-task"><h3>Task 15</h3><div class="seo-q">Identify which of the elements in the series have atoms that are two electrons short of a full outer shell.</div><ol class="seo-opts"><li>Se</li><li>Si</li><li>C</li><li>O</li><li>Cs</li></ol></article>
+<article class="seo-task"><h3>Task 16</h3><div class="seo-q">Identify which of the listed elements have atoms that need three more electrons to complete their outer electron shell.</div><ol class="seo-opts"><li>Na</li><li>Sb</li><li>S</li><li>C</li><li>P</li></ol></article>
+<article class="seo-task"><h3>Task 17</h3><div class="seo-q">Identify which of the listed elements have atoms that need four more electrons to complete their outer electron shell.</div><ol class="seo-opts"><li>Sn</li><li>Ca</li><li>Ge</li><li>Rb</li><li>Cl</li></ol></article>
+<article class="seo-task"><h3>Task 18</h3><div class="seo-q">Identify which of the listed elements have atoms that need to lose one electron to achieve a noble gas electron configuration.</div><ol class="seo-opts"><li>Cs</li><li>He</li><li>Cd</li><li>F</li><li>Rb</li></ol></article>
+<article class="seo-task"><h3>Task 19</h3><div class="seo-q">Identify which of the elements in the series have atoms that need to lose two electrons to attain a noble gas electron configuration.</div><ol class="seo-opts"><li>Ar</li><li>Ca</li><li>In</li><li>Be</li><li>Co</li></ol></article>
+<article class="seo-task"><h3>Task 20</h3><div class="seo-q">From the elements listed, identify those whose atoms need to gain two electrons to achieve a noble gas electron configuration.</div><ol class="seo-opts"><li>P</li><li>Te</li><li>Sr</li><li>As</li><li>Se</li></ol></article>
+</section>
+<nav aria-label="Navigation through tasks" class="task-pagination">
+<a class="nav-btn" href="/exams/1/test-3">← Test 3</a>
+<a class="nav-btn topic-btn" href="/exams/1">All tests: No. 1. Structure of the Atom</a>
+<a class="nav-btn" href="/exams/1/test-5">Test 5 →</a>
+</nav>
+</main>
+<script src="/assets/js/test-runtime.js?v=2"></script>
+<footer class="rx-footer"><div class="rx-fcols"><div><h4>Sections</h4><a href="/">Home</a><a href="/exams">Exam Practice</a><a href="/organic-chemistry">Organic Chemistry</a><a href="/practice-quizzes">Practice Quizzes</a><a href="/final-tests">Final Tests</a></div><div><h4>Reference Materials</h4><a href="/solubility-table">Solubility table</a><a href="/periodic-table">Periodic Table</a><a href="/calculator">Calculator</a></div><div><h4>Chemistry Tutor</h4><a href="/igcse-chemistry-tutor">IGCSE Chemistry</a><a href="/a-level-chemistry-tutor">A-Level &amp; AP Chemistry</a><a href="/university-chemistry">University &amp; Pre-Med Chemistry</a><a href="/igcse-chemistry">IGCSE Chemistry</a></div><div><h4>Contact</h4><a href="https://t.me/reactifff" rel="noopener" target="_blank">t.me/reactifff</a></div></div></footer>
+<div class="rx-legal" style="box-sizing:border-box;width:100%;max-width:820px;margin:24px auto 0;padding:14px 16px 20px;font:400 12px/1.55 system-ui,sans-serif;letter-spacing:normal;text-transform:none;text-align:center;color:#7c8794;position:relative;z-index:1"><p style="margin:0 0 6px;font:inherit;color:inherit;text-align:center">© 2026 REACTIFFF (reactifff.com). Course structure and problem sets by Dr. Osman Ablialimov &amp; Irina Proshina. All rights reserved.</p><p style="margin:0;font:inherit;text-align:center"><a href="/privacy" style="color:inherit;text-decoration:underline">Privacy Policy</a></p></div>
+</body>
+</html>

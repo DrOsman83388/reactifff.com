@@ -2981,7 +2981,6 @@ nav .nav-dd:hover>.nav-dd-list,nav .nav-dd:focus-within>.nav-dd-list{display:fle
 <div class="vb-st" id="vbSt"></div>
 </div>
 </div>
-<script src="/assets/js/vk-gate.js?v=3"></script>
 <script src="data/rx-data.js?v=5"></script>
 <script>
 (function(){
@@ -3854,7 +3853,7 @@ function trSlugFor(name){ for(var k in TR_SLUGS){ if(name.indexOf(k) > -1) retur
   };
 
   /* ---------- «Build Practice Test»: случайный вариант из заданий №1–34 → PDF (печать → "Save as PDF") ---------- */
-  var VB_SITE = 'https://reactiff.ru/', VB_GROUP = 'https://reactifff.com';
+  var VB_SITE = window.location.origin + '/', VB_GROUP = window.location.origin;
   var vbCache = new Map(), vbBusy = false;
   var vbOv = $('vbOv'), vbGrid = $('vbGrid'), vbSt = $('vbSt'), vbCnt = $('vbCnt');
 

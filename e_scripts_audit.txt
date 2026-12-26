@@ -1,0 +1,534 @@
+﻿=== FILES IN E:\01.07.2026\00Новые лекции\_scripts ===
+catalog_ready.json (11937 bytes)
+full_report.txt (85024 bytes)
+inspect_reactions.py (884 bytes)
+inspect_reactions.py.txt (0 bytes)
+inspect_slides.py (1684 bytes)
+lectures_map.txt (9015 bytes)
+lecture_translation_cache.json (605713 bytes)
+lec_utils.py (7220 bytes)
+make_basic_pptx.txt (0 bytes)
+polisher_core.py (4473 bytes)
+polisher_core.py.txt (0 bytes)
+polisher_pills.py (4992 bytes)
+polisher_pills.py.txt (0 bytes)
+polish_decks.py (4282 bytes)
+polish_decks.py.txt (0 bytes)
+reactions_sample.txt (3801 bytes)
+rebalance_pills.py (7474 bytes)
+remove_handwriting.py (2652 bytes)
+remove_handwriting.py.txt (0 bytes)
+scan_lectures.py (3448 bytes)
+slides_structure.txt (10373 bytes)
+step0_export_pdf.py (1521 bytes)
+step0_export_pdf.py.txt (0 bytes)
+step1_build_pptx.py (7267 bytes)
+_converted_pptx\2__Алканы.pptx (3881810 bytes)
+__pycache__\lec_utils.cpython-313.pyc (12694 bytes)
+__pycache__\polisher_core.cpython-313.pyc (7298 bytes)
+__pycache__\polisher_pills.cpython-313.pyc (8666 bytes)
+
+=== 
+inspect_reactions.py
+ (FIRST 45 LINES) ===
+from pathlib import Path
+from pptx import Presentation
+
+BASE = Path(r"E:\01.07.2026\00Новые лекции")
+p = BASE / "Органика" / "3_Алкены.pptx"
+prs = Presentation(str(p))
+
+lines = [f"=== РЕАКЦИИ В {p.name} (Слайды 10-18) ==="]
+for idx, slide in enumerate(list(prs.slides)[9:18], 10):
+    lines.append(f"\n--- Слайд {idx} ---")
+    for sh in slide.shapes:
+        if sh.shape_type == 13:
+            lines.append(f"  [IMG] {sh.image.size[0]}x{sh.image.size[1]} px")
+        if sh.has_text_frame:
+            t = " | ".join(par.text.strip() for par in sh.text_frame.paragraphs if par.text.strip())
+            if t and "vk.ru" not in t:
+                lines.append(f"  [TXT] {t}")
+
+out_file = BASE / "_scripts" / "reactions_sample.txt"
+out_file.write_text("\n".join(lines), encoding="utf-8")
+print("SAVED:", out_file)
+
+
+=== 
+inspect_slides.py
+ (FIRST 45 LINES) ===
+from pathlib import Path
+from pptx import Presentation
+
+BASE = Path(r"E:\01.07.2026\00Новые лекции")
+SAMPLES = [
+    BASE / "Органика" / "3_Алкены.pptx",
+    BASE / "Неорганика" / "4__Кислоты.pptx",
+]
+OUT_TXT = BASE / "_scripts" / "slides_structure.txt"
+
+lines = []
+for p in SAMPLES:
+    if not p.exists():
+        lines.append(f"Не найден: {p}")
+        continue
+    prs = Presentation(str(p))
+    lines.append(f"\n==================== {p.name} (Слайдов: {len(prs.slides)}) ====================")
+    for idx, slide in enumerate(list(prs.slides)[:8], 1):
+        lines.append(f"\n--- Слайд {idx} ---")
+        img_count = 0
+        for shape in slide.shapes:
+            if shape.shape_type == 13:  # PICTURE
+                img_count += 1
+                try:
+                    w, h = shape.image.size
+                    lines.append(f"  [IMG #{img_count}] {w}x{h} px ({shape.image.ext})")
+                except Exception:
+                    lines.append(f"  [IMG #{img_count}]")
+            if shape.has_text_frame:
+                txt = " | ".join(p.text.strip() for p in shape.text_frame.paragraphs if p.text.strip())
+                if txt:
+                    lines.append(f"  [TEXT] {txt}")
+            if shape.has_table:
+                for row in shape.table.rows:
+                    row_txt = " ; ".join(c.text.strip().replace("\n", " ") for c in row.cells)
+                    lines.append(f"  [TABLE] {row_txt}")
+
+OUT_TXT.write_text("\n".join(lines), encoding="utf-8")
+print(f"Готово! Структура слайдов сохранена в: {OUT_TXT}")
+
+=== 
+lec_utils.py
+ (FIRST 45 LINES) ===
+import io
+import re
+from pathlib import Path
+from PIL import Image, ImageFilter
+from pptx import Presentation
+
+BASE_DIR = Path(r"E:\01.07.2026\00Новые лекции")
+SCRIPTS_DIR = BASE_DIR / "_scripts"
+OUT_RU = BASE_DIR / "_output_ru"
+OUT_EN = BASE_DIR / "_output_en"
+
+for d in [
+    OUT_RU / "pptx", OUT_RU / "basic_pdf", OUT_RU / "premium_pdf", OUT_RU / "site_page",
+    OUT_EN / "pptx", OUT_EN / "basic_pdf", OUT_EN / "premium_pdf", OUT_EN / "site_page",
+]:
+    d.mkdir(parents=True, exist_ok=True)
+
+CYR_TO_LAT_CHEM = str.maketrans({
+    "А": "A", "В": "B", "С": "C", "Е": "E", "Н": "H", "К": "K",
+    "М": "M", "О": "O", "Р": "P", "Т": "T", "Х": "X", "У": "Y",
+    "а": "a", "с": "c", "е": "e", "о": "o", "р": "p", "х": "x", "у": "y",
+})
+
+CHEM_TOKEN_RE = re.compile(r"\b(?:[А-Яа-яA-Za-z]{1,3}\d+)+(?:[А-Яа-яA-Za-z0-9\(\)\[\]]*)\b")
+SUBSCRIPT_SPLIT_RE = re.compile(r"([A-Za-z\)\]])(\d+)")
+
+def fix_cyrillic_in_formulas(text: str) -> str:
+    def _repl(m):
+        tok = m.group(0)
+        return tok.translate(CYR_TO_LAT_CHEM) if re.search(r"[A-Za-z0-9]", tok) else tok
+    text = CHEM_TOKEN_RE.sub(_repl, text)
+    return text.replace("->", "→").replace("<=>", "⇌").replace("<->", "↔")
+
+def replace_paragraph_text_keep_style(paragraph, new_text: str):
+    """Заменяет текст в параграфе, сохраняя цвет (в т.ч. белый на тёмном фоне), шрифт и ставя индексы."""
+    fixed_text = fix_cyrillic_in_formulas(new_text)
+    parts = SUBSCRIPT_SPLIT_RE.split(fixed_text)
+
+    # Снимаем стиль с первого непустого run (или первого run)
+    src_run = next((r for r in paragraph.runs if r.text.strip()), paragraph.runs[0] if paragraph.runs else None)
+    f_name = src_run.font.name if src_run else None
+    f_size = src_run.font.size if src_run else None
+    f_bold = src_run.font.bold if src_run else None
+    f_italic = src_run.font.italic if src_run else None
+    f_rgb = None
+
+=== 
+polisher_core.py
+ (FIRST 45 LINES) ===
+import re
+from lxml import etree
+from pptx.oxml import parse_xml
+from lec_utils import replace_paragraph_text_keep_style
+
+def strip_ink_and_old_timing(slide):
+    sp_tree = slide.shapes._spTree
+    for child in list(sp_tree):
+        tag_low = child.tag.lower()
+        xml_str = etree.tostring(child, encoding="unicode")
+        if any(k in tag_low for k in ("alternatecontent", "contentpart", "ink")):
+            sp_tree.remove(child)
+            continue
+        if any(k in xml_str for k in ("p14:contentPart", "inkml", "http://microsoft.com")):
+            sp_tree.remove(child)
+            continue
+        if child.tag.endswith("}sp"):
+            has_txt = bool("".join(child.itertext()).strip())
+            has_cust = "<a:custGeom>" in xml_str
+            has_fill = ("<a:solidFill>" in xml_str) and ("<a:noFill/>" not in xml_str)
+            if has_cust and not has_txt and not has_fill:
+                sp_tree.remove(child)
+
+    sld_el = slide._element
+    for t_node in sld_el.xpath("./p:timing"):
+        sld_el.remove(t_node)
+
+def clean_double_page_numbers(slide, slide_w, slide_h, page_num: int):
+    num_shapes = []
+    for shp in slide.shapes:
+        if not shp.has_text_frame:
+            continue
+        txt = shp.text_frame.text.strip()
+        if shp.top > slide_h * 0.85 and shp.left > slide_w * 0.82 and re.fullmatch(r"\d{1,3}", txt):
+            num_shapes.append(shp)
+
+    if len(num_shapes) > 1:
+        num_shapes.sort(key=lambda s: s.top)
+        for extra in num_shapes[:-1]:
+            slide.shapes._spTree.remove(extra._element)
+        num_shapes = [num_shapes[-1]]
+
+    if num_shapes:
+        replace_paragraph_text_keep_style(num_shapes[0].text_frame.paragraphs[0], str(page_num))
+
+
+=== 
+polisher_pills.py
+ (FIRST 45 LINES) ===
+from copy import deepcopy
+import io
+import re
+from pptx import Presentation
+
+MAX_PILLS = 4
+
+def duplicate_slide_clean(prs: Presentation, src_slide):
+    new_slide = prs.slides.add_slide(src_slide.slide_layout)
+    for shp in list(new_slide.shapes):
+        new_slide.shapes._spTree.remove(shp._element)
+    for shp in src_slide.shapes:
+        if shp.shape_type == 13:
+            try:
+                new_slide.shapes.add_picture(io.BytesIO(shp.image.blob), shp.left, shp.top, shp.width, shp.height)
+            except Exception:
+                pass
+        else:
+            new_slide.shapes._spTree.append(deepcopy(shp._element))
+    return new_slide
+
+def collect_blocks(slide, slide_w, slide_h):
+    containers, overlays = [], []
+    for shp in slide.shapes:
+        txt = shp.text_frame.text.strip() if shp.has_text_frame else ""
+        if any(k in txt.lower() for k in ("vk.ru", "reactifff.com", "reactiff.ru")):
+            continue
+        if shp.top > slide_h * 0.85 and shp.left > slide_w * 0.82 and txt.isdigit():
+            continue
+        if shp.top < slide_h * 0.165:
+            continue
+
+        if shp.width > slide_w * 0.42 and shp.height > slide_h * 0.045:
+            is_rule = bool(re.match(r"^(\d+[\.\)]|[IVX]+[\.\)]|[А-ЯA-Z][\.\)])\s+", txt))
+            has_arrow = any(sym in txt for sym in ("→", "⇌", "↔", "->"))
+            kind = "reaction" if (shp.left > slide_w * 0.16 or (has_arrow and not is_rule)) else "rule"
+            containers.append({"kind": kind, "main": shp, "children": []})
+        else:
+            overlays.append(shp)
+
+    for ov in overlays:
+        cy = ov.top + ov.height / 2
+        best, best_d = None, 10**12
+        for c in containers:
+            m = c["main"]
+
+=== 
+polish_decks.py
+ (FIRST 45 LINES) ===
+import json
+import re
+import sys
+from pathlib import Path
+from pptx import Presentation
+
+sys.path.insert(0, str(Path(__file__).parent))
+from lec_utils import (
+    BASE_DIR, SCRIPTS_DIR, OUT_RU, OUT_EN,
+    fix_cyrillic_in_formulas, replace_paragraph_text_keep_style,
+    enhance_slide_images, normalize_pptx_ids
+)
+from polisher_core import strip_ink_and_old_timing, clean_double_page_numbers, add_click_animations
+from polisher_pills import rebalance_slide_pills
+
+CACHE_PATH = SCRIPTS_DIR / "lecture_translation_cache.json"
+TR_CACHE = json.loads(CACHE_PATH.read_text(encoding="utf-8")) if CACHE_PATH.exists() else {}
+
+def translate_cached(text: str) -> str:
+    clean = text.strip()
+    if not clean:
+        return text
+    if clean in TR_CACHE:
+        return TR_CACHE[clean]
+    res = fix_cyrillic_in_formulas(clean)
+    res = re.sub(r"\((?:р-р|водн\.?)\)", "(aq.)", res, flags=re.I)
+    res = re.sub(r"\((?:спирт\.?|sp\.?)\)", "(alc.)", res, flags=re.I)
+    res = re.sub(r"\(конц\.?\)", "(conc.)", res, flags=re.I)
+    return re.sub(r"\(разб\.?\)", "(dil.)", res, flags=re.I)
+
+def build_clean_deck(src_pptx: Path, out_pptx: Path, lang: str, is_basic: bool = False):
+    prs = Presentation(str(src_pptx))
+    slide_w, slide_h = prs.slide_width, prs.slide_height
+
+    for sl in prs.slides:
+        strip_ink_and_old_timing(sl)
+    enhance_slide_images(prs)
+
+    for sl in prs.slides:
+        for shp in sl.shapes:
+            paras = []
+            if shp.has_text_frame:
+                paras.extend(shp.text_frame.paragraphs)
+            if shp.has_table:
+                for row in shp.table.rows:
+
+=== 
+rebalance_pills.py
+ (FIRST 45 LINES) ===
+from copy import deepcopy
+import io
+import re
+from pathlib import Path
+from pptx import Presentation
+
+BASE_DIR = Path(r"E:\01.07.2026\00Новые лекции")
+TARGET_DIRS = [
+    BASE_DIR / "_output_ru" / "pptx",
+    BASE_DIR / "_output_en" / "pptx",
+]
+MAX_PILLS_PER_SLIDE = 4
+
+def duplicate_slide(prs: Presentation, src_slide):
+    new_slide = prs.slides.add_slide(src_slide.slide_layout)
+    for shp in list(new_slide.shapes):
+        new_slide.shapes._spTree.remove(shp._element)
+
+    for shp in src_slide.shapes:
+        if shp.shape_type == 13:  # PICTURE — переносим через штатный API без битых rId
+            try:
+                img_stream = io.BytesIO(shp.image.blob)
+                new_slide.shapes.add_picture(img_stream, shp.left, shp.top, shp.width, shp.height)
+            except Exception:
+                pass
+        else:
+            new_slide.shapes._spTree.append(deepcopy(shp._element))
+    return new_slide
+
+def move_slide_to_index(prs: Presentation, old_index: int, new_index: int):
+    xml_slides = prs.slides._sldIdLst
+    slide_elem = xml_slides[old_index]
+    xml_slides.remove(slide_elem)
+    xml_slides.insert(new_index, slide_elem)
+
+def get_shape_text(shp) -> str:
+    if not shp.has_text_frame:
+        return ""
+    return shp.text_frame.text.strip()
+
+def classify_shapes(slide, slide_w, slide_h):
+    chrome = []
+    containers = []
+    overlays = []
+
+
+=== 
+remove_handwriting.py
+ (FIRST 45 LINES) ===
+from pathlib import Path
+from pptx import Presentation
+
+BASE_DIR = Path(r"E:\01.07.2026\00Новые лекции")
+TARGET_DIRS = [
+    BASE_DIR / "_output_ru" / "pptx",
+    BASE_DIR / "_output_en" / "pptx",
+]
+
+def is_handwriting(shp) -> bool:
+    xml = shp._element.xml
+    # 1. Нативный рукописный ввод PowerPoint (Ink)
+    if shp.shape_type == 23 or "ink" in shp._element.tag.lower():
+        return True
+
+    # Если внутри есть текст или растровое изображение — это не рукописный штрих
+    if shp.has_text_frame and shp.text_frame.text.strip():
+        return False
+    if shp.shape_type == 13 or "<a:blip" in xml:
+        return False
+
+    # 2. Произвольная кривая от руки (FREEFORM) или пользовательский штрих (<a:custGeom>) без заливки
+    is_free_curve = (shp.shape_type == 5) or ("<a:custGeom>" in xml)
+    if is_free_curve:
+        # Исключаем крупные фоновые подложки (если они шире 75% слайда и выше 50% слайда с заливкой)
+        has_solid_fill = ("<a:solidFill>" in xml) and ("<a:noFill/>" not in xml)
+        if has_solid_fill and shp.width > 7000000 and shp.height > 3500000:
+            return False
+        return True
+
+    return False
+
+def clean_folder(folder: Path) -> tuple[int, int]:
+    files_changed = 0
+    shapes_removed = 0
+
+    for pptx_path in sorted(folder.glob("*.pptx")):
+        prs = Presentation(str(pptx_path))
+        file_removed = 0
+
+        for slide in prs.slides:
+            to_delete = [shp for shp in slide.shapes if is_handwriting(shp)]
+            for shp in to_delete:
+                slide.shapes._spTree.remove(shp._element)
+                file_removed += 1
+
+=== 
+scan_lectures.py
+ (FIRST 45 LINES) ===
+import json
+from collections import defaultdict
+from pathlib import Path
+
+BASE_DIR = Path(r'E:\\x01.07.2026\\00Новые лекции')
+BASE_DIR = Path(r'E:\01.07.2026\00Новые лекции')
+SCRIPTS_DIR = BASE_DIR / '_scripts'
+OUT_RU = BASE_DIR / '_output_ru'
+OUT_EN = BASE_DIR / '_output_en'
+
+REPORT_PATH = SCRIPTS_DIR / 'lectures_map.txt'
+MANIFEST_PATH = SCRIPTS_DIR / 'lectures_manifest.json'
+
+EN_SITE_LEC = Path(r'C:\creatiff.translate\site_en_full\lectures')
+RU_SITE_LEC = Path(r'C:\creatiff.translate\site_ru\lectures')
+
+SECTION_EN_HINTS = {
+    'Органика': 'Organic Chemistry',
+    'Органическая химия': 'Organic Chemistry',
+    'Неорганика': 'Inorganic Chemistry',
+    'Неорганическая химия': 'Inorganic Chemistry',
+    'Общая химия': 'General & Physical Chemistry',
+    'Физическая химия': 'Physical Chemistry',
+    'Задачи': 'Problem Solving & Calculations',
+}
+
+for folder in [
+    SCRIPTS_DIR OUR_RU / 'basic_pdf', OUT_RU / 'premium_pdf', OUT_RU / 'site_page',
+    OUT_EN / 'translated_pptx', OUT_EN / 'basic_pdf', OUT_EN / 'premium_pdf', OUT_EN / 'site_page',
+]:
+    folder.mkdir(parents=True, exist_ok=True)
+
+ignore_prefixes = ('_scripts', '_output_ru', '_output_en')
+sections = defaultdict(list)
+
+for item in sorted(BASE_DIR.rglob('*')):
+    if not item.is_file():
+        continue
+    rel = item.relative_to(BASE_DIR)
+    if rel.parts[0].startswith(ignore_prefixes):
+        continue
+    section_name = rel.parts[0] if len(rel.parts) > 1 else 'Без раздела (корень)'
+    sections[section_name].append(item)
+
+lines = []
+
+=== 
+step0_export_pdf.py
+ (FIRST 45 LINES) ===
+import sys
+from pathlib import Path
+import win32com.client
+
+sys.path.insert(0, str(Path(__file__).parent))
+from lec_utils import BASE_DIR, SCRIPTS_DIR, OUT_RU, OUT_EN
+
+def run_ppt_com(jobs):
+    if not jobs:
+        return
+    pp = win32com.client.Dispatch("PowerPoint.Application")
+    pp.Visible = 1
+    try:
+        for i, (mode, src, dst) in enumerate(jobs, 1):
+            print(f"  [{i}/{len(jobs)}] {src.name} -> {dst.name}")
+            pres = pp.Presentations.Open(str(src.resolve()), WithWindow=False)
+            pres.SaveAs(str(dst.resolve()), 24 if mode == "PPTX" else 32)
+            pres.Close()
+    finally:
+        pp.Quit()
+
+def main():
+    mode = sys.argv[1] if len(sys.argv) > 1 else "pdf"
+    if mode == "prep":
+        conv_dir = SCRIPTS_DIR / "_converted_pptx"
+        conv_dir.mkdir(exist_ok=True)
+        jobs = [("PPTX", f, conv_dir / (f.stem + ".pptx")) for f in BASE_DIR.rglob("*.ppt") if not f.name.startswith("~$")]
+        print(f"Конвертация .ppt -> .pptx ({len(jobs)} файлов)...")
+        run_ppt_com(jobs)
+    else:
+        jobs = []
+        for root_out in (OUT_RU, OUT_EN):
+            for p in sorted((root_out / "pptx").glob("*.pptx")):
+                sub = "basic_pdf" if "_BASIC" in p.name else "premium_pdf"
+                jobs.append(("PDF", p, root_out / sub / (p.stem + ".pdf")))
+        print(f"Экспорт в PDF ({len(jobs)} файлов)...")
+        run_ppt_com(jobs)
+
+if __name__ == "__main__":
+    main()
+
+=== 
+step1_build_pptx.py
+ (FIRST 45 LINES) ===
+import json
+import re
+import sys
+import time
+from pathlib import Path
+from pptx import Presentation
+
+sys.path.insert(0, str(Path(__file__).parent))
+sys.path.insert(0, r"C:\creatiff.translate")
+
+import config
+from openai import OpenAI
+from lec_utils import (
+    BASE_DIR, SCRIPTS_DIR, OUT_RU, OUT_EN,
+    fix_cyrillic_in_formulas, replace_paragraph_text_keep_style,
+    enhance_slide_images, make_basic_pptx,
+    remove_handwriting_from_prs, normalize_pptx_ids
+)
+
+client = OpenAI(base_url=config.BASE_URL, api_key=config.API_KEY)
+MODEL_NAME = "anthropic/claude-sonnet-5-6"
+CACHE_PATH = SCRIPTS_DIR / "lecture_translation_cache.json"
+
+TR_CACHE = json.loads(CACHE_PATH.read_text(encoding="utf-8")) if CACHE_PATH.exists() else {}
+
+def save_cache():
+    CACHE_PATH.write_text(json.dumps(TR_CACHE, ensure_ascii=False, indent=2), encoding="utf-8")
+
+SYSTEM_PROMPT_BATCH = (
+    "You are an expert chemistry professor translating Russian chemistry lecture slides into English "
+    "for international students (IGCSE, A-Level, AP, and University Chemistry) on reactifff.com.\n"
+    "You will receive a JSON array of Russian text strings from a single slide.\n"
+    "Rules:\n"
+    "1. Return ONLY a valid JSON array of translated strings of the EXACT same length and order.\n"
+    "2. Preserve all chemical formulas, symbols, numbers, and arrows exactly.\n"
+    "3. Standardize reaction conditions strictly as: (aq.), (alc.), (conc.), (dil.), cat., t°.\n"
+    "4. Remove Russian exam references (ЕГЭ, ОГЭ, №24, №26, №33) and adapt naturally to international IUPAC/exam terminology.\n"
+    "5. Keep translations concise so they fit cleanly inside slide text boxes."
+)
+
+def clean_no_cyrillic(text: str) -> str:
+    res = fix_cyrillic_in_formulas(text.strip())
+    res = re.sub(r"\((?:р-р|водн\.?)\)", "(aq.)", res, flags=re.I)
+    res = re.sub(r"\((?:спирт\.?|sp\.?)\)", "(alc.)", res, flags=re.I)
+    res = re.sub(r"\(конц\.?\)", "(conc.)", res, flags=re.I)

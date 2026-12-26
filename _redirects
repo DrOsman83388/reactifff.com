@@ -1,4 +1,4 @@
-﻿# Redirect www to root domain (301)
+# Redirect www to root domain (301)
 https://www.reactifff.com/* https://reactifff.com/:splat 301!
 
 # Fix 404 for favicon requests

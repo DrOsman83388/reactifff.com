@@ -1,0 +1,27 @@
+﻿=== MANUAL FILES ===
+reactifff_com_site_2026-12-24.zip (10962443 bytes)
+REACTIFFF_Manual_Full.pdf (163842 bytes)
+reactifff_tools_and_scripts_2026-12-24.zip (122058 bytes)
+Reactiff_ru.rar (9637524 bytes)
+
+=== SCRIPTS IN CREATIFF.TRANSLATE ===
+audit_site_final.py
+BACKUP_2026-12-24.rar
+build_manual_v2.py
+build_manual_v2.py.txt
+claude_polish_cache.json
+config.py
+deploy_github.py
+deploy_reactifff.py
+deploy_to_github.py
+html_worker.py
+manual_data.py
+manual_data.py.txt
+part1_lectures_shell.py
+part2_lectures_cards.py
+part3_menu_and_cta.py
+polish_index_seo.py
+run.py
+token.txt
+translation_cache.json
+translator.py

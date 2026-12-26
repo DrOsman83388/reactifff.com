@@ -60,3 +60,31 @@ header, .rx-nav, .rx-header, nav.rx-navbar {
     color: #ffffff !important;
     background: rgba(255, 255, 255, 0.05) !important;
 }
+
+/* === Компактный размер и крупный шрифт для CTA-плашки репетитора === */
+main a[href*='igcse-chemistry-tutor'], section a[href*='igcse-chemistry-tutor'], main a[href*='a-level-chemistry-tutor'], section a[href*='a-level-chemistry-tutor'] {
+    display: inline-flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    width: fit-content !important;
+    max-width: 94% !important;
+    margin: 22px auto !important;
+    padding: 15px 30px !important;
+    font-size: 1.08rem !important;
+    font-weight: 600 !important;
+    line-height: 1.4 !important;
+    letter-spacing: 0.01em !important;
+    text-align: center !important;
+    border-radius: 14px !important;
+    box-shadow: 0 6px 20px rgba(79, 70, 229, 0.28) !important;
+}
+main div:has(> a[href*='tutor']), section div:has(> a[href*='tutor']) {
+    text-align: center !important;
+}
+@media (max-width: 768px) {
+    main a[href*='igcse-chemistry-tutor'], section a[href*='igcse-chemistry-tutor'], main a[href*='a-level-chemistry-tutor'], section a[href*='a-level-chemistry-tutor'] {
+        padding: 13px 20px !important;
+        font-size: 0.95rem !important;
+        max-width: 100% !important;
+    }
+}

@@ -1,4 +1,4 @@
-
+﻿
   const galleryData = [
     { src: '', cap: '' },
     { src: '', cap: '' },

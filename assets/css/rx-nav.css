@@ -30,3 +30,33 @@
   .rx-footer{margin:28px 10px 0}
 }
 @media print{.rx-sitenav,.rx-footer,.rx-topbar{display:none!important}}
+
+/* === Тёмный стиль верхней шапки как на главной странице === */
+header, .rx-nav, .rx-header, nav.rx-navbar {
+    background: rgba(11, 17, 32, 0.92) !important;
+    backdrop-filter: blur(12px) !important;
+    border-bottom: 1px solid rgba(51, 65, 85, 0.6) !important;
+}
+.rx-nav a:not(.tg-btn):not([href*="t.me"]), 
+.rx-nav button, 
+.rx-header nav a:not(.tg-btn):not([href*="t.me"]),
+.rx-nav-links a:not(.tg-btn):not([href*="t.me"]),
+.rx-nav-links button {
+    background: transparent !important;
+    border: none !important;
+    box-shadow: none !important;
+    color: #94a3b8 !important;
+    font-weight: 500 !important;
+    text-transform: uppercase !important;
+    letter-spacing: 0.04em !important;
+    padding: 8px 10px !important;
+    transition: color 0.2s ease !important;
+}
+.rx-nav a:not(.tg-btn):not([href*="t.me"]):hover, 
+.rx-nav button:hover,
+.rx-header nav a:not(.tg-btn):not([href*="t.me"]):hover,
+.rx-nav-links a:not(.tg-btn):not([href*="t.me"]):hover,
+.rx-nav-links button:hover {
+    color: #ffffff !important;
+    background: rgba(255, 255, 255, 0.05) !important;
+}

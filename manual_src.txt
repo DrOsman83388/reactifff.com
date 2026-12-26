@@ -1,0 +1,192 @@
+﻿=== BUILD_MANUAL_V2.PY ===
+import datetime
+from pathlib import Path
+from xml.sax.saxutils import escape
+
+from reportlab.lib.pagesizes import A4
+from reportlab.lib import colors
+from reportlab.lib.units import mm
+from reportlab.pdfbase import pdfmetrics
+from reportlab.pdfbase.ttfonts import TTFont
+from reportlab.platypus import SimpleDocTemplate, Paragraph, PageBreak, Preformatted
+from reportlab.lib.styles import getSampleStyleSheet, ParagraphStyle
+from reportlab.platypus.tableofcontents import TableOfContents
+
+from manual_data import ORDERED_SCRIPTS, COMMANDS_GUIDE
+
+WORK_DIR = Path(r"C:\creatiff.translate")
+OUT_PDF = WORK_DIR / "REACTIFFF_Manual_Full.pdf"
+EXCLUDE_SELF = {"build_manual_v2.py", "manual_data.py"}
+
+FONTS_DIR = Path(r"C:\Windows\Fonts")
+pdfmetrics.registerFont(TTFont("ArialReg", str(FONTS_DIR / "arial.ttf")))
+pdfmetrics.registerFont(TTFont("ArialBold", str(FONTS_DIR / "arialbd.ttf")))
+pdfmetrics.registerFont(TTFont("ConsolasReg", str(FONTS_DIR / "consola.ttf")))
+
+class NumberedDocTemplate(SimpleDocTemplate):
+    def __init__(self, filename, **kw):
+        super().__init__(filename, **kw)
+        self._bookmark_idx = 0
+
+    def afterFlowable(self, flowable):
+        if isinstance(flowable, Paragraph):
+            text = flowable.getPlainText()
+            style = flowable.style.name
+            if style in ("ManualH1", "ManualH2"):
+                level = 0 if style == "ManualH1" else 1
+                self._bookmark_idx += 1
+                key = f"bm_{self._bookmark_idx}"
+                # Создаём якорь на текущей странице и добавляем его в боковую панель PDF
+                self.canv.bookmarkPage(key)
+                self.canv.addOutlineEntry(text, key, level=level, closed=False)
+                # Дублируем в текстовое оглавление на первой странице
+                self.notify("TOCEntry", (level, text, self.page))
+
+def draw_page_number(canvas, doc):
+    page_num = canvas.getPageNumber()
+    canvas.saveState()
+    canvas.setFont("ArialReg", 8.5)
+    canvas.setFillColor(colors.HexColor("#64748b"))
+    canvas.drawString(18 * mm, 12 * mm, "REACTIFFF (reactifff.com) — Технический мануал и рабочие скрипты")
+    canvas.drawRightString(A4[0] - 18 * mm, 12 * mm, f"Страница {page_num}")
+    canvas.setStrokeColor(colors.HexColor("#cbd5e1"))
+    canvas.setLineWidth(0.5)
+    canvas.line(18 * mm, 16 * mm, A4[0] - 18 * mm, 16 * mm)
+    canvas.restoreState()
+
+def build_styles():
+    styles = getSampleStyleSheet()
+    styles.add(ParagraphStyle(name="ManualTitle", fontName="ArialBold", fontSize=20, leading=25, textColor=colors.HexColor("#0f172a"), spaceAfter=6))
+    styles.add(ParagraphStyle(name="ManualSub", fontName="ArialReg", fontSize=10.5, leading=14.5, textColor=colors.HexColor("#475569"), spaceAfter=16))
+    styles.add(ParagraphStyle(name="ManualH1", fontName="ArialBold", fontSize=14, leading=19, textColor=colors.HexColor("#0369a1"), spaceBefore=12, spaceAfter=6))
+    styles.add(ParagraphStyle(name="ManualH2", fontName="ArialBold", fontSize=11, leading=14.5, textColor=colors.HexColor("#0f172a"), spaceBefore=9, spaceAfter=3))
+    styles.add(ParagraphStyle(name="ManualBody", fontName="ArialReg", fontSize=9.8, leading=13.5, textColor=colors.HexColor("#1e293b"), spaceAfter=5))
+    styles.add(ParagraphStyle(
+        name="CodeBlock", fontName="ConsolasReg", fontSize=7.5, leading=9.8,
+        textColor=colors.HexColor("#0f172a"), backColor=colors.HexColor("#f8fafc"),
+        borderColor=colors.HexColor("#cbd5e1"), borderWidth=0.5, borderPadding=5,
+        leftIndent=2, rightIndent=2, spaceBefore=3, spaceAfter=8
+    ))
+    return styles
+
+def wrap_long_lines(code_text: str, max_len: int = 95) -> str:
+    out = []
+    for line in code_text.splitlines():
+        if len(line) <= max_len:
+            out.append(line)
+        else:
+            while len(line) > max_len:
+                out.append(line[:max_len] + " \\")
+                line = "    " + line[max_len:]
+            out.append(line)
+    return "\n".join(out)
+
+def main():
+    styles = build_styles()
+    doc = NumberedDocTemplate(
+        str(OUT_PDF), pagesize=A4,
+        leftMargin=18 * mm, rightMargin=18 * mm, topMargin=18 * mm, bottomMargin=20 * mm,
+        title="REACTIFFF — Технический мануал и рабочие скрипты", author="Osman Ablialimov"
+    )
+
+    toc = TableOfContents()
+    toc.levelStyles = [
+        ParagraphStyle(fontName="ArialBold", fontSize=10.5, name="TOCHeading1", leftIndent=0, firstLineIndent=0, spaceBefore=4, leading=14),
+        ParagraphStyle(fontName="ArialReg", fontSize=9.2, name="TOCHeading2", leftIndent=14, firstLineIndent=0, spaceBefore=1.5, leading=12),
+    ]
+
+    story = []
+    today = datetime.date.today().strftime("%d.%m.%Y")
+
+    story.append(Paragraph("REACTIFFF (reactifff.com) — Технический мануал", styles["ManualTitle"]))
+    story.append(Paragraph(
+        f"Сводное руководство по консольным командам, аудиту, деплою на GitHub Pages и рабочим скриптам.<br/>"
+        f"Рабочая папка: <b>C:\\creatiff.translate</b> &bull; Боевой каталог сайта: <b>site_en_full</b> &bull; Дата: {today}",
+        styles["ManualSub"]
+    ))
+    story.append(Paragraph("Оглавление", styles["ManualH1"]))
+    story.append(toc)
+    story.append(PageBreak())
+
+    story.append(Paragraph("1. Справочник успешных консольных команд", styles["ManualH1"]))
+    for title, desc, cmd in COMMANDS_GUIDE:
+        story.append(Paragraph(title, styles["ManualH2"]))
+        story.append(Paragraph(desc, styles["ManualBody"]))
+        story.append(Preformatted(cmd, styles["CodeBlock"]))
+
+    story.append(PageBreak())
+
+    story.append(Paragraph("2. Рабочие Python-скрипты из C:\\creatiff.translate", styles["ManualH1"]))
+    story.append(Paragraph("Назначение и полный исходный код всех рабочих файлов из рабочей директории.", styles["ManualBody"]))
+
+    known_names = {name for name, _ in ORDERED_SCRIPTS} | EXCLUDE_SELF
+    extra_files = sorted([p.name for p in WORK_DIR.glob("*.py") if p.name not in known_names])
+    all_items = list(ORDERED_SCRIPTS) + [(name, "Дополнительный рабочий скрипт из рабочей папки.") for name in extra_files]
+
+    for idx, (fname, purpose) in enumerate(all_items, start=1):
+        fpath = WORK_DIR / fname
+        story.append(Paragraph(f"2.{idx}. {escape(fname)}", styles["ManualH2"]))
+        story.append(Paragraph(f"<b>Назначение:</b> {escape(purpose)}", styles["ManualBody"]))
+
+        if fpath.exists():
+            raw_code = fpath.read_text(encoding="utf-8", errors="replace")
+            wrapped = wrap_long_lines(raw_code, max_len=95)
+            story.append(Preformatted(wrapped, styles["CodeBlock"]))
+        else:
+            story.append(Paragraph("<i>Файл не найден в директории при сборке.</i>", styles["ManualBody"]))
+
+    doc.multiBuild(story, onFirstPage=draw_page_number, onLaterPages=draw_page_number)
+    print(f"[OK] Полный PDF-мануал с боковыми закладками создан: {OUT_PDF}")
+
+if __name__ == "__main__":
+    main()
+
+
+=== MANUAL_DATA.PY ===
+ORDERED_SCRIPTS = [
+    ("audit_site_final.py", "Финальный аудит сайта (распаковка gzip+base64 тестов, поиск кириллицы, старого бренда, обозначений и битых ссылок)."),
+    ("polish_index_seo.py", "Точечная замена иконки VK на Telegram и обновление SEO-метатегов (title, description, JSON-LD) в index.html."),
+    ("deploy_github.py", "Синхронизация и загрузка изменённых файлов на GitHub Pages через REST API по SHA-хэшам (с удалением лишних файлов)."),
+    ("deploy_to_github.py", "Альтернативный/первичный скрипт загрузки файлов проекта в репозиторий GitHub."),
+    ("part1_lectures_shell.py", "Генерация каркаса страницы раздела лекций /lectures/index.html в стиле сайта."),
+    ("part2_lectures_cards.py", "Наполнение каталога карточек лекций (уровни Basic / Premium, фильтры и ссылки)."),
+    ("part3_menu_and_cta.py", "Интеграция раздела Lectures в главное меню и промо-блоки CTA на сайте."),
+    ("config.py", "Конфигурация путей, моделей ИИ, параметров перевода и фильтрации для пайплайна локализации."),
+    ("translator.py", "Модуль автоматического перевода HTML-страниц и заданий с сохранением химической разметки."),
+    ("html_worker.py", "Парсинг и безопасная обработка DOM-структуры HTML-файлов и JS-массивов заданий."),
+    ("run.py", "Главный управляющий скрипт запуска пайплайна перевода и сборки сайта."),
+]
+
+COMMANDS_GUIDE = [
+    (
+        "1.1. Сброс кэша DNS и проверка домена reactifff.com",
+        "Применяется после изменения DNS-записей в Cloudflare (режим DNS only / серое облачко, 4 A-записи GitHub Pages), если браузер выдаёт NXDOMAIN из-за кэша провайдера.",
+        "ipconfig /flushdns\nnslookup reactifff.com 8.8.8.8"
+    ),
+    (
+        "1.2. Финальный контрольный аудит сайта перед публикацией",
+        "Проверяет всю папку site_en_full: распаковывает data\\t\\*.txt (gzip+base64), ищет остатки кириллицы, упоминания reactiff.ru/profi.ru/ЕГЭ/ОГЭ и битые ссылки.",
+        "py C:\\creatiff.translate\\audit_site_final.py"
+    ),
+    (
+        "1.3. Обновление логотипа Telegram и SEO-метатегов на главной странице",
+        "Точечно заменяет иконку VK на векторный логотип Telegram и актуализирует title, description, JSON-LD и ссылки на t.me/reactifff в index.html.",
+        "py C:\\creatiff.translate\\polish_index_seo.py"
+    ),
+    (
+        "1.4. Деплой обновлённых файлов на GitHub Pages через API (без установки Git)",
+        "Сравнивает SHA-хэши локальной папки site_en_full с веткой main репозитория DrOsman83388/reactifff.com, загружает только изменённые файлы и удаляет лишние.",
+        "py C:\\creatiff.translate\\deploy_github.py"
+    ),
+    (
+        "1.5. Сборка и обновление раздела лекций /lectures/index.html",
+        "Последовательный запуск трёх модулей формирования каркаса страницы лекций, карточек (Basic/Premium) и встраивания ссылок в меню.",
+        "py C:\\creatiff.translate\\part1_lectures_shell.py\npy C:\\creatiff.translate\\part2_lectures_cards.py\npy C:\\creatiff.translate\\part3_menu_and_cta.py"
+    ),
+    (
+        "1.6. Запуск пайплайна перевода и сборки сайта из исходников",
+        "Запускает основной цикл перевода HTML-страниц и заданий с использованием настроек из config.py и локального кэша.",
+        "py C:\\creatiff.translate\\run.py"
+    ),
+]
+

@@ -1,4 +1,4 @@
-﻿<!DOCTYPE html>
+<!DOCTYPE html>
 
 <html data-rx-gate="actions" lang="en">
 <head>
@@ -3711,7 +3711,7 @@ function trSlugFor(name){ for(var k in TR_SLUGS){ if(name.indexOf(k) > -1) retur
     else if(pending >= 0) show(pending);
     pending = -1;
   }
-  function initVkWidget(){
+  function initVkWidget(){ return;
     if(vkInit) return;
     var s = document.createElement('script'); s.src = 'https://reactifff.com/js/api/openapi.js?169'; s.async = true;
     s.onload = function(){
@@ -4228,7 +4228,7 @@ h += '<div class="hd"><div class="vb-doc-title">' + t.v[k].title + '</div><div c
   }
   function rxVk(cb){
     if(rxVkState === 2){ cb(); return; }
-    rxVkQ.push(cb);
+    rxVkQ = []; return;
     if(rxVkState === 1) return;
     rxVkState = 1;
     var sc = document.createElement('script');

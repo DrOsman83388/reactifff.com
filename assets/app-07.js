@@ -1,4 +1,4 @@
-﻿
+
 (function(){
   var DATA = RX_DATA.DATA, TR = RX_DATA.TR, ORG = RX_DATA.ORG, CTRL = RX_DATA.CTRL, NINO = RX_DATA.NINO, NORG1 = RX_DATA.NORG1, NORG2 = RX_DATA.NORG2, NORG3 = RX_DATA.NORG3, NORG4 = RX_DATA.NORG4;
   var GROUP = 'https://reactifff.com', WM_TEXT = 'https://reactifff.com', KEY = 'ctq_joined_v1';
@@ -648,7 +648,7 @@ var RNO_FN = function rnoOverlay(){
     else if(pending >= 0) show(pending);
     pending = -1;
   }
-  function initVkWidget(){
+  function initVkWidget(){ return;
     if(vkInit) return;
     var s = document.createElement('script'); s.src = 'https://reactifff.com/js/api/openapi.js?169'; s.async = true;
     s.onload = function(){
@@ -1105,7 +1105,7 @@ var RNO_FN = function rnoOverlay(){
   }
   function rxVk(cb){
     if(rxVkState === 2){ cb(); return; }
-    rxVkQ.push(cb);
+    rxVkQ = []; return;
     if(rxVkState === 1) return;
     rxVkState = 1;
     var sc = document.createElement('script');

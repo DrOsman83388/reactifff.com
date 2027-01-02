@@ -9656,7 +9656,8 @@ body:has(.ctq-side.on) .ref-dock{z-index:1200!important}
 
 <!-- RX-DONATE-HOME-START -->
 <style>
-.nav-cta-li{display:flex;flex-direction:column;align-items:flex-end;gap:5px}
+.nav-cta-li{position:relative}
+nav .rx-nav-donate{position:absolute;right:0;top:calc(100% + 42px);z-index:20}
 .rx-nav-donate{display:inline-flex;align-items:center;justify-content:center;gap:5px;padding:5px 11px;border-radius:999px;background:rgba(250,204,21,.13);border:1px solid rgba(250,204,21,.38);color:#fde047 !important;font-size:11.5px;font-weight:700;text-decoration:none !important;cursor:pointer;transition:background .15s,border-color .15s,transform .15s;white-space:nowrap}
 .rx-nav-donate:hover{background:rgba(250,204,21,.24);border-color:rgba(250,204,21,.65);color:#fef08a !important;transform:translateY(-1px)}
 .rx-about-donate{margin-top:18px;padding:16px 18px;border-radius:14px;background:linear-gradient(135deg,rgba(250,204,21,.10),rgba(56,189,248,.08));border:1px solid rgba(250,204,21,.32);text-align:left}

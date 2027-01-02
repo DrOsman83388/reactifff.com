@@ -2641,6 +2641,7 @@ nav .nav-dd:hover>.nav-dd-list,nav .nav-dd:focus-within>.nav-dd-list{display:fle
 
 </ul>
 
+<a class="rx-mob-donate" href="#" onclick="donateOpen();return false;">💛 Support</a>
 <button aria-controls="navMenu" aria-expanded="false" aria-label="Menu" class="nav-burger" id="navBurger" type="button">☰</button>
 
 </nav>
@@ -9659,6 +9660,11 @@ body:has(.ctq-side.on) .ref-dock{z-index:1200!important}
 .nav-cta-li{position:relative}
 nav .rx-nav-donate{position:absolute;right:0;top:calc(100% + 42px);z-index:20}
 .rx-nav-donate{display:inline-flex;align-items:center;justify-content:center;gap:5px;padding:5px 11px;border-radius:999px;background:rgba(250,204,21,.13);border:1px solid rgba(250,204,21,.38);color:#fde047 !important;font-size:11.5px;font-weight:700;text-decoration:none !important;cursor:pointer;transition:background .15s,border-color .15s,transform .15s;white-space:nowrap}
+.rx-mob-donate{display:none}
+@media (max-width:768px){
+  .rx-mob-donate{display:inline-flex;align-items:center;gap:4px;margin-left:auto;margin-right:10px;padding:5px 10px;border-radius:999px;background:rgba(250,204,21,.15);border:1px solid rgba(250,204,21,.45);color:#fde047 !important;font-size:11.5px;font-weight:700;text-decoration:none !important;white-space:nowrap}
+  .rx-mob-donate:active{transform:scale(.97);background:rgba(250,204,21,.25)}
+}
 .rx-nav-donate:hover{background:rgba(250,204,21,.24);border-color:rgba(250,204,21,.65);color:#fef08a !important;transform:translateY(-1px)}
 .rx-about-donate{margin-top:18px;padding:16px 18px;border-radius:14px;background:linear-gradient(135deg,rgba(250,204,21,.10),rgba(56,189,248,.08));border:1px solid rgba(250,204,21,.32);text-align:left}
 .rx-about-donate-title{font-size:15px;font-weight:800;color:#fde047;margin:0 0 6px;display:flex;align-items:center;gap:7px}

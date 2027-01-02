@@ -2637,7 +2637,7 @@ nav .nav-dd:hover>.nav-dd-list,nav .nav-dd:focus-within>.nav-dd-list{display:fle
 
 <li><a href="#" onclick="aboutOpen();return false;">About the site</a></li>
 
-<li class="nav-cta-li"><a class="nav-cta" href="https://t.me/reactifff" rel="noopener" target="_blank">Telegram</a><span class="site-count js-site-count"></span></li>
+<li class="nav-cta-li"><a class="nav-cta" href="https://t.me/reactifff" rel="noopener" target="_blank">Telegram</a><span class="site-count js-site-count"></span><a class="rx-nav-donate" href="#" onclick="donateOpen();return false;">💛 Support the project</a></li>
 
 </ul>
 
@@ -5918,6 +5918,7 @@ nav .nav-dd:hover>.nav-dd-list,nav .nav-dd:focus-within>.nav-dd-list{display:fle
 <p style="margin:0 0 12px;">The platform includes topic-by-topic practice problems with instant grading, interactive flashcards for memorizing key rules and reactions, organic chemistry tests, and comprehensive final exams. Use <strong>“Build Practice Test”</strong> to generate a customized or random exam paper and export it as a clean PDF for self-study or classroom printing.</p>
 
 <p style="margin:0;">All online trainers and tests are free to use. Follow problem walkthroughs, PDF lecture notes, and updates on our Telegram channel: <a href="https://t.me" rel="noopener noreferrer" style="color:var(--accent);text-decoration:underline;" target="_blank">t.me/reactifff</a>.</p>
+<!-- RX-DONATE-HOME-START --><div class="rx-about-donate"><div class="rx-about-donate-title">💛 Support REACTIFFF</div><p class="rx-about-donate-text">If you enjoy what we do and our materials help you prepare for your chemistry exams, we would truly appreciate any support to help develop the project. Thank you for being with us!</p><a class="rx-donate-cta" href="https://t.me/tribute/app?startapp=dXYe" target="_blank" rel="noopener noreferrer">Thank the authors</a></div><!-- RX-DONATE-HOME-END -->
 
 </div>
 
@@ -9653,6 +9654,48 @@ body:has(.ctq-side.on) .ref-dock{z-index:1200!important}
 
 </script>
 
+<!-- RX-DONATE-HOME-START -->
+<style>
+.nav-cta-li{display:flex;flex-direction:column;align-items:flex-end;gap:5px}
+.rx-nav-donate{display:inline-flex;align-items:center;justify-content:center;gap:5px;padding:5px 11px;border-radius:999px;background:rgba(250,204,21,.13);border:1px solid rgba(250,204,21,.38);color:#fde047 !important;font-size:11.5px;font-weight:700;text-decoration:none !important;cursor:pointer;transition:background .15s,border-color .15s,transform .15s;white-space:nowrap}
+.rx-nav-donate:hover{background:rgba(250,204,21,.24);border-color:rgba(250,204,21,.65);color:#fef08a !important;transform:translateY(-1px)}
+.rx-about-donate{margin-top:18px;padding:16px 18px;border-radius:14px;background:linear-gradient(135deg,rgba(250,204,21,.10),rgba(56,189,248,.08));border:1px solid rgba(250,204,21,.32);text-align:left}
+.rx-about-donate-title{font-size:15px;font-weight:800;color:#fde047;margin:0 0 6px;display:flex;align-items:center;gap:7px}
+.rx-about-donate-text{font-size:13.5px;line-height:1.55;color:#e2e8f0;margin:0 0 12px}
+.rx-donate-cta{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:10px 20px;border-radius:10px;background:#facc15;color:#0f172a !important;font-size:14px;font-weight:800;text-decoration:none !important;box-shadow:0 4px 14px rgba(250,204,21,.28);transition:transform .15s,background .15s}
+.rx-donate-cta:hover{background:#fde047;transform:translateY(-1px)}
+.rx-dn-ov{position:fixed;inset:0;background:rgba(2,6,23,.76);backdrop-filter:blur(6px);display:none;align-items:center;justify-content:center;padding:16px;z-index:10050}
+.rx-dn-ov.on{display:flex}
+.rx-dn-box{position:relative;max-width:460px;width:100%;background:#0f172a;border:1px solid rgba(250,204,21,.35);border-radius:18px;padding:24px 22px;color:#f8fafc;box-shadow:0 24px 60px rgba(0,0,0,.55);text-align:center}
+.rx-dn-x{position:absolute;top:12px;right:12px;width:32px;height:32px;border-radius:8px;border:1px solid rgba(148,163,184,.25);background:rgba(30,41,59,.7);color:#cbd5e1;font-size:16px;cursor:pointer}
+.rx-dn-x:hover{background:#1e293b;color:#fff}
+.rx-dn-badge{display:inline-block;padding:4px 10px;border-radius:999px;background:rgba(250,204,21,.15);color:#fde047;font-size:12px;font-weight:700;margin-bottom:10px}
+.rx-dn-box h3{margin:0 0 10px;font-size:21px;font-weight:800;color:#fff}
+.rx-dn-box p{margin:0 0 18px;font-size:14.5px;line-height:1.6;color:#cbd5e1}
+.rx-dn-note{margin-top:12px;font-size:12px;color:#94a3b8}
+</style>
+<div class="rx-dn-ov" id="donateOv" role="dialog" aria-modal="true" aria-labelledby="donateTitle">
+  <div class="rx-dn-box">
+    <button type="button" class="rx-dn-x" id="donateX" aria-label="Close">✕</button>
+    <div class="rx-dn-badge">💛 Project Support</div>
+    <h3 id="donateTitle">Was this helpful?</h3>
+    <p>If you enjoy what we do and our materials help you prepare for your chemistry exams, we would truly appreciate any support to help develop the project. Thank you for being with us!</p>
+    <a class="rx-donate-cta" href="https://t.me/tribute/app?startapp=dXYe" target="_blank" rel="noopener noreferrer">Thank the authors</a>
+    <div class="rx-dn-note">Donation via official Telegram Tribute service</div>
+  </div>
+</div>
+<script>
+(function(){
+  var ov=document.getElementById('donateOv');
+  window.donateOpen=function(){ if(ov) ov.classList.add('on'); };
+  function close(){ if(ov) ov.classList.remove('on'); }
+  var x=document.getElementById('donateX');
+  if(x) x.onclick=close;
+  if(ov) ov.addEventListener('click',function(e){ if(e.target===ov) close(); });
+  document.addEventListener('keydown',function(e){ if(e.key==='Escape') close(); });
+})();
+</script>
+<!-- RX-DONATE-HOME-END -->
 </body>
 
 </html>

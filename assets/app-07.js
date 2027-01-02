@@ -261,7 +261,7 @@ var RNO_FN = function rnoOverlay(){
   var copyWrap = d.createElement('p');
   copyWrap.className = 'rno-copy-wrap'; copyWrap.id = 'rnoCopyWrap';
   copyWrap.innerHTML = '<button class="btn primary" id="rnoCopy" type="button">Copy Result</button>';
-  ml.parentNode.insertBefore(copyWrap, ml);
+  ml.parentNode.insertBefore(copyWrap, ml);var donWrap=d.createElement('div');donWrap.id='rnoDonateWrap';donWrap.className='rno-don';donWrap.innerHTML='<h4>💛 Was this helpful?</h4><p>If you enjoy what we do and our materials help you prepare for your chemistry exams, we would truly appreciate any support to help develop the project. Thank you for being with us!</p><a href="https://t.me/tribute/app?startapp=dXYe" target="_blank" rel="noopener noreferrer">Thank the authors</a>';ml.parentNode.insertBefore(donWrap,ml);
 
   function addDiv(parent, cls, text) {
     var e = d.createElement('div'); e.className = cls; e.textContent = text; parent.appendChild(e); return e;
@@ -359,7 +359,7 @@ var RNO_FN = function rnoOverlay(){
   function makePng() {
     return new Promise(function (resolve, reject) {
       try {
-        var hid = ['rnoCopyWrap', 'restartBtn', 'mistakesLink'].map(function (id) { return $(id); }).filter(Boolean);
+        var hid = ['rnoCopyWrap', 'rnoDonateWrap', 'restartBtn', 'mistakesLink'].map(function (id) { return $(id); }).filter(Boolean);
         var prev = hid.map(function (n) { var v = n.getAttribute('style'); n.style.setProperty('display', 'none', 'important'); return v; });
         var W = fc.offsetWidth, H = fc.offsetHeight;
         var os = [fc].concat([].slice.call(fc.querySelectorAll('*')));

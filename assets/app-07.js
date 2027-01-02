@@ -231,7 +231,7 @@ var RNO_FN = function rnoOverlay(){
   css.textContent =
     'html.rno-off #mistakesLink{display:none!important}' +
     '#mistakesCount{display:none!important}' +
-    '.rno-copy-wrap{margin:0 0 22px}' +
+    '.rno-copy-wrap{margin:0 0 22px}.rno-don{max-width:520px;margin:20px auto 8px;padding:16px 18px;border-radius:14px;background:#f4fcfb;border:1.5px solid #8cc3ca;text-align:center;color:#0a2a33}.rno-don h4{margin:0 0 6px;font-size:19px;font-weight:700;color:#0f2b33}.rno-don p{margin:0 0 14px;font-size:15.5px;line-height:1.45;color:#1e3a44}.rno-don a{display:inline-block;padding:10px 22px;border-radius:10px;background:#ffdd2d;border:1px solid #e6c200;color:#0f172a!important;font-weight:700;font-size:15.5px;text-decoration:none!important}.rno-don a:hover{background:#fcc521}' +
     '.rno-report{box-sizing:border-box;width:100%;text-align:left;margin:20px 0 22px;padding:18px 4px 4px;border-top:1px solid rgba(0,0,0,.25);font-family:\'Times New Roman\',Times,serif;color:#000;line-height:1.4}' +
     '.rno-sec{margin:0 0 20px}' +
     '.rno-sec-h{font-size:22px;font-weight:700;margin:0 0 10px}' +
